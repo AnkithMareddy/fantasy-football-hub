@@ -4,8 +4,8 @@
  "week": 13,
  "sims": 10000,
  "user_team": "uaintgotjuicehoeido",
- "generated_at": "2026-12-03T13:02:56Z",
- "live_fetched_at": "2026-12-03T13:00:14Z",
+ "generated_at": "2026-12-03T22:03:54Z",
+ "live_fetched_at": "2026-12-03T22:00:15Z",
  "live_games": {
   "final": [],
   "live": []
@@ -82,7 +82,7 @@
    "proj_l": 2.2,
    "playoff_pct": 100.0,
    "bye_pct": 100.0,
-   "title_pct": 21.6,
+   "title_pct": 22.6,
    "is_user": false,
    "actual_w": 11,
    "actual_l": 1,
@@ -95,8 +95,8 @@
    "proj_w": 9.0,
    "proj_l": 5.0,
    "playoff_pct": 99.2,
-   "bye_pct": 51.9,
-   "title_pct": 14.8,
+   "bye_pct": 51.4,
+   "title_pct": 15.6,
    "is_user": false,
    "actual_w": 8,
    "actual_l": 4,
@@ -108,9 +108,9 @@
    "rank": 3,
    "proj_w": 8.0,
    "proj_l": 6.0,
-   "playoff_pct": 85.4,
-   "bye_pct": 20.5,
-   "title_pct": 12.2,
+   "playoff_pct": 87.8,
+   "bye_pct": 22.9,
+   "title_pct": 12.6,
    "is_user": false,
    "actual_w": 7,
    "actual_l": 5,
@@ -122,9 +122,9 @@
    "rank": 4,
    "proj_w": 7.4,
    "proj_l": 6.6,
-   "playoff_pct": 83.1,
-   "bye_pct": 5.0,
-   "title_pct": 20.3,
+   "playoff_pct": 83.5,
+   "bye_pct": 4.6,
+   "title_pct": 20.6,
    "is_user": false,
    "actual_w": 6,
    "actual_l": 6,
@@ -136,9 +136,9 @@
    "rank": 5,
    "proj_w": 8.1,
    "proj_l": 5.9,
-   "playoff_pct": 75.6,
-   "bye_pct": 15.5,
-   "title_pct": 8.6,
+   "playoff_pct": 75.3,
+   "bye_pct": 14.4,
+   "title_pct": 7.7,
    "is_user": true,
    "actual_w": 7,
    "actual_l": 5,
@@ -150,9 +150,9 @@
    "rank": 6,
    "proj_w": 7.5,
    "proj_l": 6.5,
-   "playoff_pct": 68.1,
-   "bye_pct": 1.2,
-   "title_pct": 11.4,
+   "playoff_pct": 67.3,
+   "bye_pct": 1.0,
+   "title_pct": 10.0,
    "is_user": false,
    "actual_w": 6,
    "actual_l": 6,
@@ -164,9 +164,9 @@
    "rank": 7,
    "proj_w": 7.1,
    "proj_l": 6.9,
-   "playoff_pct": 67.5,
-   "bye_pct": 5.7,
-   "title_pct": 9.4,
+   "playoff_pct": 66.5,
+   "bye_pct": 5.5,
+   "title_pct": 9.1,
    "is_user": false,
    "actual_w": 6,
    "actual_l": 6,
@@ -178,9 +178,9 @@
    "rank": 8,
    "proj_w": 6.5,
    "proj_l": 7.5,
-   "playoff_pct": 18.0,
+   "playoff_pct": 16.8,
    "bye_pct": 0.2,
-   "title_pct": 0.9,
+   "title_pct": 1.1,
    "is_user": false,
    "actual_w": 6,
    "actual_l": 6,
@@ -192,9 +192,9 @@
    "rank": 9,
    "proj_w": 6.3,
    "proj_l": 7.7,
-   "playoff_pct": 3.1,
+   "playoff_pct": 3.5,
    "bye_pct": 0.0,
-   "title_pct": 0.9,
+   "title_pct": 0.8,
    "is_user": false,
    "actual_w": 5,
    "actual_l": 7,
@@ -204,8 +204,8 @@
   {
    "team": "J2Money",
    "rank": 10,
-   "proj_w": 4.8,
-   "proj_l": 9.2,
+   "proj_w": 4.7,
+   "proj_l": 9.3,
    "playoff_pct": 0.0,
    "bye_pct": 0.0,
    "title_pct": 0.0,
@@ -247,11 +247,11 @@
  "matchups": [
   {
    "a": "J2Money",
-   "a_winpct": 27,
-   "a_pts": 74.1,
+   "a_winpct": 24,
+   "a_pts": 71.5,
    "b": "zachschumann",
-   "b_winpct": 73,
-   "b_pts": 89.9,
+   "b_winpct": 76,
+   "b_pts": 89.8,
    "a_side": {
     "live": 0,
     "lineup": [
@@ -282,7 +282,7 @@
       "nfl": "BUF",
       "pts": 0.0,
       "state": "todo",
-      "inj": null,
+      "inj": "Questionable",
       "inj_type": null
      },
      {
@@ -350,6 +350,16 @@
     "in_play": 0,
     "to_play": 9,
     "alerts": [
+     {
+      "pid": "8138",
+      "name": "James Cook III",
+      "pos": "RB",
+      "nfl": "BUF",
+      "pts": 0.0,
+      "state": "todo",
+      "inj": "Questionable",
+      "inj_type": null
+     },
      {
       "pid": "11632",
       "name": "Malik Nabers",
@@ -475,10 +485,10 @@
   },
   {
    "a": "joshsandorra",
-   "a_winpct": 45,
-   "a_pts": 79.0,
+   "a_winpct": 46,
+   "a_pts": 79.2,
    "b": "Ulyssesbo",
-   "b_winpct": 55,
+   "b_winpct": 54,
    "b_pts": 81.3,
    "a_side": {
     "live": 0,
@@ -724,10 +734,10 @@
   {
    "a": "ak81",
    "a_winpct": 71,
-   "a_pts": 83.4,
+   "a_pts": 83.7,
    "b": "KamarasNuts",
    "b_winpct": 29,
-   "b_pts": 70.3,
+   "b_pts": 70.5,
    "a_side": {
     "live": 0,
     "lineup": [
@@ -950,11 +960,11 @@
   },
   {
    "a": "raymondfeltons",
-   "a_winpct": 23,
-   "a_pts": 64.8,
+   "a_winpct": 21,
+   "a_pts": 63.3,
    "b": "kisiluv",
-   "b_winpct": 77,
-   "b_pts": 81.9,
+   "b_winpct": 79,
+   "b_pts": 82.4,
    "a_side": {
     "live": 0,
     "lineup": [
@@ -1005,7 +1015,7 @@
       "nfl": "PIT",
       "pts": 0.0,
       "state": "todo",
-      "inj": null,
+      "inj": "Questionable",
       "inj_type": null
      },
      {
@@ -1058,6 +1068,16 @@
       "name": "Josh Jacobs",
       "pos": "RB",
       "nfl": "GB",
+      "pts": 0.0,
+      "state": "todo",
+      "inj": "Questionable",
+      "inj_type": null
+     },
+     {
+      "pid": "5846",
+      "name": "DK Metcalf",
+      "pos": "WR",
+      "nfl": "PIT",
       "pts": 0.0,
       "state": "todo",
       "inj": "Questionable",
@@ -1188,11 +1208,11 @@
   },
   {
    "a": "arabdhab",
-   "a_winpct": 56,
-   "a_pts": 81.7,
+   "a_winpct": 62,
+   "a_pts": 85.7,
    "b": "ryancrabbe",
-   "b_winpct": 44,
-   "b_pts": 77.1,
+   "b_winpct": 38,
+   "b_pts": 77.4,
    "a_side": {
     "live": 0,
     "lineup": [
@@ -1203,7 +1223,7 @@
       "nfl": "CIN",
       "pts": 0.0,
       "state": "todo",
-      "inj": "Questionable",
+      "inj": null,
       "inj_type": null
      },
      {
@@ -1290,18 +1310,7 @@
     "done": 0,
     "in_play": 0,
     "to_play": 9,
-    "alerts": [
-     {
-      "pid": "6770",
-      "name": "Joe Burrow",
-      "pos": "QB",
-      "nfl": "CIN",
-      "pts": 0.0,
-      "state": "todo",
-      "inj": "Questionable",
-      "inj_type": null
-     }
-    ]
+    "alerts": []
    },
    "b_side": {
     "live": 0,
@@ -1426,11 +1435,11 @@
   },
   {
    "a": "Gujju8",
-   "a_winpct": 52,
-   "a_pts": 82.4,
+   "a_winpct": 53,
+   "a_pts": 82.7,
    "b": "uaintgotjuicehoeido",
-   "b_winpct": 48,
-   "b_pts": 80.6,
+   "b_winpct": 47,
+   "b_pts": 80.8,
    "a_side": {
     "live": 0,
     "lineup": [
@@ -1649,41 +1658,41 @@
    "LAR": {
     "opp": "KC",
     "spread": 1.5,
-    "total": 42.5,
-    "implied": 20.5,
-    "mult": 0.932,
-    "rb_mult": 0.932,
-    "wr_mult": 0.932,
+    "total": 43.5,
+    "implied": 21.0,
+    "mult": 0.955,
+    "rb_mult": 0.955,
+    "wr_mult": 0.955,
     "home": true,
     "kickoff": "2026-12-04T01:15Z"
    },
    "KC": {
     "opp": "LAR",
     "spread": -1.5,
-    "total": 42.5,
-    "implied": 22.0,
-    "mult": 1.0,
-    "rb_mult": 1.0,
-    "wr_mult": 1.0,
+    "total": 43.5,
+    "implied": 22.5,
+    "mult": 1.023,
+    "rb_mult": 1.023,
+    "wr_mult": 1.023,
     "home": false,
     "kickoff": "2026-12-04T01:15Z"
    },
    "ATL": {
     "opp": "DET",
-    "spread": 4.5,
+    "spread": 5.5,
     "total": 54.5,
-    "implied": 25.0,
-    "mult": 1.136,
-    "rb_mult": 1.136,
-    "wr_mult": 1.136,
+    "implied": 24.5,
+    "mult": 1.114,
+    "rb_mult": 1.114,
+    "wr_mult": 1.114,
     "home": true,
     "kickoff": "2026-12-06T18:00Z"
    },
    "DET": {
     "opp": "ATL",
-    "spread": -4.5,
+    "spread": -5.5,
     "total": 54.5,
-    "implied": 29.5,
+    "implied": 30.0,
     "mult": 1.15,
     "rb_mult": 1.15,
     "wr_mult": 1.15,
@@ -1693,22 +1702,22 @@
    "CHI": {
     "opp": "JAX",
     "spread": -3.0,
-    "total": 45.5,
-    "implied": 24.2,
-    "mult": 1.102,
-    "rb_mult": 1.102,
-    "wr_mult": 1.102,
+    "total": 44.5,
+    "implied": 23.8,
+    "mult": 1.08,
+    "rb_mult": 1.08,
+    "wr_mult": 1.08,
     "home": true,
     "kickoff": "2026-12-06T18:00Z"
    },
    "JAX": {
     "opp": "CHI",
     "spread": 3.0,
-    "total": 45.5,
-    "implied": 21.2,
-    "mult": 0.966,
-    "rb_mult": 0.966,
-    "wr_mult": 0.966,
+    "total": 44.5,
+    "implied": 20.8,
+    "mult": 0.943,
+    "rb_mult": 0.943,
+    "wr_mult": 0.943,
     "home": false,
     "kickoff": "2026-12-06T18:00Z"
    },
@@ -1737,22 +1746,22 @@
    "TEN": {
     "opp": "WAS",
     "spread": 3.5,
-    "total": 44.5,
-    "implied": 20.5,
-    "mult": 0.932,
-    "rb_mult": 0.932,
-    "wr_mult": 0.932,
+    "total": 43.5,
+    "implied": 20.0,
+    "mult": 0.909,
+    "rb_mult": 0.909,
+    "wr_mult": 0.909,
     "home": true,
     "kickoff": "2026-12-06T18:00Z"
    },
    "WAS": {
     "opp": "TEN",
     "spread": -3.5,
-    "total": 44.5,
-    "implied": 24.0,
-    "mult": 1.091,
-    "rb_mult": 1.091,
-    "wr_mult": 1.091,
+    "total": 43.5,
+    "implied": 23.5,
+    "mult": 1.068,
+    "rb_mult": 1.068,
+    "wr_mult": 1.068,
     "home": false,
     "kickoff": "2026-12-06T18:00Z"
    },
@@ -1802,20 +1811,20 @@
    },
    "TB": {
     "opp": "LAC",
-    "spread": -6.5,
-    "total": 40.5,
-    "implied": 23.5,
-    "mult": 1.068,
-    "rb_mult": 1.068,
-    "wr_mult": 1.068,
+    "spread": -6.0,
+    "total": 41.5,
+    "implied": 23.8,
+    "mult": 1.08,
+    "rb_mult": 1.08,
+    "wr_mult": 1.08,
     "home": true,
     "kickoff": "2026-12-06T18:00Z"
    },
    "LAC": {
     "opp": "TB",
-    "spread": 6.5,
-    "total": 40.5,
-    "implied": 17.0,
+    "spread": 6.0,
+    "total": 41.5,
+    "implied": 17.8,
     "mult": 0.85,
     "rb_mult": 0.85,
     "wr_mult": 0.85,
@@ -1890,9 +1899,9 @@
    },
    "NE": {
     "opp": "BUF",
-    "spread": 9.5,
-    "total": 42.5,
-    "implied": 16.5,
+    "spread": 8.5,
+    "total": 44.5,
+    "implied": 18.0,
     "mult": 0.85,
     "rb_mult": 0.85,
     "wr_mult": 0.9,
@@ -1901,9 +1910,9 @@
    },
    "BUF": {
     "opp": "NE",
-    "spread": -9.5,
-    "total": 42.5,
-    "implied": 26.0,
+    "spread": -8.5,
+    "total": 44.5,
+    "implied": 26.5,
     "mult": 1.15,
     "rb_mult": 1.15,
     "wr_mult": 1.1,
@@ -1913,8 +1922,8 @@
    "PIT": {
     "opp": "HOU",
     "spread": 2.5,
-    "total": 38.5,
-    "implied": 18.0,
+    "total": 37.5,
+    "implied": 17.5,
     "mult": 0.85,
     "rb_mult": 0.85,
     "wr_mult": 0.85,
@@ -1924,11 +1933,11 @@
    "HOU": {
     "opp": "PIT",
     "spread": -2.5,
-    "total": 38.5,
-    "implied": 20.5,
-    "mult": 0.932,
-    "rb_mult": 0.932,
-    "wr_mult": 0.932,
+    "total": 37.5,
+    "implied": 20.0,
+    "mult": 0.909,
+    "rb_mult": 0.909,
+    "wr_mult": 0.909,
     "home": false,
     "kickoff": "2026-12-07T01:20Z"
    },
@@ -3867,13 +3876,13 @@
      "regression_case": 100.0
     },
     "title_pct": {
-     "baseline": 21.6,
-     "high_chaos": 22.8,
-     "healthy_world": 21.9,
-     "regression_case": 22.8
+     "baseline": 22.6,
+     "high_chaos": 23.2,
+     "healthy_world": 22.1,
+     "regression_case": 22.3
     },
     "playoff_spread": 0.0,
-    "title_spread": 1.2
+    "title_spread": 1.1
    },
    {
     "team": "joshsandorra",
@@ -3881,134 +3890,134 @@
      "baseline": 99.2,
      "high_chaos": 99.5,
      "healthy_world": 99.2,
-     "regression_case": 99.6
+     "regression_case": 99.3
     },
     "title_pct": {
-     "baseline": 14.8,
-     "high_chaos": 15.9,
-     "healthy_world": 15.7,
-     "regression_case": 16.8
+     "baseline": 15.6,
+     "high_chaos": 16.0,
+     "healthy_world": 14.8,
+     "regression_case": 15.4
     },
-    "playoff_spread": 0.4,
-    "title_spread": 2.0
+    "playoff_spread": 0.3,
+    "title_spread": 1.2
    },
    {
     "team": "arabdhab",
     "playoff_pct": {
-     "baseline": 85.4,
-     "high_chaos": 85.3,
-     "healthy_world": 85.2,
-     "regression_case": 86.4
+     "baseline": 87.8,
+     "high_chaos": 87.8,
+     "healthy_world": 88.3,
+     "regression_case": 89.7
     },
     "title_pct": {
-     "baseline": 12.2,
-     "high_chaos": 12.9,
-     "healthy_world": 11.3,
-     "regression_case": 12.7
+     "baseline": 12.6,
+     "high_chaos": 12.7,
+     "healthy_world": 12.7,
+     "regression_case": 13.7
     },
-    "playoff_spread": 1.2,
-    "title_spread": 1.6
+    "playoff_spread": 1.9,
+    "title_spread": 1.1
    },
    {
     "team": "kisiluv",
     "playoff_pct": {
-     "baseline": 83.1,
-     "high_chaos": 79.3,
-     "healthy_world": 83.4,
-     "regression_case": 84.0
+     "baseline": 83.5,
+     "high_chaos": 80.0,
+     "healthy_world": 84.1,
+     "regression_case": 83.4
     },
     "title_pct": {
-     "baseline": 20.3,
-     "high_chaos": 17.2,
-     "healthy_world": 20.8,
-     "regression_case": 21.1
+     "baseline": 20.6,
+     "high_chaos": 17.4,
+     "healthy_world": 21.2,
+     "regression_case": 21.8
     },
-    "playoff_spread": 4.7,
-    "title_spread": 3.9
+    "playoff_spread": 4.1,
+    "title_spread": 4.4
    },
    {
     "team": "uaintgotjuicehoeido",
     "playoff_pct": {
-     "baseline": 75.6,
-     "high_chaos": 74.8,
-     "healthy_world": 76.6,
-     "regression_case": 63.9
+     "baseline": 75.3,
+     "high_chaos": 75.3,
+     "healthy_world": 76.4,
+     "regression_case": 63.1
     },
     "title_pct": {
-     "baseline": 8.6,
-     "high_chaos": 8.9,
-     "healthy_world": 8.1,
-     "regression_case": 3.2
+     "baseline": 7.7,
+     "high_chaos": 8.7,
+     "healthy_world": 8.3,
+     "regression_case": 2.9
     },
-    "playoff_spread": 12.7,
-    "title_spread": 5.7
+    "playoff_spread": 13.3,
+    "title_spread": 5.8
    },
    {
     "team": "ak81",
     "playoff_pct": {
-     "baseline": 68.1,
-     "high_chaos": 64.5,
+     "baseline": 67.3,
+     "high_chaos": 63.3,
      "healthy_world": 68.5,
-     "regression_case": 69.6
+     "regression_case": 70.6
     },
     "title_pct": {
-     "baseline": 11.4,
-     "high_chaos": 10.1,
-     "healthy_world": 11.2,
-     "regression_case": 10.9
+     "baseline": 10.0,
+     "high_chaos": 9.8,
+     "healthy_world": 10.1,
+     "regression_case": 11.5
     },
-    "playoff_spread": 5.1,
-    "title_spread": 1.3
+    "playoff_spread": 7.3,
+    "title_spread": 1.7
    },
    {
     "team": "Gujju8",
     "playoff_pct": {
-     "baseline": 67.5,
-     "high_chaos": 67.0,
-     "healthy_world": 66.8,
+     "baseline": 66.5,
+     "high_chaos": 66.2,
+     "healthy_world": 65.9,
      "regression_case": 71.8
     },
     "title_pct": {
-     "baseline": 9.4,
-     "high_chaos": 9.0,
-     "healthy_world": 9.2,
-     "regression_case": 10.2
+     "baseline": 9.1,
+     "high_chaos": 9.2,
+     "healthy_world": 9.3,
+     "regression_case": 10.1
     },
-    "playoff_spread": 5.0,
-    "title_spread": 1.2
+    "playoff_spread": 5.9,
+    "title_spread": 1.0
    },
    {
     "team": "raymondfeltons",
     "playoff_pct": {
-     "baseline": 18.0,
-     "high_chaos": 23.5,
-     "healthy_world": 17.5,
-     "regression_case": 20.0
+     "baseline": 16.8,
+     "high_chaos": 22.1,
+     "healthy_world": 14.8,
+     "regression_case": 17.5
     },
     "title_pct": {
-     "baseline": 0.9,
-     "high_chaos": 1.9,
-     "healthy_world": 1.0,
-     "regression_case": 1.3
+     "baseline": 1.1,
+     "high_chaos": 1.7,
+     "healthy_world": 0.7,
+     "regression_case": 1.2
     },
-    "playoff_spread": 6.0,
+    "playoff_spread": 7.3,
     "title_spread": 1.0
    },
    {
     "team": "zachschumann",
     "playoff_pct": {
-     "baseline": 3.1,
-     "high_chaos": 6.1,
+     "baseline": 3.5,
+     "high_chaos": 5.8,
      "healthy_world": 2.8,
-     "regression_case": 4.7
+     "regression_case": 4.6
     },
     "title_pct": {
-     "baseline": 0.9,
-     "high_chaos": 1.4,
-     "healthy_world": 0.8,
-     "regression_case": 0.9
+     "baseline": 0.8,
+     "high_chaos": 1.3,
+     "healthy_world": 0.7,
+     "regression_case": 1.1
     },
-    "playoff_spread": 3.3,
+    "playoff_spread": 3.0,
     "title_spread": 0.6
    },
    {
@@ -4072,7 +4081,7 @@
      "pod_w": 3,
      "pod_l": 1,
      "playoff_pct": 100.0,
-     "title_pct": 21.6,
+     "title_pct": 22.6,
      "actual_w": 11,
      "actual_l": 1
     },
@@ -4080,8 +4089,8 @@
      "team": "arabdhab",
      "pod_w": 2,
      "pod_l": 2,
-     "playoff_pct": 85.4,
-     "title_pct": 12.2,
+     "playoff_pct": 87.8,
+     "title_pct": 12.6,
      "actual_w": 7,
      "actual_l": 5
     },
@@ -4089,8 +4098,8 @@
      "team": "uaintgotjuicehoeido",
      "pod_w": 2,
      "pod_l": 2,
-     "playoff_pct": 75.6,
-     "title_pct": 8.6,
+     "playoff_pct": 75.3,
+     "title_pct": 7.7,
      "actual_w": 7,
      "actual_l": 5
     },
@@ -4098,8 +4107,8 @@
      "team": "Gujju8",
      "pod_w": 1,
      "pod_l": 3,
-     "playoff_pct": 67.5,
-     "title_pct": 9.4,
+     "playoff_pct": 66.5,
+     "title_pct": 9.1,
      "actual_w": 6,
      "actual_l": 6
     }
@@ -4130,7 +4139,7 @@
      "pod_w": 4,
      "pod_l": 0,
      "playoff_pct": 99.2,
-     "title_pct": 14.8,
+     "title_pct": 15.6,
      "actual_w": 8,
      "actual_l": 4
     },
@@ -4147,8 +4156,8 @@
      "team": "zachschumann",
      "pod_w": 1,
      "pod_l": 3,
-     "playoff_pct": 3.1,
-     "title_pct": 0.9,
+     "playoff_pct": 3.5,
+     "title_pct": 0.8,
      "actual_w": 5,
      "actual_l": 7
     },
@@ -4187,8 +4196,8 @@
      "team": "ak81",
      "pod_w": 3,
      "pod_l": 1,
-     "playoff_pct": 68.1,
-     "title_pct": 11.4,
+     "playoff_pct": 67.3,
+     "title_pct": 10.0,
      "actual_w": 6,
      "actual_l": 6
     },
@@ -4196,8 +4205,8 @@
      "team": "raymondfeltons",
      "pod_w": 2,
      "pod_l": 2,
-     "playoff_pct": 18.0,
-     "title_pct": 0.9,
+     "playoff_pct": 16.8,
+     "title_pct": 1.1,
      "actual_w": 6,
      "actual_l": 6
     },
@@ -4214,8 +4223,8 @@
      "team": "kisiluv",
      "pod_w": 1,
      "pod_l": 3,
-     "playoff_pct": 83.1,
-     "title_pct": 20.3,
+     "playoff_pct": 83.5,
+     "title_pct": 20.6,
      "actual_w": 6,
      "actual_l": 6
     }
