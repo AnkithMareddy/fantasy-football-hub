@@ -4,8 +4,8 @@
  "week": 13,
  "sims": 10000,
  "user_team": "uaintgotjuicehoeido",
- "generated_at": "2026-12-07T05:11:50Z",
- "live_fetched_at": "2026-12-07T05:10:53Z",
+ "generated_at": "2026-12-07T13:04:14Z",
+ "live_fetched_at": "2026-12-07T13:00:15Z",
  "live_games": {
   "final": [
    "ARI",
@@ -1994,16 +1994,16 @@
    },
    {
     "team": "HOU",
-    "plays": 701,
-    "pass_rate": 0.598,
-    "early_down_pass_rate": 0.546,
-    "redzone_pass_rate": 0.567,
-    "redzone_plays": 97,
-    "xpass_residual": -0.019,
-    "epa_per_play_off": 0.038,
-    "epa_per_play_def": -0.013,
-    "shotgun_rate": 0.708,
-    "no_huddle_rate": 0.047
+    "plays": 760,
+    "pass_rate": 0.604,
+    "early_down_pass_rate": 0.554,
+    "redzone_pass_rate": 0.587,
+    "redzone_plays": 104,
+    "xpass_residual": -0.01,
+    "epa_per_play_off": 0.037,
+    "epa_per_play_def": -0.006,
+    "shotgun_rate": 0.712,
+    "no_huddle_rate": 0.043
    },
    {
     "team": "NE",
@@ -2136,6 +2136,19 @@
     "no_huddle_rate": 0.044
    },
    {
+    "team": "PIT",
+    "plays": 740,
+    "pass_rate": 0.6,
+    "early_down_pass_rate": 0.56,
+    "redzone_pass_rate": 0.644,
+    "redzone_plays": 104,
+    "xpass_residual": -0.031,
+    "epa_per_play_off": -0.029,
+    "epa_per_play_def": -0.049,
+    "shotgun_rate": 0.619,
+    "no_huddle_rate": 0.077
+   },
+   {
     "team": "TEN",
     "plays": 711,
     "pass_rate": 0.567,
@@ -2160,19 +2173,6 @@
     "epa_per_play_def": -0.036,
     "shotgun_rate": 0.751,
     "no_huddle_rate": 0.041
-   },
-   {
-    "team": "PIT",
-    "plays": 683,
-    "pass_rate": 0.608,
-    "early_down_pass_rate": 0.57,
-    "redzone_pass_rate": 0.677,
-    "redzone_plays": 93,
-    "xpass_residual": -0.023,
-    "epa_per_play_off": -0.039,
-    "epa_per_play_def": -0.056,
-    "shotgun_rate": 0.628,
-    "no_huddle_rate": 0.081
    },
    {
     "team": "NO",
@@ -2351,11 +2351,15 @@
   {
    "game": "SF @ NYG",
    "kind": "recap",
-   "headline": "San Francisco Giants vs. New York Giants: Game Highlights",
+   "headline": "San Francisco 49ers vs. New York Giants: Game Highlights",
    "video_url": "https://www.espn.com/video/clip/_/id/50706778/game-highlights",
    "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/063af8f3-82e0-4bd0-a6ea-1f457f761804/063af8f3-82e0-4bd0-a6ea-1f457f761804.jpg",
-   "players": [],
-   "owners": []
+   "players": [
+    "San Francisco 49ers"
+   ],
+   "owners": [
+    "J2Money"
+   ]
   },
   {
    "game": "WSH @ TEN",
