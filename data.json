@@ -4,8 +4,8 @@
  "week": 14,
  "sims": 10000,
  "user_team": "uaintgotjuicehoeido",
- "generated_at": "2026-12-09T16:38:01Z",
- "live_fetched_at": "2026-12-09T16:37:22Z",
+ "generated_at": "2026-12-09T22:04:56Z",
+ "live_fetched_at": "2026-12-09T22:00:21Z",
  "live_games": {
   "final": [],
   "live": []
@@ -82,7 +82,7 @@
    "proj_l": 1.5,
    "playoff_pct": 100.0,
    "bye_pct": 100.0,
-   "title_pct": 24.6,
+   "title_pct": 24.2,
    "is_user": false,
    "actual_w": 12,
    "actual_l": 1,
@@ -95,8 +95,8 @@
    "proj_w": 8.4,
    "proj_l": 5.6,
    "playoff_pct": 100.0,
-   "bye_pct": 37.4,
-   "title_pct": 13.5,
+   "bye_pct": 44.3,
+   "title_pct": 14.0,
    "is_user": false,
    "actual_w": 8,
    "actual_l": 5,
@@ -109,8 +109,8 @@
    "proj_w": 7.6,
    "proj_l": 6.4,
    "playoff_pct": 100.0,
-   "bye_pct": 34.4,
-   "title_pct": 30.6,
+   "bye_pct": 29.3,
+   "title_pct": 29.6,
    "is_user": false,
    "actual_w": 7,
    "actual_l": 6,
@@ -122,8 +122,8 @@
    "rank": 4,
    "proj_w": 7.6,
    "proj_l": 6.4,
-   "playoff_pct": 96.0,
-   "bye_pct": 16.7,
+   "playoff_pct": 95.8,
+   "bye_pct": 17.3,
    "title_pct": 7.5,
    "is_user": false,
    "actual_w": 7,
@@ -136,9 +136,9 @@
    "rank": 5,
    "proj_w": 7.4,
    "proj_l": 6.6,
-   "playoff_pct": 75.8,
-   "bye_pct": 11.6,
-   "title_pct": 8.0,
+   "playoff_pct": 67.2,
+   "bye_pct": 9.2,
+   "title_pct": 7.3,
    "is_user": false,
    "actual_w": 7,
    "actual_l": 6,
@@ -150,9 +150,9 @@
    "rank": 6,
    "proj_w": 6.8,
    "proj_l": 7.2,
-   "playoff_pct": 62.2,
+   "playoff_pct": 62.6,
    "bye_pct": 0.0,
-   "title_pct": 9.4,
+   "title_pct": 9.8,
    "is_user": false,
    "actual_w": 6,
    "actual_l": 7,
@@ -164,9 +164,9 @@
    "rank": 7,
    "proj_w": 7.5,
    "proj_l": 6.5,
-   "playoff_pct": 47.8,
+   "playoff_pct": 54.2,
    "bye_pct": 0.0,
-   "title_pct": 4.6,
+   "title_pct": 5.4,
    "is_user": true,
    "actual_w": 7,
    "actual_l": 6,
@@ -178,9 +178,9 @@
    "rank": 8,
    "proj_w": 6.2,
    "proj_l": 7.8,
-   "playoff_pct": 13.8,
+   "playoff_pct": 14.9,
    "bye_pct": 0.0,
-   "title_pct": 0.7,
+   "title_pct": 1.0,
    "is_user": false,
    "actual_w": 6,
    "actual_l": 7,
@@ -190,11 +190,11 @@
   {
    "team": "zachschumann",
    "rank": 9,
-   "proj_w": 6.6,
-   "proj_l": 7.4,
-   "playoff_pct": 4.5,
+   "proj_w": 6.7,
+   "proj_l": 7.3,
+   "playoff_pct": 5.2,
    "bye_pct": 0.0,
-   "title_pct": 1.1,
+   "title_pct": 1.2,
    "is_user": false,
    "actual_w": 6,
    "actual_l": 7,
@@ -218,8 +218,8 @@
   {
    "team": "Ulyssesbo",
    "rank": 11,
-   "proj_w": 3.4,
-   "proj_l": 10.6,
+   "proj_w": 3.3,
+   "proj_l": 10.7,
    "playoff_pct": 0.0,
    "bye_pct": 0.0,
    "title_pct": 0.0,
@@ -247,11 +247,11 @@
  "matchups": [
   {
    "a": "J2Money",
-   "a_winpct": 63,
-   "a_pts": 75.7,
+   "a_winpct": 56,
+   "a_pts": 74.9,
    "b": "joshsandorra",
-   "b_winpct": 37,
-   "b_pts": 68.3,
+   "b_winpct": 44,
+   "b_pts": 71.5,
    "a_side": {
     "live": 0,
     "lineup": [
@@ -292,7 +292,7 @@
       "nfl": "NYG",
       "pts": 0.0,
       "state": "todo",
-      "inj": null,
+      "inj": "Questionable",
       "inj_type": null
      },
      {
@@ -349,7 +349,18 @@
     "done": 0,
     "in_play": 0,
     "to_play": 9,
-    "alerts": []
+    "alerts": [
+     {
+      "pid": "11632",
+      "name": "Malik Nabers",
+      "pos": "WR",
+      "nfl": "NYG",
+      "pts": 0.0,
+      "state": "todo",
+      "inj": "Questionable",
+      "inj_type": null
+     }
+    ]
    },
    "b_side": {
     "live": 0,
@@ -405,6 +416,16 @@
       "inj_type": null
      },
      {
+      "pid": "2505",
+      "name": "Darren Waller",
+      "pos": "TE",
+      "nfl": "CAR",
+      "pts": 0.0,
+      "state": "todo",
+      "inj": "Questionable",
+      "inj_type": null
+     },
+     {
       "pid": "8134",
       "name": "Khalil Shakir",
       "pos": "WR",
@@ -437,7 +458,7 @@
     ],
     "done": 0,
     "in_play": 0,
-    "to_play": 8,
+    "to_play": 9,
     "alerts": [
      {
       "pid": "11560",
@@ -458,17 +479,27 @@
       "state": "todo",
       "inj": "Questionable",
       "inj_type": null
+     },
+     {
+      "pid": "2505",
+      "name": "Darren Waller",
+      "pos": "TE",
+      "nfl": "CAR",
+      "pts": 0.0,
+      "state": "todo",
+      "inj": "Questionable",
+      "inj_type": null
      }
     ]
    }
   },
   {
    "a": "zachschumann",
-   "a_winpct": 61,
-   "a_pts": 88.8,
+   "a_winpct": 70,
+   "a_pts": 88.9,
    "b": "Ulyssesbo",
-   "b_winpct": 39,
-   "b_pts": 81.3,
+   "b_winpct": 30,
+   "b_pts": 74.7,
    "a_side": {
     "live": 0,
     "lineup": [
@@ -603,20 +634,20 @@
       "inj_type": null
      },
      {
-      "pid": "5892",
-      "name": "David Montgomery",
+      "pid": "4199",
+      "name": "Aaron Jones Sr.",
       "pos": "RB",
-      "nfl": "HOU",
+      "nfl": "MIN",
       "pts": 0.0,
       "state": "todo",
       "inj": null,
       "inj_type": null
      },
      {
-      "pid": "4199",
-      "name": "Aaron Jones Sr.",
+      "pid": "12469",
+      "name": "Dylan Sampson",
       "pos": "RB",
-      "nfl": "MIN",
+      "nfl": "CLE",
       "pts": 0.0,
       "state": "todo",
       "inj": null,
@@ -639,7 +670,7 @@
       "nfl": "SF",
       "pts": 0.0,
       "state": "todo",
-      "inj": null,
+      "inj": "Questionable",
       "inj_type": null
      },
      {
@@ -649,14 +680,14 @@
       "nfl": "ATL",
       "pts": 0.0,
       "state": "todo",
-      "inj": null,
+      "inj": "Questionable",
       "inj_type": null
      },
      {
-      "pid": "7526",
-      "name": "Jaylen Waddle",
+      "pid": "11628",
+      "name": "Marvin Harrison Jr.",
       "pos": "WR",
-      "nfl": "DEN",
+      "nfl": "HOU",
       "pts": 0.0,
       "state": "todo",
       "inj": null,
@@ -686,15 +717,36 @@
     "done": 0,
     "in_play": 0,
     "to_play": 9,
-    "alerts": []
+    "alerts": [
+     {
+      "pid": "2216",
+      "name": "Mike Evans",
+      "pos": "WR",
+      "nfl": "SF",
+      "pts": 0.0,
+      "state": "todo",
+      "inj": "Questionable",
+      "inj_type": null
+     },
+     {
+      "pid": "7553",
+      "name": "Kyle Pitts Sr.",
+      "pos": "TE",
+      "nfl": "ATL",
+      "pts": 0.0,
+      "state": "todo",
+      "inj": "Questionable",
+      "inj_type": null
+     }
+    ]
    }
   },
   {
    "a": "ak81",
-   "a_winpct": 82,
-   "a_pts": 90.5,
+   "a_winpct": 81,
+   "a_pts": 90.3,
    "b": "raymondfeltons",
-   "b_winpct": 18,
+   "b_winpct": 19,
    "b_pts": 68.4,
    "a_side": {
     "live": 0,
@@ -869,10 +921,10 @@
       "inj_type": null
      },
      {
-      "pid": "4195",
-      "name": "Jake Elliott",
+      "pid": "12185",
+      "name": "Spencer Shrader",
       "pos": "K",
-      "nfl": "PHI",
+      "nfl": "IND",
       "pts": 0.0,
       "state": "todo",
       "inj": null,
@@ -897,11 +949,11 @@
   },
   {
    "a": "kisiluv",
-   "a_winpct": 57,
-   "a_pts": 84.7,
+   "a_winpct": 56,
+   "a_pts": 83.7,
    "b": "KamarasNuts",
-   "b_winpct": 43,
-   "b_pts": 79.6,
+   "b_winpct": 44,
+   "b_pts": 79.4,
    "a_side": {
     "live": 0,
     "lineup": [
@@ -916,13 +968,13 @@
       "inj_type": null
      },
      {
-      "pid": "9221",
-      "name": "Jahmyr Gibbs",
+      "pid": "11576",
+      "name": "Braelon Allen",
       "pos": "RB",
-      "nfl": "DET",
+      "nfl": "NYJ",
       "pts": 0.0,
       "state": "todo",
-      "inj": "Questionable",
+      "inj": null,
       "inj_type": null
      },
      {
@@ -952,7 +1004,7 @@
       "nfl": "GB",
       "pts": 0.0,
       "state": "todo",
-      "inj": null,
+      "inj": "Questionable",
       "inj_type": null
      },
      {
@@ -1001,10 +1053,10 @@
     "to_play": 9,
     "alerts": [
      {
-      "pid": "9221",
-      "name": "Jahmyr Gibbs",
-      "pos": "RB",
-      "nfl": "DET",
+      "pid": "12501",
+      "name": "Matthew Golden",
+      "pos": "WR",
+      "nfl": "GB",
       "pts": 0.0,
       "state": "todo",
       "inj": "Questionable",
@@ -1046,10 +1098,10 @@
       "inj_type": null
      },
      {
-      "pid": "13281",
-      "name": "Jordyn Tyson",
+      "pid": "12514",
+      "name": "Emeka Egbuka",
       "pos": "WR",
-      "nfl": "NO",
+      "nfl": "TB",
       "pts": 0.0,
       "state": "todo",
       "inj": null,
@@ -1062,7 +1114,7 @@
       "nfl": "CLE",
       "pts": 0.0,
       "state": "todo",
-      "inj": null,
+      "inj": "Questionable",
       "inj_type": null
      },
      {
@@ -1109,16 +1161,27 @@
     "done": 0,
     "in_play": 0,
     "to_play": 9,
-    "alerts": []
+    "alerts": [
+     {
+      "pid": "13298",
+      "name": "KC Concepcion Jr.",
+      "pos": "WR",
+      "nfl": "CLE",
+      "pts": 0.0,
+      "state": "todo",
+      "inj": "Questionable",
+      "inj_type": null
+     }
+    ]
    }
   },
   {
    "a": "arabdhab",
-   "a_winpct": 44,
-   "a_pts": 76.4,
+   "a_winpct": 38,
+   "a_pts": 71.6,
    "b": "Gujju8",
-   "b_winpct": 56,
-   "b_pts": 80.1,
+   "b_winpct": 62,
+   "b_pts": 79.5,
    "a_side": {
     "live": 0,
     "lineup": [
@@ -1129,7 +1192,7 @@
       "nfl": "CIN",
       "pts": 0.0,
       "state": "todo",
-      "inj": null,
+      "inj": "Questionable",
       "inj_type": null
      },
      {
@@ -1216,7 +1279,18 @@
     "done": 0,
     "in_play": 0,
     "to_play": 9,
-    "alerts": []
+    "alerts": [
+     {
+      "pid": "6770",
+      "name": "Joe Burrow",
+      "pos": "QB",
+      "nfl": "CIN",
+      "pts": 0.0,
+      "state": "todo",
+      "inj": "Questionable",
+      "inj_type": null
+     }
+    ]
    },
    "b_side": {
     "live": 0,
@@ -1282,13 +1356,13 @@
       "inj_type": null
      },
      {
-      "pid": "12492",
-      "name": "Pat Bryant",
-      "pos": "WR",
-      "nfl": "DEN",
+      "pid": "9480",
+      "name": "Brenton Strange",
+      "pos": "TE",
+      "nfl": "JAX",
       "pts": 0.0,
       "state": "todo",
-      "inj": null,
+      "inj": "Questionable",
       "inj_type": null
      },
      {
@@ -1305,16 +1379,27 @@
     "done": 0,
     "in_play": 0,
     "to_play": 8,
-    "alerts": []
+    "alerts": [
+     {
+      "pid": "9480",
+      "name": "Brenton Strange",
+      "pos": "TE",
+      "nfl": "JAX",
+      "pts": 0.0,
+      "state": "todo",
+      "inj": "Questionable",
+      "inj_type": null
+     }
+    ]
    }
   },
   {
    "a": "uaintgotjuicehoeido",
-   "a_winpct": 48,
-   "a_pts": 82.3,
+   "a_winpct": 54,
+   "a_pts": 82.7,
    "b": "ryancrabbe",
-   "b_winpct": 52,
-   "b_pts": 83.8,
+   "b_winpct": 46,
+   "b_pts": 79.9,
    "a_side": {
     "live": 0,
     "lineup": [
@@ -1385,7 +1470,7 @@
       "nfl": "CLE",
       "pts": 0.0,
       "state": "todo",
-      "inj": null,
+      "inj": "Questionable",
       "inj_type": null
      },
      {
@@ -1412,7 +1497,18 @@
     "done": 0,
     "in_play": 0,
     "to_play": 9,
-    "alerts": []
+    "alerts": [
+     {
+      "pid": "13346",
+      "name": "Denzel Boston",
+      "pos": "WR",
+      "nfl": "CLE",
+      "pts": 0.0,
+      "state": "todo",
+      "inj": "Questionable",
+      "inj_type": null
+     }
+    ]
    },
    "b_side": {
     "live": 0,
@@ -1444,7 +1540,7 @@
       "nfl": "CLE",
       "pts": 0.0,
       "state": "todo",
-      "inj": null,
+      "inj": "Questionable",
       "inj_type": null
      },
      {
@@ -1454,7 +1550,7 @@
       "nfl": "PHI",
       "pts": 0.0,
       "state": "todo",
-      "inj": null,
+      "inj": "Questionable",
       "inj_type": null
      },
      {
@@ -1511,7 +1607,28 @@
     "done": 0,
     "in_play": 0,
     "to_play": 9,
-    "alerts": []
+    "alerts": [
+     {
+      "pid": "12512",
+      "name": "Quinshon Judkins",
+      "pos": "RB",
+      "nfl": "CLE",
+      "pts": 0.0,
+      "state": "todo",
+      "inj": "Questionable",
+      "inj_type": null
+     },
+     {
+      "pid": "7525",
+      "name": "DeVonta Smith",
+      "pos": "WR",
+      "nfl": "PHI",
+      "pts": 0.0,
+      "state": "todo",
+      "inj": "Questionable",
+      "inj_type": null
+     }
+    ]
    }
   }
  ],
@@ -1565,20 +1682,20 @@
    },
    "CLE": {
     "opp": "ATL",
-    "spread": -3.5,
+    "spread": -3.0,
     "total": 35.5,
-    "implied": 19.5,
-    "mult": 0.886,
-    "rb_mult": 0.886,
-    "wr_mult": 0.886,
+    "implied": 19.2,
+    "mult": 0.875,
+    "rb_mult": 0.875,
+    "wr_mult": 0.875,
     "home": true,
     "kickoff": "2026-12-13T18:00Z"
    },
    "ATL": {
     "opp": "CLE",
-    "spread": 3.5,
+    "spread": 3.0,
     "total": 35.5,
-    "implied": 16.0,
+    "implied": 16.2,
     "mult": 0.85,
     "rb_mult": 0.85,
     "wr_mult": 0.85,
@@ -1587,9 +1704,9 @@
    },
    "DET": {
     "opp": "TEN",
-    "spread": -8.5,
+    "spread": -9.5,
     "total": 54.5,
-    "implied": 31.5,
+    "implied": 32.0,
     "mult": 1.15,
     "rb_mult": 1.15,
     "wr_mult": 1.1,
@@ -1598,19 +1715,19 @@
    },
    "TEN": {
     "opp": "DET",
-    "spread": 8.5,
+    "spread": 9.5,
     "total": 54.5,
-    "implied": 23.0,
-    "mult": 1.045,
-    "rb_mult": 0.995,
-    "wr_mult": 1.095,
+    "implied": 22.5,
+    "mult": 1.023,
+    "rb_mult": 0.973,
+    "wr_mult": 1.073,
     "home": false,
     "kickoff": "2026-12-13T18:00Z"
    },
    "MIA": {
     "opp": "CHI",
-    "spread": 16.5,
-    "total": 41.5,
+    "spread": 15.5,
+    "total": 40.5,
     "implied": 12.5,
     "mult": 0.85,
     "rb_mult": 0.85,
@@ -1620,9 +1737,9 @@
    },
    "CHI": {
     "opp": "MIA",
-    "spread": -16.5,
-    "total": 41.5,
-    "implied": 29.0,
+    "spread": -15.5,
+    "total": 40.5,
+    "implied": 28.0,
     "mult": 1.15,
     "rb_mult": 1.15,
     "wr_mult": 1.1,
@@ -2555,6 +2672,81 @@
   "as_of_week": 14,
   "moves": [
    {
+    "team": "joshsandorra",
+    "added": [],
+    "dropped": [
+     {
+      "name": "Josh Cameron",
+      "pos": "WR"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1796842293258
+   },
+   {
+    "team": "Gujju8",
+    "added": [
+     {
+      "name": "Brenton Strange",
+      "pos": "TE"
+     }
+    ],
+    "dropped": [
+     {
+      "name": "Harrison Wallace III",
+      "pos": "WR"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1796838023147
+   },
+   {
+    "team": "Ulyssesbo",
+    "added": [
+     {
+      "name": "Marvin Harrison Jr.",
+      "pos": "WR"
+     }
+    ],
+    "dropped": [
+     {
+      "name": "Detroit Lions",
+      "pos": "DEF"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1796835277583
+   },
+   {
+    "team": "Ulyssesbo",
+    "added": [
+     {
+      "name": "Dylan Sampson",
+      "pos": "RB"
+     }
+    ],
+    "dropped": [],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1796835258040
+   },
+   {
+    "team": "Ulyssesbo",
+    "added": [],
+    "dropped": [
+     {
+      "name": "David Montgomery",
+      "pos": "RB"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1796835245586
+   },
+   {
     "team": "ryancrabbe",
     "added": [
      {
@@ -3463,81 +3655,6 @@
     "faab": 0,
     "type": "free_agent",
     "created": 1795970772839
-   },
-   {
-    "team": "Ulyssesbo",
-    "added": [],
-    "dropped": [
-     {
-      "name": "Rachaad White",
-      "pos": "RB"
-     }
-    ],
-    "faab": 0,
-    "type": "free_agent",
-    "created": 1795824228556
-   },
-   {
-    "team": "joshsandorra",
-    "added": [
-     {
-      "name": "Brian Thomas Jr.",
-      "pos": "WR"
-     }
-    ],
-    "dropped": [],
-    "faab": 0,
-    "type": "free_agent",
-    "created": 1795813873492
-   },
-   {
-    "team": "Gujju8",
-    "added": [
-     {
-      "name": "Brenton Strange",
-      "pos": "TE"
-     }
-    ],
-    "dropped": [
-     {
-      "name": "Brian Thomas Jr.",
-      "pos": "WR"
-     }
-    ],
-    "faab": 0,
-    "type": "free_agent",
-    "created": 1795801568173
-   },
-   {
-    "team": "Gujju8",
-    "added": [
-     {
-      "name": "Brian Thomas Jr.",
-      "pos": "WR"
-     }
-    ],
-    "dropped": [],
-    "faab": 0,
-    "type": "free_agent",
-    "created": 1795799787621
-   },
-   {
-    "team": "joshsandorra",
-    "added": [
-     {
-      "name": "Josh Cameron",
-      "pos": "WR"
-     }
-    ],
-    "dropped": [
-     {
-      "name": "DK Metcalf",
-      "pos": "WR"
-     }
-    ],
-    "faab": 0,
-    "type": "free_agent",
-    "created": 1795794602838
    }
   ],
   "faab_left": {
@@ -3556,18 +3673,6 @@
   }
  },
  "injury_predictions": [
-  {
-   "name": "Bhayshul Tuten",
-   "team": "joshsandorra",
-   "pos": "RB",
-   "nfl_team": "JAX",
-   "pid": "12490",
-   "current_status": "Questionable",
-   "expected_games_missed": 1.0,
-   "return_week": null,
-   "note": null,
-   "source": null
-  },
   {
    "name": "Lamar Jackson",
    "team": "raymondfeltons",
@@ -3674,13 +3779,13 @@
      "regression_case": 100.0
     },
     "title_pct": {
-     "baseline": 13.5,
-     "high_chaos": 14.5,
-     "healthy_world": 12.7,
-     "regression_case": 13.7
+     "baseline": 14.0,
+     "high_chaos": 14.8,
+     "healthy_world": 13.9,
+     "regression_case": 14.7
     },
     "playoff_spread": 0.0,
-    "title_spread": 1.8
+    "title_spread": 0.9
    },
    {
     "team": "ryancrabbe",
@@ -3691,132 +3796,132 @@
      "regression_case": 100.0
     },
     "title_pct": {
-     "baseline": 24.6,
-     "high_chaos": 24.7,
-     "healthy_world": 24.9,
-     "regression_case": 24.6
+     "baseline": 24.2,
+     "high_chaos": 25.6,
+     "healthy_world": 24.6,
+     "regression_case": 25.1
     },
     "playoff_spread": 0.0,
-    "title_spread": 0.3
+    "title_spread": 1.4
    },
    {
     "team": "kisiluv",
     "playoff_pct": {
      "baseline": 100.0,
-     "high_chaos": 99.8,
-     "healthy_world": 100.0,
-     "regression_case": 99.9
+     "high_chaos": 99.9,
+     "healthy_world": 99.9,
+     "regression_case": 100.0
     },
     "title_pct": {
-     "baseline": 30.6,
-     "high_chaos": 26.8,
-     "healthy_world": 30.9,
-     "regression_case": 30.5
+     "baseline": 29.6,
+     "high_chaos": 25.9,
+     "healthy_world": 30.2,
+     "regression_case": 29.8
     },
-    "playoff_spread": 0.2,
-    "title_spread": 4.1
+    "playoff_spread": 0.1,
+    "title_spread": 4.3
    },
    {
     "team": "Gujju8",
     "playoff_pct": {
-     "baseline": 96.0,
-     "high_chaos": 93.1,
-     "healthy_world": 96.1,
-     "regression_case": 95.6
+     "baseline": 95.8,
+     "high_chaos": 92.8,
+     "healthy_world": 95.6,
+     "regression_case": 95.9
     },
     "title_pct": {
      "baseline": 7.5,
-     "high_chaos": 8.4,
-     "healthy_world": 7.5,
-     "regression_case": 7.6
+     "high_chaos": 8.5,
+     "healthy_world": 6.9,
+     "regression_case": 7.5
     },
-    "playoff_spread": 3.0,
-    "title_spread": 0.9
+    "playoff_spread": 3.1,
+    "title_spread": 1.6
    },
    {
     "team": "arabdhab",
     "playoff_pct": {
-     "baseline": 75.8,
-     "high_chaos": 74.1,
-     "healthy_world": 75.7,
-     "regression_case": 78.3
+     "baseline": 67.2,
+     "high_chaos": 67.8,
+     "healthy_world": 67.7,
+     "regression_case": 71.2
     },
     "title_pct": {
-     "baseline": 8.0,
-     "high_chaos": 8.8,
-     "healthy_world": 7.9,
-     "regression_case": 8.2
+     "baseline": 7.3,
+     "high_chaos": 8.0,
+     "healthy_world": 7.0,
+     "regression_case": 7.7
     },
-    "playoff_spread": 4.2,
-    "title_spread": 0.9
+    "playoff_spread": 4.0,
+    "title_spread": 1.0
    },
    {
     "team": "ak81",
     "playoff_pct": {
-     "baseline": 62.2,
-     "high_chaos": 57.4,
-     "healthy_world": 61.5,
-     "regression_case": 66.4
+     "baseline": 62.6,
+     "high_chaos": 59.1,
+     "healthy_world": 64.2,
+     "regression_case": 66.8
     },
     "title_pct": {
-     "baseline": 9.4,
-     "high_chaos": 8.4,
-     "healthy_world": 9.6,
-     "regression_case": 10.9
+     "baseline": 9.8,
+     "high_chaos": 8.9,
+     "healthy_world": 9.9,
+     "regression_case": 10.1
     },
-    "playoff_spread": 9.0,
-    "title_spread": 2.5
+    "playoff_spread": 7.7,
+    "title_spread": 1.2
    },
    {
     "team": "uaintgotjuicehoeido",
     "playoff_pct": {
-     "baseline": 47.8,
-     "high_chaos": 48.5,
-     "healthy_world": 48.4,
-     "regression_case": 38.4
+     "baseline": 54.2,
+     "high_chaos": 53.3,
+     "healthy_world": 52.8,
+     "regression_case": 43.6
     },
     "title_pct": {
-     "baseline": 4.6,
-     "high_chaos": 5.5,
-     "healthy_world": 4.6,
-     "regression_case": 1.9
+     "baseline": 5.4,
+     "high_chaos": 5.4,
+     "healthy_world": 5.1,
+     "regression_case": 2.2
     },
-    "playoff_spread": 10.1,
-    "title_spread": 3.6
+    "playoff_spread": 10.6,
+    "title_spread": 3.2
    },
    {
     "team": "raymondfeltons",
     "playoff_pct": {
-     "baseline": 13.8,
-     "high_chaos": 19.5,
-     "healthy_world": 14.1,
-     "regression_case": 15.3
+     "baseline": 14.9,
+     "high_chaos": 18.6,
+     "healthy_world": 14.4,
+     "regression_case": 15.0
     },
     "title_pct": {
-     "baseline": 0.7,
-     "high_chaos": 1.4,
-     "healthy_world": 0.9,
+     "baseline": 1.0,
+     "high_chaos": 1.2,
+     "healthy_world": 0.8,
      "regression_case": 1.0
     },
-    "playoff_spread": 5.7,
-    "title_spread": 0.7
+    "playoff_spread": 4.2,
+    "title_spread": 0.4
    },
    {
     "team": "zachschumann",
     "playoff_pct": {
-     "baseline": 4.5,
-     "high_chaos": 7.6,
-     "healthy_world": 4.3,
-     "regression_case": 6.1
+     "baseline": 5.2,
+     "high_chaos": 8.6,
+     "healthy_world": 5.4,
+     "regression_case": 7.5
     },
     "title_pct": {
-     "baseline": 1.1,
-     "high_chaos": 1.6,
-     "healthy_world": 1.1,
-     "regression_case": 1.5
+     "baseline": 1.2,
+     "high_chaos": 1.8,
+     "healthy_world": 1.5,
+     "regression_case": 1.9
     },
-    "playoff_spread": 3.3,
-    "title_spread": 0.5
+    "playoff_spread": 3.4,
+    "title_spread": 0.7
    },
    {
     "team": "J2Money",
@@ -3879,7 +3984,7 @@
      "pod_w": 4,
      "pod_l": 1,
      "playoff_pct": 100.0,
-     "title_pct": 24.6,
+     "title_pct": 24.2,
      "actual_w": 12,
      "actual_l": 1
     },
@@ -3887,7 +3992,7 @@
      "team": "Gujju8",
      "pod_w": 2,
      "pod_l": 3,
-     "playoff_pct": 96.0,
+     "playoff_pct": 95.8,
      "title_pct": 7.5,
      "actual_w": 7,
      "actual_l": 6
@@ -3896,8 +4001,8 @@
      "team": "arabdhab",
      "pod_w": 2,
      "pod_l": 3,
-     "playoff_pct": 75.8,
-     "title_pct": 8.0,
+     "playoff_pct": 67.2,
+     "title_pct": 7.3,
      "actual_w": 7,
      "actual_l": 6
     },
@@ -3905,8 +4010,8 @@
      "team": "uaintgotjuicehoeido",
      "pod_w": 2,
      "pod_l": 3,
-     "playoff_pct": 47.8,
-     "title_pct": 4.6,
+     "playoff_pct": 54.2,
+     "title_pct": 5.4,
      "actual_w": 7,
      "actual_l": 6
     }
@@ -3937,7 +4042,7 @@
      "pod_w": 4,
      "pod_l": 1,
      "playoff_pct": 100.0,
-     "title_pct": 13.5,
+     "title_pct": 14.0,
      "actual_w": 8,
      "actual_l": 5
     },
@@ -3954,8 +4059,8 @@
      "team": "zachschumann",
      "pod_w": 2,
      "pod_l": 3,
-     "playoff_pct": 4.5,
-     "title_pct": 1.1,
+     "playoff_pct": 5.2,
+     "title_pct": 1.2,
      "actual_w": 6,
      "actual_l": 7
     },
@@ -3994,8 +4099,8 @@
      "team": "ak81",
      "pod_w": 3,
      "pod_l": 2,
-     "playoff_pct": 62.2,
-     "title_pct": 9.4,
+     "playoff_pct": 62.6,
+     "title_pct": 9.8,
      "actual_w": 6,
      "actual_l": 7
     },
@@ -4013,7 +4118,7 @@
      "pod_w": 2,
      "pod_l": 3,
      "playoff_pct": 100.0,
-     "title_pct": 30.6,
+     "title_pct": 29.6,
      "actual_w": 7,
      "actual_l": 6
     },
@@ -4021,8 +4126,8 @@
      "team": "raymondfeltons",
      "pod_w": 2,
      "pod_l": 3,
-     "playoff_pct": 13.8,
-     "title_pct": 0.7,
+     "playoff_pct": 14.9,
+     "title_pct": 1.0,
      "actual_w": 6,
      "actual_l": 7
     }
