@@ -4,8 +4,8 @@
  "week": 14,
  "sims": 10000,
  "user_team": "uaintgotjuicehoeido",
- "generated_at": "2026-12-11T13:03:23Z",
- "live_fetched_at": "2026-12-11T13:00:13Z",
+ "generated_at": "2026-12-11T16:37:59Z",
+ "live_fetched_at": "2026-12-11T16:37:21Z",
  "live_games": {
   "final": [
    "MIN",
@@ -1329,13 +1329,13 @@
       "inj_type": null
      },
      {
-      "pid": "9480",
-      "name": "Brenton Strange",
-      "pos": "TE",
+      "pid": "9487",
+      "name": "Parker Washington",
+      "pos": "WR",
       "nfl": "JAX",
       "pts": 0.0,
       "state": "todo",
-      "inj": null,
+      "inj": "Questionable",
       "inj_type": null
      },
      {
@@ -1352,7 +1352,18 @@
     "done": 0,
     "in_play": 0,
     "to_play": 8,
-    "alerts": []
+    "alerts": [
+     {
+      "pid": "9487",
+      "name": "Parker Washington",
+      "pos": "WR",
+      "nfl": "JAX",
+      "pts": 0.0,
+      "state": "todo",
+      "inj": "Questionable",
+      "inj_type": null
+     }
+    ]
    }
   },
   {
@@ -1523,21 +1534,11 @@
       "state": "todo",
       "inj": "Questionable",
       "inj_type": null
-     },
-     {
-      "pid": "DEN",
-      "name": "Denver Broncos",
-      "pos": "DEF",
-      "nfl": "DEN",
-      "pts": 0.0,
-      "state": "todo",
-      "inj": null,
-      "inj_type": null
      }
     ],
     "done": 0,
     "in_play": 0,
-    "to_play": 8,
+    "to_play": 7,
     "alerts": [
      {
       "pid": "7525",
@@ -1753,9 +1754,9 @@
    },
    "DET": {
     "opp": "TEN",
-    "spread": -9.5,
+    "spread": -10.0,
     "total": 53.5,
-    "implied": 31.5,
+    "implied": 31.8,
     "mult": 1.15,
     "rb_mult": 1.15,
     "wr_mult": 1.1,
@@ -1764,12 +1765,12 @@
    },
    "TEN": {
     "opp": "DET",
-    "spread": 9.5,
+    "spread": 10.0,
     "total": 53.5,
-    "implied": 22.0,
-    "mult": 1.0,
-    "rb_mult": 0.95,
-    "wr_mult": 1.05,
+    "implied": 21.8,
+    "mult": 0.989,
+    "rb_mult": 0.939,
+    "wr_mult": 1.039,
     "home": false,
     "kickoff": "2026-12-13T18:00Z"
    },
@@ -2865,6 +2866,24 @@
     "team": "ryancrabbe",
     "added": [
      {
+      "name": "Buffalo Bills",
+      "pos": "DEF"
+     }
+    ],
+    "dropped": [
+     {
+      "name": "Denver Broncos",
+      "pos": "DEF"
+     }
+    ],
+    "faab": 0,
+    "type": "waiver",
+    "created": 1796876965401
+   },
+   {
+    "team": "ryancrabbe",
+    "added": [
+     {
       "name": "Josh Williams",
       "pos": "RB"
      }
@@ -3770,19 +3789,6 @@
     "faab": 0,
     "type": "free_agent",
     "created": 1796143884175
-   },
-   {
-    "team": "zachschumann",
-    "added": [],
-    "dropped": [
-     {
-      "name": "Evan Engram",
-      "pos": "TE"
-     }
-    ],
-    "faab": 0,
-    "type": "free_agent",
-    "created": 1796143856619
    }
   ],
   "faab_left": {
