@@ -4,8 +4,8 @@
  "week": 14,
  "sims": 10000,
  "user_team": "uaintgotjuicehoeido",
- "generated_at": "2026-12-12T01:38:03Z",
- "live_fetched_at": "2026-12-12T01:37:26Z",
+ "generated_at": "2026-12-12T13:03:00Z",
+ "live_fetched_at": "2026-12-12T13:00:14Z",
  "live_games": {
   "final": [
    "MIN",
@@ -1525,13 +1525,23 @@
       "inj_type": null
      },
      {
-      "pid": "12512",
-      "name": "Quinshon Judkins",
+      "pid": "13337",
+      "name": "Emmett Johnson",
       "pos": "RB",
-      "nfl": "CLE",
+      "nfl": "KC",
       "pts": 0.0,
       "state": "todo",
-      "inj": "Out",
+      "inj": null,
+      "inj_type": null
+     },
+     {
+      "pid": "11533",
+      "name": "Brandon Aubrey",
+      "pos": "K",
+      "nfl": "DAL",
+      "pts": 0.0,
+      "state": "bye",
+      "inj": null,
       "inj_type": null
      },
      {
@@ -1548,18 +1558,7 @@
     "done": 0,
     "in_play": 0,
     "to_play": 8,
-    "alerts": [
-     {
-      "pid": "12512",
-      "name": "Quinshon Judkins",
-      "pos": "RB",
-      "nfl": "CLE",
-      "pts": 0.0,
-      "state": "todo",
-      "inj": "Out",
-      "inj_type": null
-     }
-    ]
+    "alerts": []
    }
   }
  ],
@@ -1672,17 +1671,17 @@
   },
   {
    "team": "MIN",
-   "player": "Gavin Bartholomew",
-   "status": "Out",
-   "type": "Knee - MCL",
+   "player": "Josh Oliver",
+   "status": "Injured Reserve",
+   "type": "Biceps",
    "game": "MIN @ NE",
    "owner": null
   },
   {
    "team": "MIN",
-   "player": "Josh Oliver",
-   "status": "Injured Reserve",
-   "type": "Biceps",
+   "player": "Gavin Bartholomew",
+   "status": "Out",
+   "type": "Knee - MCL",
    "game": "MIN @ NE",
    "owner": null
   },
