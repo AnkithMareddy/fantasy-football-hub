@@ -4,8 +4,8 @@
  "week": 14,
  "sims": 10000,
  "user_team": "uaintgotjuicehoeido",
- "generated_at": "2026-12-13T01:42:00Z",
- "live_fetched_at": "2026-12-13T01:41:24Z",
+ "generated_at": "2026-12-13T13:03:14Z",
+ "live_fetched_at": "2026-12-13T13:00:16Z",
  "live_games": {
   "final": [
    "MIN",
@@ -269,16 +269,6 @@
       "inj_type": null
      },
      {
-      "pid": "6790",
-      "name": "D'Andre Swift",
-      "pos": "RB",
-      "nfl": "CHI",
-      "pts": 0.0,
-      "state": "todo",
-      "inj": "Questionable",
-      "inj_type": null
-     },
-     {
       "pid": "8138",
       "name": "James Cook III",
       "pos": "RB",
@@ -351,19 +341,8 @@
     ],
     "done": 2,
     "in_play": 0,
-    "to_play": 7,
-    "alerts": [
-     {
-      "pid": "6790",
-      "name": "D'Andre Swift",
-      "pos": "RB",
-      "nfl": "CHI",
-      "pts": 0.0,
-      "state": "todo",
-      "inj": "Questionable",
-      "inj_type": null
-     }
-    ]
+    "to_play": 6,
+    "alerts": []
    },
    "b_side": {
     "live": 0,
@@ -1415,10 +1394,10 @@
       "inj_type": null
      },
      {
-      "pid": "13276",
-      "name": "Omar Cooper Jr.",
-      "pos": "WR",
-      "nfl": "NYJ",
+      "pid": "11729",
+      "name": "Sione Vaki",
+      "pos": "RB",
+      "nfl": "DET",
       "pts": 0.0,
       "state": "todo",
       "inj": null,
@@ -1761,8 +1740,8 @@
    },
    "MIA": {
     "opp": "CHI",
-    "spread": 17.5,
-    "total": 40.5,
+    "spread": 16.5,
+    "total": 39.5,
     "implied": 11.5,
     "mult": 0.85,
     "rb_mult": 0.85,
@@ -1772,9 +1751,9 @@
    },
    "CHI": {
     "opp": "MIA",
-    "spread": -17.5,
-    "total": 40.5,
-    "implied": 29.0,
+    "spread": -16.5,
+    "total": 39.5,
+    "implied": 28.0,
     "mult": 1.15,
     "rb_mult": 1.15,
     "wr_mult": 1.1,
@@ -1784,22 +1763,22 @@
    "NYJ": {
     "opp": "DEN",
     "spread": 3.0,
-    "total": 42.5,
-    "implied": 19.8,
-    "mult": 0.898,
-    "rb_mult": 0.898,
-    "wr_mult": 0.898,
+    "total": 43.5,
+    "implied": 20.2,
+    "mult": 0.92,
+    "rb_mult": 0.92,
+    "wr_mult": 0.92,
     "home": true,
     "kickoff": "2026-12-13T18:00Z"
    },
    "DEN": {
     "opp": "NYJ",
     "spread": -3.0,
-    "total": 42.5,
-    "implied": 22.8,
-    "mult": 1.034,
-    "rb_mult": 1.034,
-    "wr_mult": 1.034,
+    "total": 43.5,
+    "implied": 23.2,
+    "mult": 1.057,
+    "rb_mult": 1.057,
+    "wr_mult": 1.057,
     "home": false,
     "kickoff": "2026-12-13T18:00Z"
    },
@@ -2441,69 +2420,7 @@
    }
   ]
  },
- "highlights": [
-  {
-   "game": "MIN @ NE",
-   "kind": "recap",
-   "headline": "Minnesota Vikings vs. New England Patriots: Game Highlights",
-   "video_url": "https://www.espn.com/video/clip/_/id/50748887/game-highlights",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1211/625a4732-4b2b-4fe3-9c7d-03f86ba53ad5/625a4732-4b2b-4fe3-9c7d-03f86ba53ad5.jpg",
-   "players": [
-    "Minnesota Vikings"
-   ],
-   "owners": [
-    "raymondfeltons"
-   ]
-  },
-  {
-   "game": "MIN @ NE",
-   "kind": "play",
-   "headline": "Kirk Cousins picked off twice in the first half by Pats",
-   "video_url": "https://www.espn.com/video/clip/_/id/50747353/kirk-cousins-picked-twice-first-half-pats",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1210/922ef73a4a2c4e75a62ccb577bbadca51271/922ef73a4a2c4e75a62ccb577bbadca51271.jpg",
-   "players": [
-    "Kirk Cousins"
-   ],
-   "owners": [
-    "KamarasNuts"
-   ]
-  },
-  {
-   "game": "MIN @ NE",
-   "kind": "play",
-   "headline": "Vikings deploy trickery to set up a Jordan Mason TD",
-   "video_url": "https://www.espn.com/video/clip/_/id/50748126/vikings-deploy-trickery-set-jordan-mason-td",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1210/4e70fc65b7854eb888d8091b2a3125ab1340/4e70fc65b7854eb888d8091b2a3125ab1340.jpg",
-   "players": [
-    "Jordan Mason"
-   ],
-   "owners": [
-    "J2Money"
-   ]
-  },
-  {
-   "game": "MIN @ NE",
-   "kind": "play",
-   "headline": "Aaron Jones Sr. loses the ball and the Patriots' defense recovers it",
-   "video_url": "https://www.espn.com/video/clip/_/id/50748334/aaron-jones-sr-loses-ball-patriots-defense-recovers-it",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1211/3189038f-31c4-4444-8d15-1e582bc1b82b/3189038f-31c4-4444-8d15-1e582bc1b82b.jpg",
-   "players": [
-    "Aaron Jones Sr."
-   ],
-   "owners": [
-    "Ulyssesbo"
-   ]
-  },
-  {
-   "game": "MIN @ NE",
-   "kind": "play",
-   "headline": "Jacob Thomas comes up with a game-sealing INT for the Vikings",
-   "video_url": "https://www.espn.com/video/clip/_/id/50748817/jacob-thomas-comes-game-sealing-int-vikings",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1210/186433b51b5643f4871f1bef7c2f61c31415/186433b51b5643f4871f1bef7c2f61c31415.jpg",
-   "players": [],
-   "owners": []
-  }
- ],
+ "highlights": [],
  "recaps": [
   {
    "game": "MIN @ NE",
