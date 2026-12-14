@@ -4,8 +4,8 @@
  "week": 14,
  "sims": 10000,
  "user_team": "uaintgotjuicehoeido",
- "generated_at": "2026-12-14T16:38:23Z",
- "live_fetched_at": "2026-12-14T16:37:37Z",
+ "generated_at": "2026-12-14T22:03:04Z",
+ "live_fetched_at": "2026-12-14T22:00:15Z",
  "live_games": {
   "final": [
    "ATL",
@@ -626,8 +626,8 @@
       "nfl": "MIN",
       "pts": 11.8,
       "state": "final",
-      "inj": "Out",
-      "inj_type": ""
+      "inj": null,
+      "inj_type": null
      },
      {
       "pid": "11628",
@@ -693,16 +693,6 @@
       "state": "final",
       "inj": "Questionable",
       "inj_type": "Hamstring"
-     },
-     {
-      "pid": "6794",
-      "name": "Justin Jefferson",
-      "pos": "WR",
-      "nfl": "MIN",
-      "pts": 11.8,
-      "state": "final",
-      "inj": "Out",
-      "inj_type": ""
      }
     ]
    }
@@ -1079,8 +1069,8 @@
       "nfl": "GB",
       "pts": 6.7,
       "state": "final",
-      "inj": "Doubtful",
-      "inj_type": "Knee"
+      "inj": "Out",
+      "inj_type": "Knee - MCL"
      },
      {
       "pid": "8155",
@@ -1124,8 +1114,8 @@
       "nfl": "GB",
       "pts": 6.7,
       "state": "final",
-      "inj": "Doubtful",
-      "inj_type": "Knee"
+      "inj": "Out",
+      "inj_type": "Knee - MCL"
      }
     ]
    }
@@ -1308,11 +1298,21 @@
       "state": "final",
       "inj": null,
       "inj_type": null
+     },
+     {
+      "pid": "JAX",
+      "name": "Jacksonville Jaguars",
+      "pos": "DEF",
+      "nfl": "JAX",
+      "pts": 0.0,
+      "state": "todo",
+      "inj": null,
+      "inj_type": null
      }
     ],
     "done": 7,
     "in_play": 0,
-    "to_play": 0,
+    "to_play": 1,
     "alerts": []
    }
   },
@@ -1394,7 +1394,7 @@
       "pts": 5.4,
       "state": "final",
       "inj": "Questionable",
-      "inj_type": "Ribs"
+      "inj_type": "Concussion"
      },
      {
       "pid": "6083",
@@ -1429,7 +1429,7 @@
       "pts": 5.4,
       "state": "final",
       "inj": "Questionable",
-      "inj_type": "Ribs"
+      "inj_type": "Concussion"
      }
     ]
    },
@@ -1634,28 +1634,12 @@
    "owner": "ryancrabbe"
   },
   {
-   "team": "CLE",
-   "player": "Justin Jefferson",
-   "status": "Out",
-   "type": "",
-   "game": "ATL @ CLE",
-   "owner": "Ulyssesbo"
-  },
-  {
    "team": "DET",
    "player": "Sione Vaki",
    "status": "Questionable",
-   "type": "Ribs",
+   "type": "Concussion",
    "game": "TEN @ DET",
    "owner": "uaintgotjuicehoeido"
-  },
-  {
-   "team": "DET",
-   "player": "Jahmyr Gibbs",
-   "status": "Out",
-   "type": "Ankle",
-   "game": "TEN @ DET",
-   "owner": "kisiluv"
   },
   {
    "team": "MIA",
@@ -1667,25 +1651,25 @@
   },
   {
    "team": "CHI",
-   "player": "D'Andre Swift",
-   "status": "Out",
-   "type": "Knee",
-   "game": "CHI @ MIA",
-   "owner": "J2Money"
-  },
-  {
-   "team": "CHI",
    "player": "Colston Loveland",
    "status": "Out",
-   "type": "Knee",
+   "type": "Knee - MCL",
    "game": "CHI @ MIA",
    "owner": "uaintgotjuicehoeido"
   },
   {
+   "team": "LAR",
+   "player": "Davante Adams",
+   "status": "Injured Reserve",
+   "type": "Hamstring",
+   "game": "LAR @ SF",
+   "owner": "kisiluv"
+  },
+  {
    "team": "GB",
    "player": "Tucker Kraft",
-   "status": "Doubtful",
-   "type": "Knee",
+   "status": "Out",
+   "type": "Knee - MCL",
    "game": "BUF @ GB",
    "owner": "KamarasNuts"
   },
@@ -1723,22 +1707,6 @@
   },
   {
    "team": "MIN",
-   "player": "Josh Oliver",
-   "status": "Injured Reserve",
-   "type": "Biceps",
-   "game": "MIN @ NE",
-   "owner": null
-  },
-  {
-   "team": "MIN",
-   "player": "Gavin Bartholomew",
-   "status": "Out",
-   "type": "Knee - MCL",
-   "game": "MIN @ NE",
-   "owner": null
-  },
-  {
-   "team": "MIN",
    "player": "Myles Price",
    "status": "Out",
    "type": "Groin",
@@ -1750,6 +1718,30 @@
    "player": "Isaiah Rodgers",
    "status": "Out",
    "type": "Thigh",
+   "game": "MIN @ NE",
+   "owner": null
+  },
+  {
+   "team": "MIN",
+   "player": "Andrew Van Ginkel",
+   "status": "Out",
+   "type": "Shoulder",
+   "game": "MIN @ NE",
+   "owner": null
+  },
+  {
+   "team": "MIN",
+   "player": "Josh Oliver",
+   "status": "Injured Reserve",
+   "type": "Biceps",
+   "game": "MIN @ NE",
+   "owner": null
+  },
+  {
+   "team": "MIN",
+   "player": "Gavin Bartholomew",
+   "status": "Out",
+   "type": "Knee - MCL",
    "game": "MIN @ NE",
    "owner": null
   },
@@ -1768,26 +1760,34 @@
    "type": "Wrist",
    "game": "KC @ CIN",
    "owner": null
+  },
+  {
+   "team": "CIN",
+   "player": "Erick All Jr.",
+   "status": "Injured Reserve",
+   "type": "Knee - ACL",
+   "game": "KC @ CIN",
+   "owner": null
   }
  ],
  "market": {
   "lines": {
    "JAX": {
     "opp": "PIT",
-    "spread": -6.0,
+    "spread": -5.5,
     "total": 37.5,
-    "implied": 21.8,
-    "mult": 0.989,
-    "rb_mult": 0.989,
-    "wr_mult": 0.989,
+    "implied": 21.5,
+    "mult": 0.977,
+    "rb_mult": 0.977,
+    "wr_mult": 0.977,
     "home": true,
     "kickoff": "2026-12-15T01:15Z"
    },
    "PIT": {
     "opp": "JAX",
-    "spread": 6.0,
+    "spread": 5.5,
     "total": 37.5,
-    "implied": 15.8,
+    "implied": 16.0,
     "mult": 0.85,
     "rb_mult": 0.85,
     "wr_mult": 0.85,
