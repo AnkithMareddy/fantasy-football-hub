@@ -4,8 +4,8 @@
  "week": 15,
  "sims": 10000,
  "user_team": "uaintgotjuicehoeido",
- "generated_at": "2026-12-15T22:02:31Z",
- "live_fetched_at": "2026-12-15T22:00:09Z",
+ "generated_at": "2026-12-16T01:38:29Z",
+ "live_fetched_at": "2026-12-16T01:37:35Z",
  "live_games": {
   "final": [],
   "live": []
@@ -353,20 +353,20 @@
    "owner": "joshsandorra"
   },
   {
-   "team": "CHI",
-   "player": "Colston Loveland",
-   "status": "Out",
-   "type": "Knee - MCL",
-   "game": "CHI @ MIA",
-   "owner": "uaintgotjuicehoeido"
+   "team": "SF",
+   "player": "Deebo Samuel Sr.",
+   "status": "Questionable",
+   "type": "Shoulder",
+   "game": "LAR @ SF",
+   "owner": "ak81"
   },
   {
-   "team": "CHI",
-   "player": "D'Andre Swift",
+   "team": "SF",
+   "player": "Mike Evans",
    "status": "Questionable",
-   "type": "Knee",
-   "game": "CHI @ MIA",
-   "owner": "J2Money"
+   "type": "Achilles",
+   "game": "LAR @ SF",
+   "owner": "Ulyssesbo"
   },
   {
    "team": "LAR",
@@ -434,17 +434,17 @@
   },
   {
    "team": "MIN",
-   "player": "Andrew Van Ginkel",
+   "player": "Gavin Bartholomew",
    "status": "Injured Reserve",
-   "type": "Shoulder",
+   "type": "Knee - MCL",
    "game": "MIN @ NE",
    "owner": null
   },
   {
    "team": "MIN",
-   "player": "Gavin Bartholomew",
+   "player": "Andrew Van Ginkel",
    "status": "Injured Reserve",
-   "type": "Knee - MCL",
+   "type": "Shoulder",
    "game": "MIN @ NE",
    "owner": null
   },
@@ -574,22 +574,22 @@
    "TEN": {
     "opp": "IND",
     "spread": -1.5,
-    "total": 48.5,
-    "implied": 25.0,
-    "mult": 1.136,
-    "rb_mult": 1.136,
-    "wr_mult": 1.136,
+    "total": 47.5,
+    "implied": 24.5,
+    "mult": 1.114,
+    "rb_mult": 1.114,
+    "wr_mult": 1.114,
     "home": true,
     "kickoff": "2026-12-20T18:00Z"
    },
    "IND": {
     "opp": "TEN",
     "spread": 1.5,
-    "total": 48.5,
-    "implied": 23.5,
-    "mult": 1.068,
-    "rb_mult": 1.068,
-    "wr_mult": 1.068,
+    "total": 47.5,
+    "implied": 23.0,
+    "mult": 1.045,
+    "rb_mult": 1.045,
+    "wr_mult": 1.045,
     "home": false,
     "kickoff": "2026-12-20T18:00Z"
    },
@@ -727,42 +727,42 @@
    },
    "ARI": {
     "opp": "NYJ",
-    "spread": 3.5,
+    "spread": 4.5,
     "total": 43.5,
-    "implied": 20.0,
-    "mult": 0.909,
-    "rb_mult": 0.909,
-    "wr_mult": 0.909,
+    "implied": 19.5,
+    "mult": 0.886,
+    "rb_mult": 0.886,
+    "wr_mult": 0.886,
     "home": true,
     "kickoff": "2026-12-20T21:05Z"
    },
    "NYJ": {
     "opp": "ARI",
-    "spread": -3.5,
+    "spread": -4.5,
     "total": 43.5,
-    "implied": 23.5,
-    "mult": 1.068,
-    "rb_mult": 1.068,
-    "wr_mult": 1.068,
+    "implied": 24.0,
+    "mult": 1.091,
+    "rb_mult": 1.091,
+    "wr_mult": 1.091,
     "home": false,
     "kickoff": "2026-12-20T21:05Z"
    },
    "LV": {
     "opp": "DEN",
     "spread": 6.5,
-    "total": 45.5,
-    "implied": 19.5,
-    "mult": 0.886,
-    "rb_mult": 0.886,
-    "wr_mult": 0.886,
+    "total": 44.5,
+    "implied": 19.0,
+    "mult": 0.864,
+    "rb_mult": 0.864,
+    "wr_mult": 0.864,
     "home": true,
     "kickoff": "2026-12-20T21:25Z"
    },
    "DEN": {
     "opp": "LV",
     "spread": -6.5,
-    "total": 45.5,
-    "implied": 26.0,
+    "total": 44.5,
+    "implied": 25.5,
     "mult": 1.15,
     "rb_mult": 1.15,
     "wr_mult": 1.15,
@@ -1277,41 +1277,6 @@
  },
  "highlights": [
   {
-   "game": "IND @ PHI",
-   "kind": "recap",
-   "headline": "Indianapolis Colts vs. Philadelphia Eagles - Game Highlights",
-   "video_url": "https://www.espn.com/video/clip/_/id/50773686/indianapolis-colts-vs-philadelphia-eagles-game-highlights",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/fa4f9ce8-15fd-48a1-832a-ba0c9e24c04c/fa4f9ce8-15fd-48a1-832a-ba0c9e24c04c.jpg",
-   "players": [
-    "Philadelphia Eagles"
-   ],
-   "owners": [
-    "uaintgotjuicehoeido"
-   ]
-  },
-  {
-   "game": "LAC @ LV",
-   "kind": "recap",
-   "headline": "Los Angeles Chargers vs. Las Vegas Raiders: Game Highlights",
-   "video_url": "https://www.espn.com/video/clip/_/id/50775470/game-highlights",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1214/c8d899dc-39c5-4211-8466-9239582e4197/c8d899dc-39c5-4211-8466-9239582e4197.jpg",
-   "players": [],
-   "owners": []
-  },
-  {
-   "game": "NYG @ SEA",
-   "kind": "recap",
-   "headline": "New York Giants vs. Seattle Seahawks: Game Highlights",
-   "video_url": "https://www.espn.com/video/clip/_/id/50775549/game-highlights",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1214/bb395fdf-310c-478b-b275-ca23c89fc97c/bb395fdf-310c-478b-b275-ca23c89fc97c.jpg",
-   "players": [
-    "Seattle Seahawks"
-   ],
-   "owners": [
-    "ak81"
-   ]
-  },
-  {
    "game": "ATL @ CLE",
    "kind": "play",
    "headline": "'Get Up' crew full of praise for Shedeur Sanders after win over Falcons",
@@ -1468,176 +1433,20 @@
    ]
   },
   {
-   "game": "LAC @ LV",
-   "kind": "play",
-   "headline": "Quentin Johnston breaks a tackle, turns on the jets for a 70-yard Chargers TD",
-   "video_url": "https://www.espn.com/video/clip/_/id/50773637/quentin-johnston-breaks-tackle-turns-jets-70-yard-chargers-td",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/17254c07-30e5-41f9-9bf2-bf6ccbe1bb81/17254c07-30e5-41f9-9bf2-bf6ccbe1bb81.jpg",
-   "players": [],
-   "owners": []
-  },
-  {
-   "game": "LAC @ LV",
-   "kind": "play",
-   "headline": "Justin Herbert connects with Oronde Gadsen for his 3rd passing TD of game",
-   "video_url": "https://www.espn.com/video/clip/_/id/50774589/justin-herbert-connects-oronde-gadsen-3rd-passing-td-game",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/602fd10f-1e8d-4cc0-9e02-b52ef7476525/602fd10f-1e8d-4cc0-9e02-b52ef7476525.jpg",
-   "players": [],
-   "owners": []
-  },
-  {
-   "game": "LAC @ LV",
-   "kind": "play",
-   "headline": "Live on CBS: Omarion Hampton extends the lead for the Chargers",
-   "video_url": "https://www.espn.com/video/clip/_/id/50775078/omarion-hampton-extends-lead-chargers",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/c4a035a7-93bd-4fb8-9925-3e056019b0e0/c4a035a7-93bd-4fb8-9925-3e056019b0e0.jpg",
-   "players": [
-    "Omarion Hampton"
-   ],
-   "owners": [
-    "zachschumann"
-   ]
-  },
-  {
-   "game": "LAC @ LV",
-   "kind": "play",
-   "headline": "Raiders' onside kick attempt goes hilariously wrong as Chargers score TD",
-   "video_url": "https://www.espn.com/video/clip/_/id/50775293/raiders-onside-kick-attempt-goes-hilariously-wrong-chargers-score-td",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/8c7e98baf2f44ddfbb3409edfd1a6c5a1184/8c7e98baf2f44ddfbb3409edfd1a6c5a1184.jpg",
-   "players": [],
-   "owners": []
-  },
-  {
-   "game": "LAR @ SF",
-   "kind": "play",
-   "headline": "49ers take down Rams to clinch NFC West crown",
-   "video_url": "https://www.espn.com/video/clip/_/id/50775267/49ers-take-rams-clinch-nfc-west-crown",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1214/679b2299-fbef-4d14-a431-935245352457/679b2299-fbef-4d14-a431-935245352457.jpg",
-   "players": [],
-   "owners": []
-  },
-  {
-   "game": "LAR @ SF",
-   "kind": "play",
-   "headline": "Brock Purdy finds George Kittle for a 49ers TD",
-   "video_url": "https://www.espn.com/video/clip/_/id/50773901/brock-purdy-finds-george-kittle-49ers-td",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/f1158304-5dc0-4915-bf1c-de014d2d0f48/f1158304-5dc0-4915-bf1c-de014d2d0f48.jpg",
-   "players": [
-    "George Kittle",
-    "Brock Purdy"
-   ],
-   "owners": [
-    "KamarasNuts",
-    "raymondfeltons"
-   ]
-  },
-  {
-   "game": "LAR @ SF",
-   "kind": "play",
-   "headline": "Purdy zips it to Juszczyk to pad 49ers' lead",
-   "video_url": "https://www.espn.com/video/clip/_/id/50774024/purdy-zips-juszczyk-pad-49ers-lead",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/a568e184-1590-44fe-b292-212dea40970d/a568e184-1590-44fe-b292-212dea40970d.jpg",
-   "players": [],
-   "owners": []
-  },
-  {
-   "game": "LAR @ SF",
-   "kind": "play",
-   "headline": "Upton Stout picks off Matthew Stafford in the 4th quarter",
-   "video_url": "https://www.espn.com/video/clip/_/id/50775277/upton-stout-picks-matthew-stafford-4th-quarter",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1214/459f2482-cf18-4ff7-bc9a-98c647e95a64/459f2482-cf18-4ff7-bc9a-98c647e95a64.jpg",
-   "players": [
-    "Matthew Stafford"
-   ],
-   "owners": [
-    "J2Money"
-   ]
-  },
-  {
-   "game": "LAR @ SF",
-   "kind": "play",
-   "headline": "Blake Corum breaks free for a huge Rams gain",
-   "video_url": "https://www.espn.com/video/clip/_/id/50775335/blake-corum-breaks-free-huge-rams-gain",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1214/51f1f09c-ffa1-49b6-bc2f-2e95104411d8/51f1f09c-ffa1-49b6-bc2f-2e95104411d8.jpg",
-   "players": [
-    "Blake Corum"
-   ],
-   "owners": [
-    "Gujju8"
-   ]
-  },
-  {
    "game": "NO @ CAR",
    "kind": "play",
-   "headline": "Jordan Tyson hauls in 1st career TD for Saints",
-   "video_url": "https://www.espn.com/video/clip/_/id/50771583/jordan-tyson-hauls-1st-career-td-saints",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/11cda600-a256-4fdf-8a8c-1c51cb7aca03/11cda600-a256-4fdf-8a8c-1c51cb7aca03.jpg",
+   "headline": "Saints suffer another lost season after defeat to Panthers",
+   "video_url": "https://www.espn.com/video/clip/_/id/50780929/saints-suffer-another-lost-season-defeat-panthers",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/dm_261214_Saints_lose_to_Panthers_IA/dm_261214_Saints_lose_to_Panthers_IA.jpg",
    "players": [],
    "owners": []
   },
   {
    "game": "NYG @ SEA",
    "kind": "play",
-   "headline": "Cooper Kupp hauls in a tough TD for Seattle",
-   "video_url": "https://www.espn.com/video/clip/_/id/50774253/cooper-kupp-hauls-tough-td-seattle",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/a3a89c6c-dcde-4856-8f35-c89fff2acd79/a3a89c6c-dcde-4856-8f35-c89fff2acd79.jpg",
-   "players": [],
-   "owners": []
-  },
-  {
-   "game": "NYG @ SEA",
-   "kind": "play",
-   "headline": "Jaxon Smith-Njigba hauls in cinematic TD in corner of end zone",
-   "video_url": "https://www.espn.com/video/clip/_/id/50774579/jaxon-smith-njigba-hauls-cinematic-td-corner-end-zone",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/9af32d5e-57ea-4666-94f6-b2bf2b0cf1c7/9af32d5e-57ea-4666-94f6-b2bf2b0cf1c7.jpg",
-   "players": [
-    "Jaxon Smith-Njigba"
-   ],
-   "owners": [
-    "joshsandorra"
-   ]
-  },
-  {
-   "game": "NYG @ SEA",
-   "kind": "play",
-   "headline": "Jaxon Smith-Njigba ducks under defender for his 2nd TD",
-   "video_url": "https://www.espn.com/video/clip/_/id/50775159/jaxon-smith-njigba-ducks-defender-2nd-td",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1214/9282d49e-237a-4f2f-917f-78bff70d603b/9282d49e-237a-4f2f-917f-78bff70d603b.jpg",
-   "players": [
-    "Jaxon Smith-Njigba"
-   ],
-   "owners": [
-    "joshsandorra"
-   ]
-  },
-  {
-   "game": "NYG @ SEA",
-   "kind": "play",
-   "headline": "Jaxon Smith-Njigba takes his 3rd TD 89 yards to the house",
-   "video_url": "https://www.espn.com/video/clip/_/id/50775303/jaxon-smith-njigba-takes-3rd-td-89-yards-house",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/813ebe0ea67b416d81519d031d90338c1186/813ebe0ea67b416d81519d031d90338c1186.jpg",
-   "players": [
-    "Jaxon Smith-Njigba"
-   ],
-   "owners": [
-    "joshsandorra"
-   ]
-  },
-  {
-   "game": "NYG @ SEA",
-   "kind": "play",
-   "headline": "Jameis Winston fumbles snap, then throws INT in the end zone",
-   "video_url": "https://www.espn.com/video/clip/_/id/50775507/jameis-winston-fumbles-snap-throws-int-end-zone",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1214/da0c8e8b-5047-4fb3-9043-4198e7370ec5/da0c8e8b-5047-4fb3-9043-4198e7370ec5.jpg",
-   "players": [],
-   "owners": []
-  },
-  {
-   "game": "NYG @ SEA",
-   "kind": "play",
-   "headline": "JSN torches Giants with 171 yards, 3 TDs in blowout win",
-   "video_url": "https://www.espn.com/video/clip/_/id/50775829/jsn-torches-giants-171-yards-3-tds-blowout-win",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/d11a426836644b5ba0fa515de3b50f721198/d11a426836644b5ba0fa515de3b50f721198.jpg",
+   "headline": "How the Giants loss to Seahawks affects NFC East battle",
+   "video_url": "https://www.espn.com/video/clip/_/id/50780344/how-giants-loss-seahawks-affects-nfc-east-battle",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/dm_261214_Giants_lose_to_Seahawks_IA/dm_261214_Giants_lose_to_Seahawks_IA.jpg",
    "players": [],
    "owners": []
   },
