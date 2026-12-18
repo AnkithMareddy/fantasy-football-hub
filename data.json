@@ -4,8 +4,8 @@
  "week": 15,
  "sims": 10000,
  "user_team": "uaintgotjuicehoeido",
- "generated_at": "2026-12-17T13:01:53Z",
- "live_fetched_at": "2026-12-17T13:00:11Z",
+ "generated_at": "2026-12-18T13:02:01Z",
+ "live_fetched_at": "2026-12-18T13:00:17Z",
  "live_games": {
   "final": [],
   "live": []
@@ -82,7 +82,7 @@
    "proj_l": 6.0,
    "playoff_pct": 100.0,
    "bye_pct": 0.0,
-   "title_pct": 24.3,
+   "title_pct": 23.4,
    "is_user": false,
    "actual_w": 8,
    "actual_l": 6,
@@ -96,7 +96,7 @@
    "proj_l": 2.0,
    "playoff_pct": 100.0,
    "bye_pct": 100.0,
-   "title_pct": 22.7,
+   "title_pct": 23.0,
    "is_user": false,
    "actual_w": 12,
    "actual_l": 2,
@@ -110,7 +110,7 @@
    "proj_l": 5.0,
    "playoff_pct": 100.0,
    "bye_pct": 100.0,
-   "title_pct": 19.5,
+   "title_pct": 19.7,
    "is_user": false,
    "actual_w": 9,
    "actual_l": 5,
@@ -124,7 +124,7 @@
    "proj_l": 6.0,
    "playoff_pct": 100.0,
    "bye_pct": 0.0,
-   "title_pct": 12.6,
+   "title_pct": 14.2,
    "is_user": false,
    "actual_w": 8,
    "actual_l": 6,
@@ -138,7 +138,7 @@
    "proj_l": 7.0,
    "playoff_pct": 100.0,
    "bye_pct": 0.0,
-   "title_pct": 12.1,
+   "title_pct": 11.5,
    "is_user": false,
    "actual_w": 7,
    "actual_l": 7,
@@ -152,7 +152,7 @@
    "proj_l": 6.0,
    "playoff_pct": 100.0,
    "bye_pct": 0.0,
-   "title_pct": 8.9,
+   "title_pct": 8.2,
    "is_user": true,
    "actual_w": 8,
    "actual_l": 6,
@@ -245,32 +245,132 @@
   }
  ],
  "matchups": [],
- "top_performers": [],
- "injuries": [],
+ "top_performers": [
+  {
+   "name": "Christian McCaffrey",
+   "team": "SF",
+   "pts": 24.7,
+   "owner": "uaintgotjuicehoeido"
+  },
+  {
+   "name": "Brock Purdy",
+   "team": "SF",
+   "pts": 22.6,
+   "owner": "KamarasNuts"
+  },
+  {
+   "name": "Justin Herbert",
+   "team": "LAC",
+   "pts": 20.4,
+   "owner": null
+  },
+  {
+   "name": "Charlie Kolar",
+   "team": "LAC",
+   "pts": 13.7,
+   "owner": null
+  },
+  {
+   "name": "Mike Evans",
+   "team": "SF",
+   "pts": 13.1,
+   "owner": "Ulyssesbo"
+  },
+  {
+   "name": "Derius Davis",
+   "team": "LAC",
+   "pts": 12.4,
+   "owner": null
+  },
+  {
+   "name": "George Kittle",
+   "team": "SF",
+   "pts": 11.8,
+   "owner": "raymondfeltons"
+  },
+  {
+   "name": "Quentin Johnston",
+   "team": "LAC",
+   "pts": 9.2,
+   "owner": null
+  },
+  {
+   "name": "Kaelon Black",
+   "team": "SF",
+   "pts": 9.1,
+   "owner": "raymondfeltons"
+  },
+  {
+   "name": "Kyle Juszczyk",
+   "team": "SF",
+   "pts": 7.6,
+   "owner": null
+  },
+  {
+   "name": "Deebo Samuel Sr.",
+   "team": "SF",
+   "pts": 7.5,
+   "owner": "ak81"
+  },
+  {
+   "name": "David Njoku",
+   "team": "LAC",
+   "pts": 6.8,
+   "owner": null
+  }
+ ],
+ "injuries": [
+  {
+   "team": "SF",
+   "player": "Deebo Samuel Sr.",
+   "status": "Questionable",
+   "type": "Shoulder",
+   "game": "SF @ LAC",
+   "owner": "ak81"
+  },
+  {
+   "team": "SF",
+   "player": "Mike Evans",
+   "status": "Questionable",
+   "type": "Achilles",
+   "game": "SF @ LAC",
+   "owner": "Ulyssesbo"
+  },
+  {
+   "team": "LAC",
+   "player": "Donte Jackson",
+   "status": "Questionable",
+   "type": "Hamstring",
+   "game": "SF @ LAC",
+   "owner": null
+  },
+  {
+   "team": "LAC",
+   "player": "RJ Mickens",
+   "status": "Questionable",
+   "type": "Lower Leg",
+   "game": "SF @ LAC",
+   "owner": null
+  },
+  {
+   "team": "LAC",
+   "player": "Tre' Harris",
+   "status": "Out",
+   "type": "Back",
+   "game": "SF @ LAC",
+   "owner": null
+  },
+  {
+   "team": "LAC",
+   "player": "Kimani Vidal",
+   "status": "Out",
+   "type": "Knee - MCL",
+   "game": "SF @ LAC",
+   "owner": null
+  }
+ ],
  "market": {
   "lines": {
-   "LAC": {
-    "opp": "SF",
-    "spread": 10.5,
-    "total": 50.5,
-    "implied": 20.0,
-    "mult": 0.909,
-    "rb_mult": 0.859,
-    "wr_mult": 0.959,
-    "home": true,
-    "kickoff": "2026-12-18T01:15Z"
-   },
-   "SF": {
-    "opp": "LAC",
-    "spread": -10.5,
-    "total": 50.5,
-    "implied": 30.5,
-    "mult": 1.15,
-    "rb_mult": 1.15,
-    "wr_mult": 1.1,
-    "home": false,
-    "kickoff": "2026-12-18T01:15Z"
-   },
    "PHI": {
     "opp": "SEA",
     "spread": 11.5,
@@ -471,23 +571,23 @@
    },
    "HOU": {
     "opp": "JAX",
-    "spread": -3.0,
-    "total": 42.5,
-    "implied": 22.8,
-    "mult": 1.034,
-    "rb_mult": 1.034,
-    "wr_mult": 1.034,
+    "spread": -3.5,
+    "total": 41.5,
+    "implied": 22.5,
+    "mult": 1.023,
+    "rb_mult": 1.023,
+    "wr_mult": 1.023,
     "home": true,
     "kickoff": "2026-12-20T18:00Z"
    },
    "JAX": {
     "opp": "HOU",
-    "spread": 3.0,
-    "total": 42.5,
-    "implied": 19.8,
-    "mult": 0.898,
-    "rb_mult": 0.898,
-    "wr_mult": 0.898,
+    "spread": 3.5,
+    "total": 41.5,
+    "implied": 19.0,
+    "mult": 0.864,
+    "rb_mult": 0.864,
+    "wr_mult": 0.864,
     "home": false,
     "kickoff": "2026-12-20T18:00Z"
    },
@@ -620,21 +720,22 @@
    11,
    12,
    13,
-   14
+   14,
+   15
   ],
   "teams": [
    {
     "team": "SF",
-    "plays": 783,
-    "pass_rate": 0.522,
-    "early_down_pass_rate": 0.48,
-    "redzone_pass_rate": 0.489,
-    "redzone_plays": 141,
-    "xpass_residual": -0.009,
-    "epa_per_play_off": 0.184,
-    "epa_per_play_def": -0.03,
-    "shotgun_rate": 0.496,
-    "no_huddle_rate": 0.023
+    "plays": 853,
+    "pass_rate": 0.521,
+    "early_down_pass_rate": 0.476,
+    "redzone_pass_rate": 0.484,
+    "redzone_plays": 153,
+    "xpass_residual": -0.006,
+    "epa_per_play_off": 0.177,
+    "epa_per_play_def": -0.042,
+    "shotgun_rate": 0.497,
+    "no_huddle_rate": 0.025
    },
    {
     "team": "DAL",
@@ -1028,21 +1129,90 @@
    },
    {
     "team": "LAC",
-    "plays": 787,
-    "pass_rate": 0.531,
-    "early_down_pass_rate": 0.452,
-    "redzone_pass_rate": 0.486,
-    "redzone_plays": 107,
-    "xpass_residual": -0.15,
-    "epa_per_play_off": -0.112,
-    "epa_per_play_def": 0.027,
-    "shotgun_rate": 0.677,
-    "no_huddle_rate": 0.061
+    "plays": 854,
+    "pass_rate": 0.549,
+    "early_down_pass_rate": 0.472,
+    "redzone_pass_rate": 0.5,
+    "redzone_plays": 118,
+    "xpass_residual": -0.132,
+    "epa_per_play_off": -0.117,
+    "epa_per_play_def": 0.032,
+    "shotgun_rate": 0.684,
+    "no_huddle_rate": 0.073
    }
   ]
  },
- "highlights": [],
- "recaps": [],
+ "highlights": [
+  {
+   "game": "SF @ LAC",
+   "kind": "play",
+   "headline": "49ers take down Chargers to improve to 13-1",
+   "video_url": "https://www.espn.com/video/clip/_/id/50815370/49ers-take-chargers-improve-13-1",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1218/7b212462-e316-4c1c-8bcf-c7127431ff52/7b212462-e316-4c1c-8bcf-c7127431ff52.jpg",
+   "players": [],
+   "owners": []
+  },
+  {
+   "game": "SF @ LAC",
+   "kind": "play",
+   "headline": "Christian McCaffrey races up sideline for 50-yard TD",
+   "video_url": "https://www.espn.com/video/clip/_/id/50814195/christian-mccaffrey-races-sideline-50-yard-td",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/e071183ba3964c16920e79e3e0dab5b31256/e071183ba3964c16920e79e3e0dab5b31256.jpg",
+   "players": [
+    "Christian McCaffrey"
+   ],
+   "owners": [
+    "uaintgotjuicehoeido"
+   ]
+  },
+  {
+   "game": "SF @ LAC",
+   "kind": "play",
+   "headline": "Justin Herbert delivers a Chargers TD under duress to Charlie Kolar",
+   "video_url": "https://www.espn.com/video/clip/_/id/50814239/justin-herbert-delivers-chargers-td-duress-charlie-kolar",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/5fb12e512db443ad98747b20df8216271269/5fb12e512db443ad98747b20df8216271269.jpg",
+   "players": [],
+   "owners": []
+  },
+  {
+   "game": "SF @ LAC",
+   "kind": "play",
+   "headline": "Kaelon Black speeds in for a 49ers TD",
+   "video_url": "https://www.espn.com/video/clip/_/id/50814318/kaelon-black-speeds-49ers-td",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ad5e1bcd958646ed83e8713e77c22ef41270/ad5e1bcd958646ed83e8713e77c22ef41270.jpg",
+   "players": [
+    "Kaelon Black"
+   ],
+   "owners": [
+    "raymondfeltons"
+   ]
+  },
+  {
+   "game": "SF @ LAC",
+   "kind": "play",
+   "headline": "Purdy throws dart to Kittle to extend 49ers' lead",
+   "video_url": "https://www.espn.com/video/clip/_/id/50814480/purdy-throws-dart-kittle-extend-49ers-lead",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/dab5441d505e49b8a545c78147dc12ac1418/dab5441d505e49b8a545c78147dc12ac1418.jpg",
+   "players": [],
+   "owners": []
+  },
+  {
+   "game": "SF @ LAC",
+   "kind": "play",
+   "headline": "Purdy finds Juszczyk for his third passing TD",
+   "video_url": "https://www.espn.com/video/clip/_/id/50814931/purdy-finds-juszczyk-third-passing-td",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/85284bfb062c42e88e90c473441dd2d01346/85284bfb062c42e88e90c473441dd2d01346.jpg",
+   "players": [],
+   "owners": []
+  }
+ ],
+ "recaps": [
+  {
+   "game": "SF @ LAC",
+   "headline": "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start",
+   "link": "https://www.espn.com/nfl/recap?gameId=401873124"
+  }
+ ],
  "weekly_awards": {
   "week": 14,
   "best_team": {
@@ -1307,6 +1477,78 @@
  "waivers": {
   "as_of_week": 15,
   "moves": [
+   {
+    "team": "ryancrabbe",
+    "added": [
+     {
+      "name": "Tommy Tremble",
+      "pos": "TE"
+     }
+    ],
+    "dropped": [
+     {
+      "name": "Makai Lemon",
+      "pos": "WR"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1797563871440
+   },
+   {
+    "team": "kisiluv",
+    "added": [
+     {
+      "name": "Evan McPherson",
+      "pos": "K"
+     }
+    ],
+    "dropped": [
+     {
+      "name": "Cairo Santos",
+      "pos": "K"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1797555055272
+   },
+   {
+    "team": "Gujju8",
+    "added": [
+     {
+      "name": "Baker Mayfield",
+      "pos": "QB"
+     }
+    ],
+    "dropped": [
+     {
+      "name": "Brenton Strange",
+      "pos": "TE"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1797531127438
+   },
+   {
+    "team": "uaintgotjuicehoeido",
+    "added": [
+     {
+      "name": "Baltimore Ravens",
+      "pos": "DEF"
+     }
+    ],
+    "dropped": [
+     {
+      "name": "Philadelphia Eagles",
+      "pos": "DEF"
+     }
+    ],
+    "faab": 0,
+    "type": "waiver",
+    "created": 1797458448641
+   },
    {
     "team": "joshsandorra",
     "added": [
@@ -2194,73 +2436,6 @@
     "faab": 0,
     "type": "waiver",
     "created": 1796751047023
-   },
-   {
-    "team": "joshsandorra",
-    "added": [
-     {
-      "name": "Darren Waller",
-      "pos": "TE"
-     }
-    ],
-    "dropped": [
-     {
-      "name": "Jonathon Brooks",
-      "pos": "RB"
-     }
-    ],
-    "faab": 3,
-    "type": "waiver",
-    "created": 1796750473390
-   },
-   {
-    "team": "Gujju8",
-    "added": [
-     {
-      "name": "Pat Bryant",
-      "pos": "WR"
-     }
-    ],
-    "dropped": [
-     {
-      "name": "Cincinnati Bengals",
-      "pos": "DEF"
-     }
-    ],
-    "faab": 22,
-    "type": "waiver",
-    "created": 1796746567169
-   },
-   {
-    "team": "zachschumann",
-    "added": [],
-    "dropped": [
-     {
-      "name": "Mike Gesicki",
-      "pos": "TE"
-     }
-    ],
-    "faab": 0,
-    "type": "free_agent",
-    "created": 1796739543687
-   },
-   {
-    "team": "uaintgotjuicehoeido",
-    "added": [
-     {
-      "name": "Sione Vaki",
-      "pos": "RB"
-     }
-    ],
-    "dropped": [
-     {
-      "name": "Sam Roush",
-      "pos": "TE"
-     }
-    ],
-    "faab": 6,
-    "type": "waiver",
-    "created": 1796714034955
    }
   ],
   "faab_left": {
@@ -2325,13 +2500,13 @@
      "regression_case": 100.0
     },
     "title_pct": {
-     "baseline": 19.5,
-     "high_chaos": 20.8,
-     "healthy_world": 19.5,
-     "regression_case": 19.7
+     "baseline": 19.7,
+     "high_chaos": 20.0,
+     "healthy_world": 19.7,
+     "regression_case": 19.4
     },
     "playoff_spread": 0.0,
-    "title_spread": 1.3
+    "title_spread": 0.6
    },
    {
     "team": "ak81",
@@ -2342,13 +2517,13 @@
      "regression_case": 100.0
     },
     "title_pct": {
-     "baseline": 12.1,
-     "high_chaos": 12.0,
-     "healthy_world": 12.1,
-     "regression_case": 12.7
+     "baseline": 11.5,
+     "high_chaos": 12.3,
+     "healthy_world": 11.5,
+     "regression_case": 12.4
     },
     "playoff_spread": 0.0,
-    "title_spread": 0.7
+    "title_spread": 0.9
    },
    {
     "team": "kisiluv",
@@ -2359,13 +2534,13 @@
      "regression_case": 100.0
     },
     "title_pct": {
-     "baseline": 24.3,
-     "high_chaos": 20.7,
-     "healthy_world": 24.3,
-     "regression_case": 23.3
+     "baseline": 23.4,
+     "high_chaos": 21.1,
+     "healthy_world": 23.4,
+     "regression_case": 22.8
     },
     "playoff_spread": 0.0,
-    "title_spread": 3.6
+    "title_spread": 2.3
    },
    {
     "team": "Gujju8",
@@ -2376,13 +2551,13 @@
      "regression_case": 100.0
     },
     "title_pct": {
-     "baseline": 12.6,
-     "high_chaos": 13.1,
-     "healthy_world": 12.6,
-     "regression_case": 15.7
+     "baseline": 14.2,
+     "high_chaos": 13.9,
+     "healthy_world": 14.2,
+     "regression_case": 16.6
     },
     "playoff_spread": 0.0,
-    "title_spread": 3.1
+    "title_spread": 2.7
    },
    {
     "team": "uaintgotjuicehoeido",
@@ -2393,13 +2568,13 @@
      "regression_case": 100.0
     },
     "title_pct": {
-     "baseline": 8.9,
-     "high_chaos": 9.9,
-     "healthy_world": 8.9,
+     "baseline": 8.2,
+     "high_chaos": 9.5,
+     "healthy_world": 8.2,
      "regression_case": 4.3
     },
     "playoff_spread": 0.0,
-    "title_spread": 5.6
+    "title_spread": 5.2
    },
    {
     "team": "ryancrabbe",
@@ -2410,13 +2585,13 @@
      "regression_case": 100.0
     },
     "title_pct": {
-     "baseline": 22.7,
-     "high_chaos": 23.5,
-     "healthy_world": 22.7,
-     "regression_case": 24.3
+     "baseline": 23.0,
+     "high_chaos": 23.2,
+     "healthy_world": 23.0,
+     "regression_case": 24.5
     },
     "playoff_spread": 0.0,
-    "title_spread": 1.6
+    "title_spread": 1.5
    },
    {
     "team": "J2Money",
@@ -2530,7 +2705,7 @@
      "pod_w": 4,
      "pod_l": 2,
      "playoff_pct": 100.0,
-     "title_pct": 22.7,
+     "title_pct": 23.0,
      "actual_w": 12,
      "actual_l": 2
     },
@@ -2539,7 +2714,7 @@
      "pod_w": 3,
      "pod_l": 3,
      "playoff_pct": 100.0,
-     "title_pct": 12.6,
+     "title_pct": 14.2,
      "actual_w": 8,
      "actual_l": 6
     },
@@ -2548,7 +2723,7 @@
      "pod_w": 3,
      "pod_l": 3,
      "playoff_pct": 100.0,
-     "title_pct": 8.9,
+     "title_pct": 8.2,
      "actual_w": 8,
      "actual_l": 6
     },
@@ -2584,7 +2759,7 @@
      "pod_w": 5,
      "pod_l": 1,
      "playoff_pct": 100.0,
-     "title_pct": 19.5,
+     "title_pct": 19.7,
      "actual_w": 9,
      "actual_l": 5
     },
@@ -2638,7 +2813,7 @@
      "pod_w": 4,
      "pod_l": 2,
      "playoff_pct": 100.0,
-     "title_pct": 12.1,
+     "title_pct": 11.5,
      "actual_w": 7,
      "actual_l": 7
     },
@@ -2647,7 +2822,7 @@
      "pod_w": 3,
      "pod_l": 3,
      "playoff_pct": 100.0,
-     "title_pct": 24.3,
+     "title_pct": 23.4,
      "actual_w": 8,
      "actual_l": 6
     },
