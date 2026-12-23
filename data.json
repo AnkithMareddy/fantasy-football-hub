@@ -1,11 +1,11 @@
 {
  "league": "ShowMeYourTDs",
  "season": 2026,
- "week": 15,
+ "week": 16,
  "sims": 10000,
  "user_team": "uaintgotjuicehoeido",
- "generated_at": "2026-12-18T13:02:01Z",
- "live_fetched_at": "2026-12-18T13:00:17Z",
+ "generated_at": "2026-12-23T19:40:01Z",
+ "live_fetched_at": "2026-12-23T19:37:18Z",
  "live_games": {
   "final": [],
   "live": []
@@ -82,7 +82,7 @@
    "proj_l": 6.0,
    "playoff_pct": 100.0,
    "bye_pct": 0.0,
-   "title_pct": 23.4,
+   "title_pct": 40.1,
    "is_user": false,
    "actual_w": 8,
    "actual_l": 6,
@@ -90,46 +90,46 @@
    "faab": 0
   },
   {
-   "team": "ryancrabbe",
+   "team": "uaintgotjuicehoeido",
    "rank": 2,
+   "proj_w": 8.0,
+   "proj_l": 6.0,
+   "playoff_pct": 100.0,
+   "bye_pct": 0.0,
+   "title_pct": 22.1,
+   "is_user": true,
+   "actual_w": 8,
+   "actual_l": 6,
+   "pf": 1475.4,
+   "faab": 10
+  },
+  {
+   "team": "ryancrabbe",
+   "rank": 3,
    "proj_w": 12.0,
    "proj_l": 2.0,
    "playoff_pct": 100.0,
    "bye_pct": 100.0,
-   "title_pct": 23.0,
+   "title_pct": 21.8,
    "is_user": false,
    "actual_w": 12,
    "actual_l": 2,
    "pf": 1540.3,
-   "faab": 12
+   "faab": 0
   },
   {
    "team": "joshsandorra",
-   "rank": 3,
+   "rank": 4,
    "proj_w": 9.0,
    "proj_l": 5.0,
    "playoff_pct": 100.0,
    "bye_pct": 100.0,
-   "title_pct": 19.7,
+   "title_pct": 16.0,
    "is_user": false,
    "actual_w": 9,
    "actual_l": 5,
    "pf": 1432.3,
    "faab": 10
-  },
-  {
-   "team": "Gujju8",
-   "rank": 4,
-   "proj_w": 8.0,
-   "proj_l": 6.0,
-   "playoff_pct": 100.0,
-   "bye_pct": 0.0,
-   "title_pct": 14.2,
-   "is_user": false,
-   "actual_w": 8,
-   "actual_l": 6,
-   "pf": 1575.9,
-   "faab": 12
   },
   {
    "team": "ak81",
@@ -138,7 +138,7 @@
    "proj_l": 7.0,
    "playoff_pct": 100.0,
    "bye_pct": 0.0,
-   "title_pct": 11.5,
+   "title_pct": 0.0,
    "is_user": false,
    "actual_w": 7,
    "actual_l": 7,
@@ -146,18 +146,18 @@
    "faab": 41
   },
   {
-   "team": "uaintgotjuicehoeido",
+   "team": "Gujju8",
    "rank": 6,
    "proj_w": 8.0,
    "proj_l": 6.0,
    "playoff_pct": 100.0,
    "bye_pct": 0.0,
-   "title_pct": 8.2,
-   "is_user": true,
+   "title_pct": 0.0,
+   "is_user": false,
    "actual_w": 8,
    "actual_l": 6,
-   "pf": 1475.4,
-   "faab": 16
+   "pf": 1575.9,
+   "faab": 12
   },
   {
    "team": "J2Money",
@@ -171,7 +171,7 @@
    "actual_w": 4,
    "actual_l": 10,
    "pf": 1363.3,
-   "faab": 17
+   "faab": 12
   },
   {
    "team": "zachschumann",
@@ -245,464 +245,364 @@
   }
  ],
  "matchups": [],
- "top_performers": [
-  {
-   "name": "Christian McCaffrey",
-   "team": "SF",
-   "pts": 24.7,
-   "owner": "uaintgotjuicehoeido"
-  },
-  {
-   "name": "Brock Purdy",
-   "team": "SF",
-   "pts": 22.6,
-   "owner": "KamarasNuts"
-  },
-  {
-   "name": "Justin Herbert",
-   "team": "LAC",
-   "pts": 20.4,
-   "owner": null
-  },
-  {
-   "name": "Charlie Kolar",
-   "team": "LAC",
-   "pts": 13.7,
-   "owner": null
-  },
-  {
-   "name": "Mike Evans",
-   "team": "SF",
-   "pts": 13.1,
-   "owner": "Ulyssesbo"
-  },
-  {
-   "name": "Derius Davis",
-   "team": "LAC",
-   "pts": 12.4,
-   "owner": null
-  },
-  {
-   "name": "George Kittle",
-   "team": "SF",
-   "pts": 11.8,
-   "owner": "raymondfeltons"
-  },
-  {
-   "name": "Quentin Johnston",
-   "team": "LAC",
-   "pts": 9.2,
-   "owner": null
-  },
-  {
-   "name": "Kaelon Black",
-   "team": "SF",
-   "pts": 9.1,
-   "owner": "raymondfeltons"
-  },
-  {
-   "name": "Kyle Juszczyk",
-   "team": "SF",
-   "pts": 7.6,
-   "owner": null
-  },
-  {
-   "name": "Deebo Samuel Sr.",
-   "team": "SF",
-   "pts": 7.5,
-   "owner": "ak81"
-  },
-  {
-   "name": "David Njoku",
-   "team": "LAC",
-   "pts": 6.8,
-   "owner": null
-  }
- ],
- "injuries": [
-  {
-   "team": "SF",
-   "player": "Deebo Samuel Sr.",
-   "status": "Questionable",
-   "type": "Shoulder",
-   "game": "SF @ LAC",
-   "owner": "ak81"
-  },
-  {
-   "team": "SF",
-   "player": "Mike Evans",
-   "status": "Questionable",
-   "type": "Achilles",
-   "game": "SF @ LAC",
-   "owner": "Ulyssesbo"
-  },
-  {
-   "team": "LAC",
-   "player": "Donte Jackson",
-   "status": "Questionable",
-   "type": "Hamstring",
-   "game": "SF @ LAC",
-   "owner": null
-  },
-  {
-   "team": "LAC",
-   "player": "RJ Mickens",
-   "status": "Questionable",
-   "type": "Lower Leg",
-   "game": "SF @ LAC",
-   "owner": null
-  },
-  {
-   "team": "LAC",
-   "player": "Tre' Harris",
-   "status": "Out",
-   "type": "Back",
-   "game": "SF @ LAC",
-   "owner": null
-  },
-  {
-   "team": "LAC",
-   "player": "Kimani Vidal",
-   "status": "Out",
-   "type": "Knee - MCL",
-   "game": "SF @ LAC",
-   "owner": null
-  }
- ],
+ "top_performers": [],
+ "injuries": [],
  "market": {
   "lines": {
    "PHI": {
-    "opp": "SEA",
-    "spread": 11.5,
-    "total": 38.5,
-    "implied": 13.5,
+    "opp": "HOU",
+    "spread": 7.0,
+    "total": 35.5,
+    "implied": 14.2,
     "mult": 0.85,
     "rb_mult": 0.85,
     "wr_mult": 0.9,
     "home": true,
-    "kickoff": "2026-12-19T22:00Z"
+    "kickoff": "2026-12-25T01:15Z"
    },
-   "SEA": {
+   "HOU": {
     "opp": "PHI",
-    "spread": -11.5,
-    "total": 38.5,
-    "implied": 25.0,
-    "mult": 1.136,
-    "rb_mult": 1.15,
-    "wr_mult": 1.086,
+    "spread": -7.0,
+    "total": 35.5,
+    "implied": 21.2,
+    "mult": 0.966,
+    "rb_mult": 1.016,
+    "wr_mult": 0.916,
     "home": false,
-    "kickoff": "2026-12-19T22:00Z"
-   },
-   "BUF": {
-    "opp": "CHI",
-    "spread": -3.0,
-    "total": 56.5,
-    "implied": 29.8,
-    "mult": 1.15,
-    "rb_mult": 1.15,
-    "wr_mult": 1.15,
-    "home": true,
-    "kickoff": "2026-12-20T01:20Z"
+    "kickoff": "2026-12-25T01:15Z"
    },
    "CHI": {
-    "opp": "BUF",
-    "spread": 3.0,
-    "total": 56.5,
-    "implied": 26.8,
-    "mult": 1.15,
-    "rb_mult": 1.15,
-    "wr_mult": 1.15,
-    "home": false,
-    "kickoff": "2026-12-20T01:20Z"
-   },
-   "GB": {
-    "opp": "MIA",
-    "spread": -13.5,
-    "total": 42.5,
-    "implied": 28.0,
-    "mult": 1.15,
-    "rb_mult": 1.15,
-    "wr_mult": 1.1,
-    "home": true,
-    "kickoff": "2026-12-20T18:00Z"
-   },
-   "MIA": {
     "opp": "GB",
-    "spread": 13.5,
-    "total": 42.5,
-    "implied": 14.5,
-    "mult": 0.85,
-    "rb_mult": 0.85,
-    "wr_mult": 0.9,
-    "home": false,
-    "kickoff": "2026-12-20T18:00Z"
-   },
-   "TEN": {
-    "opp": "IND",
-    "spread": 1.5,
+    "spread": -3.5,
     "total": 48.5,
-    "implied": 23.5,
-    "mult": 1.068,
-    "rb_mult": 1.068,
-    "wr_mult": 1.068,
-    "home": true,
-    "kickoff": "2026-12-20T18:00Z"
-   },
-   "IND": {
-    "opp": "TEN",
-    "spread": -1.5,
-    "total": 48.5,
-    "implied": 25.0,
-    "mult": 1.136,
-    "rb_mult": 1.136,
-    "wr_mult": 1.136,
-    "home": false,
-    "kickoff": "2026-12-20T18:00Z"
-   },
-   "NYG": {
-    "opp": "CLE",
-    "spread": -3.0,
-    "total": 41.5,
-    "implied": 22.2,
-    "mult": 1.011,
-    "rb_mult": 1.011,
-    "wr_mult": 1.011,
-    "home": true,
-    "kickoff": "2026-12-20T18:00Z"
-   },
-   "CLE": {
-    "opp": "NYG",
-    "spread": 3.0,
-    "total": 41.5,
-    "implied": 19.2,
-    "mult": 0.875,
-    "rb_mult": 0.875,
-    "wr_mult": 0.875,
-    "home": false,
-    "kickoff": "2026-12-20T18:00Z"
-   },
-   "PIT": {
-    "opp": "BAL",
-    "spread": -2.5,
-    "total": 39.5,
-    "implied": 21.0,
-    "mult": 0.955,
-    "rb_mult": 0.955,
-    "wr_mult": 0.955,
-    "home": true,
-    "kickoff": "2026-12-20T18:00Z"
-   },
-   "BAL": {
-    "opp": "PIT",
-    "spread": 2.5,
-    "total": 39.5,
-    "implied": 18.5,
-    "mult": 0.85,
-    "rb_mult": 0.85,
-    "wr_mult": 0.85,
-    "home": false,
-    "kickoff": "2026-12-20T18:00Z"
-   },
-   "TB": {
-    "opp": "NO",
-    "spread": -6.5,
-    "total": 42.5,
-    "implied": 24.5,
-    "mult": 1.114,
-    "rb_mult": 1.114,
-    "wr_mult": 1.114,
-    "home": true,
-    "kickoff": "2026-12-20T18:00Z"
-   },
-   "NO": {
-    "opp": "TB",
-    "spread": 6.5,
-    "total": 42.5,
-    "implied": 18.0,
-    "mult": 0.85,
-    "rb_mult": 0.85,
-    "wr_mult": 0.85,
-    "home": false,
-    "kickoff": "2026-12-20T18:00Z"
-   },
-   "WAS": {
-    "opp": "ATL",
-    "spread": -5.5,
-    "total": 41.5,
-    "implied": 23.5,
-    "mult": 1.068,
-    "rb_mult": 1.068,
-    "wr_mult": 1.068,
-    "home": true,
-    "kickoff": "2026-12-20T18:00Z"
-   },
-   "ATL": {
-    "opp": "WAS",
-    "spread": 5.5,
-    "total": 41.5,
-    "implied": 18.0,
-    "mult": 0.85,
-    "rb_mult": 0.85,
-    "wr_mult": 0.85,
-    "home": false,
-    "kickoff": "2026-12-20T18:00Z"
-   },
-   "CAR": {
-    "opp": "CIN",
-    "spread": 3.5,
-    "total": 55.5,
     "implied": 26.0,
     "mult": 1.15,
     "rb_mult": 1.15,
     "wr_mult": 1.15,
     "home": true,
-    "kickoff": "2026-12-20T18:00Z"
+    "kickoff": "2026-12-25T18:00Z"
    },
-   "CIN": {
-    "opp": "CAR",
-    "spread": -3.5,
-    "total": 55.5,
-    "implied": 29.5,
-    "mult": 1.15,
-    "rb_mult": 1.15,
-    "wr_mult": 1.15,
-    "home": false,
-    "kickoff": "2026-12-20T18:00Z"
-   },
-   "HOU": {
-    "opp": "JAX",
-    "spread": -3.5,
-    "total": 41.5,
+   "GB": {
+    "opp": "CHI",
+    "spread": 3.5,
+    "total": 48.5,
     "implied": 22.5,
     "mult": 1.023,
     "rb_mult": 1.023,
     "wr_mult": 1.023,
-    "home": true,
-    "kickoff": "2026-12-20T18:00Z"
-   },
-   "JAX": {
-    "opp": "HOU",
-    "spread": 3.5,
-    "total": 41.5,
-    "implied": 19.0,
-    "mult": 0.864,
-    "rb_mult": 0.864,
-    "wr_mult": 0.864,
     "home": false,
-    "kickoff": "2026-12-20T18:00Z"
-   },
-   "ARI": {
-    "opp": "NYJ",
-    "spread": 5.5,
-    "total": 43.5,
-    "implied": 19.0,
-    "mult": 0.864,
-    "rb_mult": 0.864,
-    "wr_mult": 0.864,
-    "home": true,
-    "kickoff": "2026-12-20T21:05Z"
-   },
-   "NYJ": {
-    "opp": "ARI",
-    "spread": -5.5,
-    "total": 43.5,
-    "implied": 24.5,
-    "mult": 1.114,
-    "rb_mult": 1.114,
-    "wr_mult": 1.114,
-    "home": false,
-    "kickoff": "2026-12-20T21:05Z"
-   },
-   "LV": {
-    "opp": "DEN",
-    "spread": 7.0,
-    "total": 45.5,
-    "implied": 19.2,
-    "mult": 0.875,
-    "rb_mult": 0.85,
-    "wr_mult": 0.925,
-    "home": true,
-    "kickoff": "2026-12-20T21:25Z"
+    "kickoff": "2026-12-25T18:00Z"
    },
    "DEN": {
-    "opp": "LV",
+    "opp": "BUF",
+    "spread": 3.0,
+    "total": 52.5,
+    "implied": 24.8,
+    "mult": 1.125,
+    "rb_mult": 1.125,
+    "wr_mult": 1.125,
+    "home": true,
+    "kickoff": "2026-12-25T21:30Z"
+   },
+   "BUF": {
+    "opp": "DEN",
+    "spread": -3.0,
+    "total": 52.5,
+    "implied": 27.8,
+    "mult": 1.15,
+    "rb_mult": 1.15,
+    "wr_mult": 1.15,
+    "home": false,
+    "kickoff": "2026-12-25T21:30Z"
+   },
+   "SEA": {
+    "opp": "LAR",
+    "spread": -3.5,
+    "total": 40.5,
+    "implied": 22.0,
+    "mult": 1.0,
+    "rb_mult": 1.0,
+    "wr_mult": 1.0,
+    "home": true,
+    "kickoff": "2026-12-26T01:15Z"
+   },
+   "LAR": {
+    "opp": "SEA",
+    "spread": 3.5,
+    "total": 40.5,
+    "implied": 18.5,
+    "mult": 0.85,
+    "rb_mult": 0.85,
+    "wr_mult": 0.85,
+    "home": false,
+    "kickoff": "2026-12-26T01:15Z"
+   },
+   "IND": {
+    "opp": "CIN",
+    "spread": 7.0,
+    "total": 53.5,
+    "implied": 23.2,
+    "mult": 1.057,
+    "rb_mult": 1.007,
+    "wr_mult": 1.107,
+    "home": true,
+    "kickoff": "2026-12-26T21:30Z"
+   },
+   "CIN": {
+    "opp": "IND",
     "spread": -7.0,
-    "total": 45.5,
-    "implied": 26.2,
+    "total": 53.5,
+    "implied": 30.2,
     "mult": 1.15,
     "rb_mult": 1.15,
     "wr_mult": 1.1,
     "home": false,
-    "kickoff": "2026-12-20T21:25Z"
-   },
-   "LAR": {
-    "opp": "DAL",
-    "spread": -3.5,
-    "total": 51.5,
-    "implied": 27.5,
-    "mult": 1.15,
-    "rb_mult": 1.15,
-    "wr_mult": 1.15,
-    "home": true,
-    "kickoff": "2026-12-20T21:25Z"
-   },
-   "DAL": {
-    "opp": "LAR",
-    "spread": 3.5,
-    "total": 51.5,
-    "implied": 24.0,
-    "mult": 1.091,
-    "rb_mult": 1.091,
-    "wr_mult": 1.091,
-    "home": false,
-    "kickoff": "2026-12-20T21:25Z"
+    "kickoff": "2026-12-26T21:30Z"
    },
    "MIN": {
-    "opp": "DET",
-    "spread": -4.5,
-    "total": 44.5,
-    "implied": 24.5,
-    "mult": 1.114,
-    "rb_mult": 1.114,
-    "wr_mult": 1.114,
+    "opp": "WAS",
+    "spread": -7.0,
+    "total": 42.5,
+    "implied": 24.8,
+    "mult": 1.125,
+    "rb_mult": 1.15,
+    "wr_mult": 1.075,
     "home": true,
-    "kickoff": "2026-12-21T01:20Z"
+    "kickoff": "2026-12-27T01:00Z"
    },
-   "DET": {
+   "WAS": {
     "opp": "MIN",
-    "spread": 4.5,
-    "total": 44.5,
-    "implied": 20.0,
-    "mult": 0.909,
-    "rb_mult": 0.909,
-    "wr_mult": 0.909,
-    "home": false,
-    "kickoff": "2026-12-21T01:20Z"
-   },
-   "KC": {
-    "opp": "NE",
-    "spread": -10.5,
-    "total": 37.5,
-    "implied": 24.0,
-    "mult": 1.091,
-    "rb_mult": 1.141,
-    "wr_mult": 1.041,
-    "home": true,
-    "kickoff": "2026-12-22T01:15Z"
-   },
-   "NE": {
-    "opp": "KC",
-    "spread": 10.5,
-    "total": 37.5,
-    "implied": 13.5,
+    "spread": 7.0,
+    "total": 42.5,
+    "implied": 17.8,
     "mult": 0.85,
     "rb_mult": 0.85,
     "wr_mult": 0.9,
     "home": false,
-    "kickoff": "2026-12-22T01:15Z"
+    "kickoff": "2026-12-27T01:00Z"
+   },
+   "ATL": {
+    "opp": "TB",
+    "spread": 3.0,
+    "total": 42.5,
+    "implied": 19.8,
+    "mult": 0.898,
+    "rb_mult": 0.898,
+    "wr_mult": 0.898,
+    "home": true,
+    "kickoff": "2026-12-27T18:00Z"
+   },
+   "TB": {
+    "opp": "ATL",
+    "spread": -3.0,
+    "total": 42.5,
+    "implied": 22.8,
+    "mult": 1.034,
+    "rb_mult": 1.034,
+    "wr_mult": 1.034,
+    "home": false,
+    "kickoff": "2026-12-27T18:00Z"
+   },
+   "MIA": {
+    "opp": "LAC",
+    "spread": 4.5,
+    "total": 41.5,
+    "implied": 18.5,
+    "mult": 0.85,
+    "rb_mult": 0.85,
+    "wr_mult": 0.85,
+    "home": true,
+    "kickoff": "2026-12-27T18:00Z"
+   },
+   "LAC": {
+    "opp": "MIA",
+    "spread": -4.5,
+    "total": 41.5,
+    "implied": 23.0,
+    "mult": 1.045,
+    "rb_mult": 1.045,
+    "wr_mult": 1.045,
+    "home": false,
+    "kickoff": "2026-12-27T18:00Z"
+   },
+   "NO": {
+    "opp": "ARI",
+    "spread": -6.0,
+    "total": 44.5,
+    "implied": 25.2,
+    "mult": 1.148,
+    "rb_mult": 1.148,
+    "wr_mult": 1.148,
+    "home": true,
+    "kickoff": "2026-12-27T18:00Z"
+   },
+   "ARI": {
+    "opp": "NO",
+    "spread": 6.0,
+    "total": 44.5,
+    "implied": 19.2,
+    "mult": 0.875,
+    "rb_mult": 0.875,
+    "wr_mult": 0.875,
+    "home": false,
+    "kickoff": "2026-12-27T18:00Z"
+   },
+   "NYJ": {
+    "opp": "NE",
+    "spread": -2.5,
+    "total": 40.5,
+    "implied": 21.5,
+    "mult": 0.977,
+    "rb_mult": 0.977,
+    "wr_mult": 0.977,
+    "home": true,
+    "kickoff": "2026-12-27T18:00Z"
+   },
+   "NE": {
+    "opp": "NYJ",
+    "spread": 2.5,
+    "total": 40.5,
+    "implied": 19.0,
+    "mult": 0.864,
+    "rb_mult": 0.864,
+    "wr_mult": 0.864,
+    "home": false,
+    "kickoff": "2026-12-27T18:00Z"
+   },
+   "PIT": {
+    "opp": "CAR",
+    "spread": 3.0,
+    "total": 42.5,
+    "implied": 19.8,
+    "mult": 0.898,
+    "rb_mult": 0.898,
+    "wr_mult": 0.898,
+    "home": true,
+    "kickoff": "2026-12-27T18:00Z"
+   },
+   "CAR": {
+    "opp": "PIT",
+    "spread": -3.0,
+    "total": 42.5,
+    "implied": 22.8,
+    "mult": 1.034,
+    "rb_mult": 1.034,
+    "wr_mult": 1.034,
+    "home": false,
+    "kickoff": "2026-12-27T18:00Z"
+   },
+   "BAL": {
+    "opp": "CLE",
+    "spread": -3.0,
+    "total": 40.5,
+    "implied": 21.8,
+    "mult": 0.989,
+    "rb_mult": 0.989,
+    "wr_mult": 0.989,
+    "home": true,
+    "kickoff": "2026-12-27T18:00Z"
+   },
+   "CLE": {
+    "opp": "BAL",
+    "spread": 3.0,
+    "total": 40.5,
+    "implied": 18.8,
+    "mult": 0.852,
+    "rb_mult": 0.852,
+    "wr_mult": 0.852,
+    "home": false,
+    "kickoff": "2026-12-27T18:00Z"
+   },
+   "LV": {
+    "opp": "TEN",
+    "spread": -3.0,
+    "total": 51.5,
+    "implied": 27.2,
+    "mult": 1.15,
+    "rb_mult": 1.15,
+    "wr_mult": 1.15,
+    "home": true,
+    "kickoff": "2026-12-27T21:05Z"
+   },
+   "TEN": {
+    "opp": "LV",
+    "spread": 3.0,
+    "total": 51.5,
+    "implied": 24.2,
+    "mult": 1.102,
+    "rb_mult": 1.102,
+    "wr_mult": 1.102,
+    "home": false,
+    "kickoff": "2026-12-27T21:05Z"
+   },
+   "KC": {
+    "opp": "SF",
+    "spread": 3.0,
+    "total": 46.5,
+    "implied": 21.8,
+    "mult": 0.989,
+    "rb_mult": 0.989,
+    "wr_mult": 0.989,
+    "home": true,
+    "kickoff": "2026-12-27T21:25Z"
+   },
+   "SF": {
+    "opp": "KC",
+    "spread": -3.0,
+    "total": 46.5,
+    "implied": 24.8,
+    "mult": 1.125,
+    "rb_mult": 1.125,
+    "wr_mult": 1.125,
+    "home": false,
+    "kickoff": "2026-12-27T21:25Z"
+   },
+   "DAL": {
+    "opp": "JAX",
+    "spread": 3.5,
+    "total": 54.5,
+    "implied": 25.5,
+    "mult": 1.15,
+    "rb_mult": 1.15,
+    "wr_mult": 1.15,
+    "home": true,
+    "kickoff": "2026-12-28T01:20Z"
+   },
+   "JAX": {
+    "opp": "DAL",
+    "spread": -3.5,
+    "total": 54.5,
+    "implied": 29.0,
+    "mult": 1.15,
+    "rb_mult": 1.15,
+    "wr_mult": 1.15,
+    "home": false,
+    "kickoff": "2026-12-28T01:20Z"
+   },
+   "DET": {
+    "opp": "NYG",
+    "spread": -6.0,
+    "total": 50.5,
+    "implied": 28.2,
+    "mult": 1.15,
+    "rb_mult": 1.15,
+    "wr_mult": 1.15,
+    "home": true,
+    "kickoff": "2026-12-29T01:15Z"
+   },
+   "NYG": {
+    "opp": "DET",
+    "spread": 6.0,
+    "total": 50.5,
+    "implied": 22.2,
+    "mult": 1.011,
+    "rb_mult": 1.011,
+    "wr_mult": 1.011,
+    "home": false,
+    "kickoff": "2026-12-29T01:15Z"
    }
   },
-  "week": 15
+  "week": 16
  },
  "tendencies": {
   "season": 2026,
@@ -738,394 +638,394 @@
     "no_huddle_rate": 0.025
    },
    {
-    "team": "DAL",
-    "plays": 853,
-    "pass_rate": 0.586,
-    "early_down_pass_rate": 0.536,
-    "redzone_pass_rate": 0.515,
-    "redzone_plays": 165,
-    "xpass_residual": -0.03,
-    "epa_per_play_off": 0.109,
-    "epa_per_play_def": 0.113,
-    "shotgun_rate": 0.612,
-    "no_huddle_rate": 0.079
-   },
-   {
-    "team": "DET",
-    "plays": 847,
-    "pass_rate": 0.542,
-    "early_down_pass_rate": 0.487,
-    "redzone_pass_rate": 0.488,
-    "redzone_plays": 164,
-    "xpass_residual": -0.022,
-    "epa_per_play_off": 0.108,
-    "epa_per_play_def": 0.038,
-    "shotgun_rate": 0.434,
-    "no_huddle_rate": 0.035
-   },
-   {
     "team": "BUF",
-    "plays": 833,
-    "pass_rate": 0.499,
+    "plays": 894,
+    "pass_rate": 0.5,
     "early_down_pass_rate": 0.452,
-    "redzone_pass_rate": 0.42,
-    "redzone_plays": 162,
+    "redzone_pass_rate": 0.422,
+    "redzone_plays": 173,
     "xpass_residual": -0.067,
-    "epa_per_play_off": 0.104,
-    "epa_per_play_def": -0.001,
-    "shotgun_rate": 0.471,
+    "epa_per_play_off": 0.114,
+    "epa_per_play_def": 0.016,
+    "shotgun_rate": 0.47,
     "no_huddle_rate": 0.049
    },
    {
-    "team": "KC",
-    "plays": 807,
-    "pass_rate": 0.572,
-    "early_down_pass_rate": 0.534,
-    "redzone_pass_rate": 0.549,
-    "redzone_plays": 133,
-    "xpass_residual": 0.014,
-    "epa_per_play_off": 0.1,
-    "epa_per_play_def": -0.081,
-    "shotgun_rate": 0.613,
-    "no_huddle_rate": 0.019
+    "team": "DAL",
+    "plays": 905,
+    "pass_rate": 0.583,
+    "early_down_pass_rate": 0.536,
+    "redzone_pass_rate": 0.489,
+    "redzone_plays": 178,
+    "xpass_residual": -0.032,
+    "epa_per_play_off": 0.112,
+    "epa_per_play_def": 0.116,
+    "shotgun_rate": 0.614,
+    "no_huddle_rate": 0.078
    },
    {
-    "team": "CIN",
-    "plays": 799,
-    "pass_rate": 0.633,
-    "early_down_pass_rate": 0.601,
-    "redzone_pass_rate": 0.562,
-    "redzone_plays": 130,
-    "xpass_residual": 0.063,
-    "epa_per_play_off": 0.085,
-    "epa_per_play_def": 0.003,
-    "shotgun_rate": 0.768,
-    "no_huddle_rate": 0.038
-   },
-   {
-    "team": "JAX",
-    "plays": 796,
+    "team": "DET",
+    "plays": 903,
     "pass_rate": 0.538,
-    "early_down_pass_rate": 0.502,
-    "redzone_pass_rate": 0.513,
-    "redzone_plays": 150,
-    "xpass_residual": -0.04,
-    "epa_per_play_off": 0.079,
-    "epa_per_play_def": -0.104,
-    "shotgun_rate": 0.538,
-    "no_huddle_rate": 0.041
+    "early_down_pass_rate": 0.482,
+    "redzone_pass_rate": 0.488,
+    "redzone_plays": 168,
+    "xpass_residual": -0.028,
+    "epa_per_play_off": 0.101,
+    "epa_per_play_def": 0.028,
+    "shotgun_rate": 0.432,
+    "no_huddle_rate": 0.035
+   },
+   {
+    "team": "KC",
+    "plays": 870,
+    "pass_rate": 0.564,
+    "early_down_pass_rate": 0.526,
+    "redzone_pass_rate": 0.535,
+    "redzone_plays": 142,
+    "xpass_residual": 0.007,
+    "epa_per_play_off": 0.087,
+    "epa_per_play_def": -0.072,
+    "shotgun_rate": 0.601,
+    "no_huddle_rate": 0.017
    },
    {
     "team": "CAR",
-    "plays": 853,
-    "pass_rate": 0.601,
-    "early_down_pass_rate": 0.569,
-    "redzone_pass_rate": 0.529,
-    "redzone_plays": 157,
-    "xpass_residual": -0.004,
-    "epa_per_play_off": 0.062,
-    "epa_per_play_def": 0.036,
-    "shotgun_rate": 0.624,
+    "plays": 919,
+    "pass_rate": 0.594,
+    "early_down_pass_rate": 0.561,
+    "redzone_pass_rate": 0.518,
+    "redzone_plays": 168,
+    "xpass_residual": -0.009,
+    "epa_per_play_off": 0.084,
+    "epa_per_play_def": 0.038,
+    "shotgun_rate": 0.625,
     "no_huddle_rate": 0.089
    },
    {
-    "team": "LA",
-    "plays": 859,
-    "pass_rate": 0.558,
-    "early_down_pass_rate": 0.525,
-    "redzone_pass_rate": 0.5,
-    "redzone_plays": 144,
-    "xpass_residual": -0.031,
-    "epa_per_play_off": 0.038,
-    "epa_per_play_def": -0.066,
-    "shotgun_rate": 0.481,
-    "no_huddle_rate": 0.099
-   },
-   {
-    "team": "HOU",
-    "plays": 839,
-    "pass_rate": 0.609,
-    "early_down_pass_rate": 0.557,
-    "redzone_pass_rate": 0.587,
-    "redzone_plays": 121,
-    "xpass_residual": -0.008,
-    "epa_per_play_off": 0.031,
-    "epa_per_play_def": 0.002,
-    "shotgun_rate": 0.721,
+    "team": "CIN",
+    "plays": 861,
+    "pass_rate": 0.635,
+    "early_down_pass_rate": 0.6,
+    "redzone_pass_rate": 0.581,
+    "redzone_plays": 136,
+    "xpass_residual": 0.058,
+    "epa_per_play_off": 0.083,
+    "epa_per_play_def": 0.031,
+    "shotgun_rate": 0.771,
     "no_huddle_rate": 0.041
    },
    {
+    "team": "JAX",
+    "plays": 864,
+    "pass_rate": 0.523,
+    "early_down_pass_rate": 0.486,
+    "redzone_pass_rate": 0.5,
+    "redzone_plays": 158,
+    "xpass_residual": -0.055,
+    "epa_per_play_off": 0.059,
+    "epa_per_play_def": -0.12,
+    "shotgun_rate": 0.536,
+    "no_huddle_rate": 0.042
+   },
+   {
+    "team": "LA",
+    "plays": 924,
+    "pass_rate": 0.549,
+    "early_down_pass_rate": 0.518,
+    "redzone_pass_rate": 0.506,
+    "redzone_plays": 168,
+    "xpass_residual": -0.03,
+    "epa_per_play_off": 0.046,
+    "epa_per_play_def": -0.05,
+    "shotgun_rate": 0.468,
+    "no_huddle_rate": 0.094
+   },
+   {
     "team": "GB",
-    "plays": 780,
-    "pass_rate": 0.633,
-    "early_down_pass_rate": 0.571,
-    "redzone_pass_rate": 0.504,
-    "redzone_plays": 131,
-    "xpass_residual": 0.029,
-    "epa_per_play_off": 0.025,
-    "epa_per_play_def": -0.012,
-    "shotgun_rate": 0.688,
-    "no_huddle_rate": 0.1
+    "plays": 853,
+    "pass_rate": 0.619,
+    "early_down_pass_rate": 0.56,
+    "redzone_pass_rate": 0.486,
+    "redzone_plays": 148,
+    "xpass_residual": 0.022,
+    "epa_per_play_off": 0.036,
+    "epa_per_play_def": -0.017,
+    "shotgun_rate": 0.682,
+    "no_huddle_rate": 0.097
    },
    {
     "team": "CHI",
-    "plays": 885,
-    "pass_rate": 0.527,
-    "early_down_pass_rate": 0.48,
-    "redzone_pass_rate": 0.405,
-    "redzone_plays": 168,
-    "xpass_residual": -0.044,
-    "epa_per_play_off": 0.017,
-    "epa_per_play_def": -0.048,
-    "shotgun_rate": 0.53,
-    "no_huddle_rate": 0.054
+    "plays": 949,
+    "pass_rate": 0.534,
+    "early_down_pass_rate": 0.49,
+    "redzone_pass_rate": 0.411,
+    "redzone_plays": 175,
+    "xpass_residual": -0.043,
+    "epa_per_play_off": 0.032,
+    "epa_per_play_def": -0.025,
+    "shotgun_rate": 0.541,
+    "no_huddle_rate": 0.055
    },
    {
     "team": "SEA",
-    "plays": 791,
-    "pass_rate": 0.508,
-    "early_down_pass_rate": 0.45,
-    "redzone_pass_rate": 0.423,
-    "redzone_plays": 130,
-    "xpass_residual": -0.09,
-    "epa_per_play_off": 0.011,
-    "epa_per_play_def": -0.088,
-    "shotgun_rate": 0.488,
-    "no_huddle_rate": 0.038
-   },
-   {
-    "team": "NE",
-    "plays": 790,
-    "pass_rate": 0.541,
-    "early_down_pass_rate": 0.492,
-    "redzone_pass_rate": 0.606,
-    "redzone_plays": 99,
-    "xpass_residual": -0.062,
-    "epa_per_play_off": 0.001,
-    "epa_per_play_def": 0.011,
-    "shotgun_rate": 0.587,
-    "no_huddle_rate": 0.013
-   },
-   {
-    "team": "BAL",
-    "plays": 778,
-    "pass_rate": 0.537,
-    "early_down_pass_rate": 0.483,
-    "redzone_pass_rate": 0.427,
-    "redzone_plays": 124,
-    "xpass_residual": -0.071,
-    "epa_per_play_off": -0.002,
-    "epa_per_play_def": 0.03,
-    "shotgun_rate": 0.591,
-    "no_huddle_rate": 0.036
-   },
-   {
-    "team": "WAS",
-    "plays": 800,
-    "pass_rate": 0.552,
-    "early_down_pass_rate": 0.501,
-    "redzone_pass_rate": 0.449,
-    "redzone_plays": 107,
-    "xpass_residual": -0.077,
-    "epa_per_play_off": -0.004,
-    "epa_per_play_def": 0.017,
-    "shotgun_rate": 0.701,
-    "no_huddle_rate": 0.098
-   },
-   {
-    "team": "DEN",
-    "plays": 797,
-    "pass_rate": 0.567,
-    "early_down_pass_rate": 0.515,
-    "redzone_pass_rate": 0.518,
-    "redzone_plays": 114,
-    "xpass_residual": -0.025,
-    "epa_per_play_off": -0.007,
-    "epa_per_play_def": -0.025,
-    "shotgun_rate": 0.624,
-    "no_huddle_rate": 0.06
-   },
-   {
-    "team": "NYG",
-    "plays": 831,
-    "pass_rate": 0.569,
-    "early_down_pass_rate": 0.524,
-    "redzone_pass_rate": 0.5,
-    "redzone_plays": 106,
-    "xpass_residual": -0.056,
-    "epa_per_play_off": -0.009,
-    "epa_per_play_def": 0.023,
-    "shotgun_rate": 0.639,
-    "no_huddle_rate": 0.067
-   },
-   {
-    "team": "NYJ",
-    "plays": 783,
-    "pass_rate": 0.553,
-    "early_down_pass_rate": 0.502,
-    "redzone_pass_rate": 0.496,
-    "redzone_plays": 115,
-    "xpass_residual": -0.068,
-    "epa_per_play_off": -0.011,
-    "epa_per_play_def": 0.031,
-    "shotgun_rate": 0.591,
-    "no_huddle_rate": 0.063
-   },
-   {
-    "team": "TEN",
-    "plays": 779,
-    "pass_rate": 0.574,
-    "early_down_pass_rate": 0.518,
-    "redzone_pass_rate": 0.46,
-    "redzone_plays": 124,
-    "xpass_residual": -0.094,
-    "epa_per_play_off": -0.018,
-    "epa_per_play_def": 0.11,
-    "shotgun_rate": 0.734,
-    "no_huddle_rate": 0.297
-   },
-   {
-    "team": "CLE",
-    "plays": 811,
-    "pass_rate": 0.573,
-    "early_down_pass_rate": 0.536,
-    "redzone_pass_rate": 0.464,
-    "redzone_plays": 97,
-    "xpass_residual": -0.051,
-    "epa_per_play_off": -0.019,
-    "epa_per_play_def": -0.03,
-    "shotgun_rate": 0.731,
+    "plays": 849,
+    "pass_rate": 0.51,
+    "early_down_pass_rate": 0.452,
+    "redzone_pass_rate": 0.441,
+    "redzone_plays": 143,
+    "xpass_residual": -0.083,
+    "epa_per_play_off": 0.021,
+    "epa_per_play_def": -0.076,
+    "shotgun_rate": 0.479,
     "no_huddle_rate": 0.037
    },
    {
+    "team": "HOU",
+    "plays": 898,
+    "pass_rate": 0.621,
+    "early_down_pass_rate": 0.573,
+    "redzone_pass_rate": 0.587,
+    "redzone_plays": 121,
+    "xpass_residual": -0.001,
+    "epa_per_play_off": 0.007,
+    "epa_per_play_def": -0.012,
+    "shotgun_rate": 0.731,
+    "no_huddle_rate": 0.049
+   },
+   {
+    "team": "NE",
+    "plays": 863,
+    "pass_rate": 0.541,
+    "early_down_pass_rate": 0.493,
+    "redzone_pass_rate": 0.61,
+    "redzone_plays": 105,
+    "xpass_residual": -0.069,
+    "epa_per_play_off": 0.004,
+    "epa_per_play_def": 0.004,
+    "shotgun_rate": 0.589,
+    "no_huddle_rate": 0.016
+   },
+   {
+    "team": "DEN",
+    "plays": 860,
+    "pass_rate": 0.574,
+    "early_down_pass_rate": 0.524,
+    "redzone_pass_rate": 0.521,
+    "redzone_plays": 121,
+    "xpass_residual": -0.019,
+    "epa_per_play_off": 0.001,
+    "epa_per_play_def": -0.018,
+    "shotgun_rate": 0.628,
+    "no_huddle_rate": 0.062
+   },
+   {
+    "team": "NYG",
+    "plays": 888,
+    "pass_rate": 0.554,
+    "early_down_pass_rate": 0.507,
+    "redzone_pass_rate": 0.458,
+    "redzone_plays": 120,
+    "xpass_residual": -0.07,
+    "epa_per_play_off": -0.0,
+    "epa_per_play_def": 0.015,
+    "shotgun_rate": 0.641,
+    "no_huddle_rate": 0.063
+   },
+   {
+    "team": "NYJ",
+    "plays": 851,
+    "pass_rate": 0.541,
+    "early_down_pass_rate": 0.489,
+    "redzone_pass_rate": 0.481,
+    "redzone_plays": 135,
+    "xpass_residual": -0.068,
+    "epa_per_play_off": -0.006,
+    "epa_per_play_def": 0.016,
+    "shotgun_rate": 0.585,
+    "no_huddle_rate": 0.067
+   },
+   {
+    "team": "WAS",
+    "plays": 849,
+    "pass_rate": 0.551,
+    "early_down_pass_rate": 0.495,
+    "redzone_pass_rate": 0.455,
+    "redzone_plays": 110,
+    "xpass_residual": -0.078,
+    "epa_per_play_off": -0.006,
+    "epa_per_play_def": 0.013,
+    "shotgun_rate": 0.708,
+    "no_huddle_rate": 0.095
+   },
+   {
+    "team": "TEN",
+    "plays": 849,
+    "pass_rate": 0.575,
+    "early_down_pass_rate": 0.519,
+    "redzone_pass_rate": 0.47,
+    "redzone_plays": 134,
+    "xpass_residual": -0.086,
+    "epa_per_play_off": -0.013,
+    "epa_per_play_def": 0.095,
+    "shotgun_rate": 0.733,
+    "no_huddle_rate": 0.305
+   },
+   {
+    "team": "BAL",
+    "plays": 840,
+    "pass_rate": 0.545,
+    "early_down_pass_rate": 0.49,
+    "redzone_pass_rate": 0.424,
+    "redzone_plays": 125,
+    "xpass_residual": -0.067,
+    "epa_per_play_off": -0.014,
+    "epa_per_play_def": 0.014,
+    "shotgun_rate": 0.601,
+    "no_huddle_rate": 0.038
+   },
+   {
     "team": "LV",
-    "plays": 822,
-    "pass_rate": 0.599,
-    "early_down_pass_rate": 0.549,
-    "redzone_pass_rate": 0.566,
-    "redzone_plays": 129,
-    "xpass_residual": -0.06,
-    "epa_per_play_off": -0.023,
-    "epa_per_play_def": 0.097,
-    "shotgun_rate": 0.574,
-    "no_huddle_rate": 0.084
+    "plays": 882,
+    "pass_rate": 0.591,
+    "early_down_pass_rate": 0.539,
+    "redzone_pass_rate": 0.557,
+    "redzone_plays": 140,
+    "xpass_residual": -0.066,
+    "epa_per_play_off": -0.015,
+    "epa_per_play_def": 0.098,
+    "shotgun_rate": 0.568,
+    "no_huddle_rate": 0.079
+   },
+   {
+    "team": "CLE",
+    "plays": 866,
+    "pass_rate": 0.568,
+    "early_down_pass_rate": 0.529,
+    "redzone_pass_rate": 0.458,
+    "redzone_plays": 107,
+    "xpass_residual": -0.055,
+    "epa_per_play_off": -0.025,
+    "epa_per_play_def": -0.02,
+    "shotgun_rate": 0.725,
+    "no_huddle_rate": 0.039
    },
    {
     "team": "NO",
-    "plays": 858,
-    "pass_rate": 0.611,
-    "early_down_pass_rate": 0.557,
-    "redzone_pass_rate": 0.522,
-    "redzone_plays": 136,
-    "xpass_residual": -0.041,
-    "epa_per_play_off": -0.035,
-    "epa_per_play_def": 0.046,
-    "shotgun_rate": 0.681,
+    "plays": 925,
+    "pass_rate": 0.61,
+    "early_down_pass_rate": 0.554,
+    "redzone_pass_rate": 0.514,
+    "redzone_plays": 148,
+    "xpass_residual": -0.039,
+    "epa_per_play_off": -0.031,
+    "epa_per_play_def": 0.027,
+    "shotgun_rate": 0.677,
     "no_huddle_rate": 0.148
    },
    {
     "team": "TB",
-    "plays": 838,
-    "pass_rate": 0.523,
+    "plays": 903,
+    "pass_rate": 0.526,
     "early_down_pass_rate": 0.468,
-    "redzone_pass_rate": 0.462,
-    "redzone_plays": 145,
-    "xpass_residual": -0.127,
-    "epa_per_play_off": -0.035,
-    "epa_per_play_def": -0.053,
-    "shotgun_rate": 0.661,
-    "no_huddle_rate": 0.085
-   },
-   {
-    "team": "PIT",
-    "plays": 794,
-    "pass_rate": 0.601,
-    "early_down_pass_rate": 0.556,
-    "redzone_pass_rate": 0.642,
-    "redzone_plays": 109,
-    "xpass_residual": -0.037,
+    "redzone_pass_rate": 0.481,
+    "redzone_plays": 158,
+    "xpass_residual": -0.123,
     "epa_per_play_off": -0.048,
-    "epa_per_play_def": -0.045,
-    "shotgun_rate": 0.621,
+    "epa_per_play_def": -0.046,
+    "shotgun_rate": 0.657,
     "no_huddle_rate": 0.083
    },
    {
-    "team": "ARI",
-    "plays": 827,
-    "pass_rate": 0.6,
-    "early_down_pass_rate": 0.548,
-    "redzone_pass_rate": 0.596,
-    "redzone_plays": 146,
-    "xpass_residual": -0.048,
+    "team": "PIT",
+    "plays": 872,
+    "pass_rate": 0.597,
+    "early_down_pass_rate": 0.551,
+    "redzone_pass_rate": 0.624,
+    "redzone_plays": 117,
+    "xpass_residual": -0.043,
     "epa_per_play_off": -0.057,
-    "epa_per_play_def": 0.087,
-    "shotgun_rate": 0.593,
-    "no_huddle_rate": 0.089
+    "epa_per_play_def": -0.055,
+    "shotgun_rate": 0.62,
+    "no_huddle_rate": 0.076
    },
    {
-    "team": "MIN",
-    "plays": 789,
-    "pass_rate": 0.56,
-    "early_down_pass_rate": 0.491,
-    "redzone_pass_rate": 0.614,
-    "redzone_plays": 101,
-    "xpass_residual": -0.026,
-    "epa_per_play_off": -0.073,
-    "epa_per_play_def": -0.082,
-    "shotgun_rate": 0.558,
-    "no_huddle_rate": 0.065
+    "team": "ARI",
+    "plays": 893,
+    "pass_rate": 0.602,
+    "early_down_pass_rate": 0.553,
+    "redzone_pass_rate": 0.601,
+    "redzone_plays": 153,
+    "xpass_residual": -0.049,
+    "epa_per_play_off": -0.066,
+    "epa_per_play_def": 0.084,
+    "shotgun_rate": 0.598,
+    "no_huddle_rate": 0.099
    },
    {
     "team": "ATL",
-    "plays": 773,
-    "pass_rate": 0.555,
-    "early_down_pass_rate": 0.495,
-    "redzone_pass_rate": 0.552,
-    "redzone_plays": 116,
-    "xpass_residual": -0.086,
-    "epa_per_play_off": -0.077,
-    "epa_per_play_def": 0.022,
-    "shotgun_rate": 0.558,
-    "no_huddle_rate": 0.071
+    "plays": 849,
+    "pass_rate": 0.552,
+    "early_down_pass_rate": 0.488,
+    "redzone_pass_rate": 0.534,
+    "redzone_plays": 131,
+    "xpass_residual": -0.09,
+    "epa_per_play_off": -0.072,
+    "epa_per_play_def": 0.019,
+    "shotgun_rate": 0.556,
+    "no_huddle_rate": 0.075
+   },
+   {
+    "team": "MIN",
+    "plays": 858,
+    "pass_rate": 0.575,
+    "early_down_pass_rate": 0.511,
+    "redzone_pass_rate": 0.629,
+    "redzone_plays": 105,
+    "xpass_residual": -0.02,
+    "epa_per_play_off": -0.074,
+    "epa_per_play_def": -0.077,
+    "shotgun_rate": 0.563,
+    "no_huddle_rate": 0.079
    },
    {
     "team": "IND",
-    "plays": 820,
-    "pass_rate": 0.538,
-    "early_down_pass_rate": 0.494,
-    "redzone_pass_rate": 0.389,
-    "redzone_plays": 108,
-    "xpass_residual": -0.073,
-    "epa_per_play_off": -0.082,
-    "epa_per_play_def": 0.009,
-    "shotgun_rate": 0.629,
-    "no_huddle_rate": 0.038
-   },
-   {
-    "team": "MIA",
-    "plays": 758,
-    "pass_rate": 0.565,
-    "early_down_pass_rate": 0.517,
-    "redzone_pass_rate": 0.469,
-    "redzone_plays": 98,
-    "xpass_residual": -0.127,
-    "epa_per_play_off": -0.093,
-    "epa_per_play_def": 0.047,
-    "shotgun_rate": 0.583,
-    "no_huddle_rate": 0.047
+    "plays": 878,
+    "pass_rate": 0.541,
+    "early_down_pass_rate": 0.495,
+    "redzone_pass_rate": 0.398,
+    "redzone_plays": 118,
+    "xpass_residual": -0.078,
+    "epa_per_play_off": -0.084,
+    "epa_per_play_def": 0.012,
+    "shotgun_rate": 0.633,
+    "no_huddle_rate": 0.036
    },
    {
     "team": "PHI",
-    "plays": 751,
-    "pass_rate": 0.605,
+    "plays": 811,
+    "pass_rate": 0.602,
     "early_down_pass_rate": 0.537,
-    "redzone_pass_rate": 0.358,
-    "redzone_plays": 81,
-    "xpass_residual": -0.062,
-    "epa_per_play_off": -0.098,
-    "epa_per_play_def": 0.06,
-    "shotgun_rate": 0.755,
-    "no_huddle_rate": 0.154
+    "redzone_pass_rate": 0.367,
+    "redzone_plays": 90,
+    "xpass_residual": -0.066,
+    "epa_per_play_off": -0.086,
+    "epa_per_play_def": 0.067,
+    "shotgun_rate": 0.764,
+    "no_huddle_rate": 0.148
+   },
+   {
+    "team": "MIA",
+    "plays": 798,
+    "pass_rate": 0.56,
+    "early_down_pass_rate": 0.513,
+    "redzone_pass_rate": 0.469,
+    "redzone_plays": 98,
+    "xpass_residual": -0.132,
+    "epa_per_play_off": -0.095,
+    "epa_per_play_def": 0.056,
+    "shotgun_rate": 0.574,
+    "no_huddle_rate": 0.049
    },
    {
     "team": "LAC",
@@ -1142,77 +1042,8 @@
    }
   ]
  },
- "highlights": [
-  {
-   "game": "SF @ LAC",
-   "kind": "play",
-   "headline": "49ers take down Chargers to improve to 13-1",
-   "video_url": "https://www.espn.com/video/clip/_/id/50815370/49ers-take-chargers-improve-13-1",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1218/7b212462-e316-4c1c-8bcf-c7127431ff52/7b212462-e316-4c1c-8bcf-c7127431ff52.jpg",
-   "players": [],
-   "owners": []
-  },
-  {
-   "game": "SF @ LAC",
-   "kind": "play",
-   "headline": "Christian McCaffrey races up sideline for 50-yard TD",
-   "video_url": "https://www.espn.com/video/clip/_/id/50814195/christian-mccaffrey-races-sideline-50-yard-td",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/e071183ba3964c16920e79e3e0dab5b31256/e071183ba3964c16920e79e3e0dab5b31256.jpg",
-   "players": [
-    "Christian McCaffrey"
-   ],
-   "owners": [
-    "uaintgotjuicehoeido"
-   ]
-  },
-  {
-   "game": "SF @ LAC",
-   "kind": "play",
-   "headline": "Justin Herbert delivers a Chargers TD under duress to Charlie Kolar",
-   "video_url": "https://www.espn.com/video/clip/_/id/50814239/justin-herbert-delivers-chargers-td-duress-charlie-kolar",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/5fb12e512db443ad98747b20df8216271269/5fb12e512db443ad98747b20df8216271269.jpg",
-   "players": [],
-   "owners": []
-  },
-  {
-   "game": "SF @ LAC",
-   "kind": "play",
-   "headline": "Kaelon Black speeds in for a 49ers TD",
-   "video_url": "https://www.espn.com/video/clip/_/id/50814318/kaelon-black-speeds-49ers-td",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ad5e1bcd958646ed83e8713e77c22ef41270/ad5e1bcd958646ed83e8713e77c22ef41270.jpg",
-   "players": [
-    "Kaelon Black"
-   ],
-   "owners": [
-    "raymondfeltons"
-   ]
-  },
-  {
-   "game": "SF @ LAC",
-   "kind": "play",
-   "headline": "Purdy throws dart to Kittle to extend 49ers' lead",
-   "video_url": "https://www.espn.com/video/clip/_/id/50814480/purdy-throws-dart-kittle-extend-49ers-lead",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/dab5441d505e49b8a545c78147dc12ac1418/dab5441d505e49b8a545c78147dc12ac1418.jpg",
-   "players": [],
-   "owners": []
-  },
-  {
-   "game": "SF @ LAC",
-   "kind": "play",
-   "headline": "Purdy finds Juszczyk for his third passing TD",
-   "video_url": "https://www.espn.com/video/clip/_/id/50814931/purdy-finds-juszczyk-third-passing-td",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/85284bfb062c42e88e90c473441dd2d01346/85284bfb062c42e88e90c473441dd2d01346.jpg",
-   "players": [],
-   "owners": []
-  }
- ],
- "recaps": [
-  {
-   "game": "SF @ LAC",
-   "headline": "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start",
-   "link": "https://www.espn.com/nfl/recap?gameId=401873124"
-  }
- ],
+ "highlights": [],
+ "recaps": [],
  "weekly_awards": {
   "week": 14,
   "best_team": {
@@ -1475,8 +1306,336 @@
   }
  },
  "waivers": {
-  "as_of_week": 15,
+  "as_of_week": 16,
   "moves": [
+   {
+    "team": "uaintgotjuicehoeido",
+    "added": [],
+    "dropped": [
+     {
+      "name": "Isiah Pacheco",
+      "pos": "RB"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1798052485116
+   },
+   {
+    "team": "joshsandorra",
+    "added": [
+     {
+      "name": "Los Angeles Chargers",
+      "pos": "DEF"
+     }
+    ],
+    "dropped": [
+     {
+      "name": "Jonathon Brooks",
+      "pos": "RB"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1798037391911
+   },
+   {
+    "team": "joshsandorra",
+    "added": [],
+    "dropped": [
+     {
+      "name": "Kaytron Allen",
+      "pos": "RB"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1798037356618
+   },
+   {
+    "team": "Gujju8",
+    "added": [],
+    "dropped": [
+     {
+      "name": "Baker Mayfield",
+      "pos": "QB"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1798031873363
+   },
+   {
+    "team": "J2Money",
+    "added": [
+     {
+      "name": "Elic Ayomanor",
+      "pos": "WR"
+     }
+    ],
+    "dropped": [
+     {
+      "name": "Matthew Stafford",
+      "pos": "QB"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1798013728100
+   },
+   {
+    "team": "kisiluv",
+    "added": [
+     {
+      "name": "New Orleans Saints",
+      "pos": "DEF"
+     }
+    ],
+    "dropped": [
+     {
+      "name": "New York Jets",
+      "pos": "DEF"
+     }
+    ],
+    "faab": 0,
+    "type": "waiver",
+    "created": 1798007352899
+   },
+   {
+    "team": "ryancrabbe",
+    "added": [
+     {
+      "name": "Brian Robinson Jr.",
+      "pos": "RB"
+     }
+    ],
+    "dropped": [
+     {
+      "name": "Mike Washington Jr.",
+      "pos": "RB"
+     }
+    ],
+    "faab": 12,
+    "type": "waiver",
+    "created": 1797990891805
+   },
+   {
+    "team": "J2Money",
+    "added": [
+     {
+      "name": "Hunter Henry",
+      "pos": "TE"
+     }
+    ],
+    "dropped": [
+     {
+      "name": "Salvon Ahmed",
+      "pos": "RB"
+     }
+    ],
+    "faab": 5,
+    "type": "waiver",
+    "created": 1797979418779
+   },
+   {
+    "team": "kisiluv",
+    "added": [
+     {
+      "name": "Buffalo Bills",
+      "pos": "DEF"
+     }
+    ],
+    "dropped": [
+     {
+      "name": "Cleveland Browns",
+      "pos": "DEF"
+     }
+    ],
+    "faab": 0,
+    "type": "waiver",
+    "created": 1797975365326
+   },
+   {
+    "team": "uaintgotjuicehoeido",
+    "added": [
+     {
+      "name": "Samaje Perine",
+      "pos": "RB"
+     }
+    ],
+    "dropped": [
+     {
+      "name": "Baltimore Ravens",
+      "pos": "DEF"
+     }
+    ],
+    "faab": 2,
+    "type": "waiver",
+    "created": 1797958180732
+   },
+   {
+    "team": "zachschumann",
+    "added": [],
+    "dropped": [
+     {
+      "name": "Justin Tucker",
+      "pos": "K"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1797952170282
+   },
+   {
+    "team": "KamarasNuts",
+    "added": [
+     {
+      "name": "Tyler Bass",
+      "pos": "K"
+     }
+    ],
+    "dropped": [],
+    "faab": 0,
+    "type": "waiver",
+    "created": 1797949525185
+   },
+   {
+    "team": "KamarasNuts",
+    "added": [],
+    "dropped": [
+     {
+      "name": "Drew Stevens",
+      "pos": "K"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1797949506370
+   },
+   {
+    "team": "uaintgotjuicehoeido",
+    "added": [
+     {
+      "name": "Justin Herbert",
+      "pos": "QB"
+     }
+    ],
+    "dropped": [
+     {
+      "name": "Omar Cooper Jr.",
+      "pos": "WR"
+     }
+    ],
+    "faab": 4,
+    "type": "waiver",
+    "created": 1797920952947
+   },
+   {
+    "team": "kisiluv",
+    "added": [
+     {
+      "name": "Rico Dowdle",
+      "pos": "RB"
+     }
+    ],
+    "dropped": [
+     {
+      "name": "Anthony Richardson Sr.",
+      "pos": "QB"
+     }
+    ],
+    "faab": 0,
+    "type": "waiver",
+    "created": 1797842796273
+   },
+   {
+    "team": "joshsandorra",
+    "added": [
+     {
+      "name": "Konata Mumpfield",
+      "pos": "WR"
+     }
+    ],
+    "dropped": [
+     {
+      "name": "Denver Broncos",
+      "pos": "DEF"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1797791630956
+   },
+   {
+    "team": "joshsandorra",
+    "added": [
+     {
+      "name": "Kaytron Allen",
+      "pos": "RB"
+     }
+    ],
+    "dropped": [],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1797785834408
+   },
+   {
+    "team": "zachschumann",
+    "added": [
+     {
+      "name": "Justin Tucker",
+      "pos": "K"
+     }
+    ],
+    "dropped": [],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1797783238954
+   },
+   {
+    "team": "ryancrabbe",
+    "added": [
+     {
+      "name": "Mike Washington Jr.",
+      "pos": "RB"
+     }
+    ],
+    "dropped": [],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1797741968307
+   },
+   {
+    "team": "KamarasNuts",
+    "added": [
+     {
+      "name": "Cade Otton",
+      "pos": "TE"
+     }
+    ],
+    "dropped": [
+     {
+      "name": "Tyler Higbee",
+      "pos": "TE"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1797736782688
+   },
+   {
+    "team": "Gujju8",
+    "added": [
+     {
+      "name": "Denzel Boston",
+      "pos": "WR"
+     }
+    ],
+    "dropped": [],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1797642532459
+   },
    {
     "team": "ryancrabbe",
     "added": [
@@ -1548,6 +1707,24 @@
     "faab": 0,
     "type": "waiver",
     "created": 1797458448641
+   },
+   {
+    "team": "uaintgotjuicehoeido",
+    "added": [
+     {
+      "name": "Isiah Pacheco",
+      "pos": "RB"
+     }
+    ],
+    "dropped": [
+     {
+      "name": "Sione Vaki",
+      "pos": "RB"
+     }
+    ],
+    "faab": 0,
+    "type": "waiver",
+    "created": 1797458139455
    },
    {
     "team": "joshsandorra",
@@ -2060,382 +2237,6 @@
     "faab": 0,
     "type": "waiver",
     "created": 1796970842817
-   },
-   {
-    "team": "uaintgotjuicehoeido",
-    "added": [
-     {
-      "name": "Cincinnati Bengals",
-      "pos": "DEF"
-     }
-    ],
-    "dropped": [
-     {
-      "name": "Denzel Boston",
-      "pos": "WR"
-     }
-    ],
-    "faab": 0,
-    "type": "waiver",
-    "created": 1796957470943
-   },
-   {
-    "team": "uaintgotjuicehoeido",
-    "added": [
-     {
-      "name": "Philadelphia Eagles",
-      "pos": "DEF"
-     }
-    ],
-    "dropped": [
-     {
-      "name": "Houston Texans",
-      "pos": "DEF"
-     }
-    ],
-    "faab": 2,
-    "type": "waiver",
-    "created": 1796957097418
-   },
-   {
-    "team": "ryancrabbe",
-    "added": [
-     {
-      "name": "Sean Tucker",
-      "pos": "RB"
-     }
-    ],
-    "dropped": [
-     {
-      "name": "Josh Williams",
-      "pos": "RB"
-     }
-    ],
-    "faab": 0,
-    "type": "free_agent",
-    "created": 1796926357090
-   },
-   {
-    "team": "ryancrabbe",
-    "added": [
-     {
-      "name": "Buffalo Bills",
-      "pos": "DEF"
-     }
-    ],
-    "dropped": [
-     {
-      "name": "Denver Broncos",
-      "pos": "DEF"
-     }
-    ],
-    "faab": 0,
-    "type": "waiver",
-    "created": 1796876965401
-   },
-   {
-    "team": "ryancrabbe",
-    "added": [
-     {
-      "name": "Josh Williams",
-      "pos": "RB"
-     }
-    ],
-    "dropped": [
-     {
-      "name": "Chase McLaughlin",
-      "pos": "K"
-     }
-    ],
-    "faab": 0,
-    "type": "free_agent",
-    "created": 1796876948927
-   },
-   {
-    "team": "joshsandorra",
-    "added": [],
-    "dropped": [
-     {
-      "name": "Josh Cameron",
-      "pos": "WR"
-     }
-    ],
-    "faab": 0,
-    "type": "free_agent",
-    "created": 1796842293258
-   },
-   {
-    "team": "Gujju8",
-    "added": [
-     {
-      "name": "Brenton Strange",
-      "pos": "TE"
-     }
-    ],
-    "dropped": [
-     {
-      "name": "Harrison Wallace III",
-      "pos": "WR"
-     }
-    ],
-    "faab": 0,
-    "type": "free_agent",
-    "created": 1796838023147
-   },
-   {
-    "team": "Ulyssesbo",
-    "added": [
-     {
-      "name": "Marvin Harrison Jr.",
-      "pos": "WR"
-     }
-    ],
-    "dropped": [
-     {
-      "name": "Detroit Lions",
-      "pos": "DEF"
-     }
-    ],
-    "faab": 0,
-    "type": "free_agent",
-    "created": 1796835277583
-   },
-   {
-    "team": "Ulyssesbo",
-    "added": [
-     {
-      "name": "Dylan Sampson",
-      "pos": "RB"
-     }
-    ],
-    "dropped": [],
-    "faab": 0,
-    "type": "free_agent",
-    "created": 1796835258040
-   },
-   {
-    "team": "Ulyssesbo",
-    "added": [],
-    "dropped": [
-     {
-      "name": "David Montgomery",
-      "pos": "RB"
-     }
-    ],
-    "faab": 0,
-    "type": "free_agent",
-    "created": 1796835245586
-   },
-   {
-    "team": "ryancrabbe",
-    "added": [
-     {
-      "name": "Chase McLaughlin",
-      "pos": "K"
-     }
-    ],
-    "dropped": [
-     {
-      "name": "Eli Raridon",
-      "pos": "TE"
-     }
-    ],
-    "faab": 0,
-    "type": "free_agent",
-    "created": 1796833914260
-   },
-   {
-    "team": "kisiluv",
-    "added": [
-     {
-      "name": "Jaylen Wright",
-      "pos": "RB"
-     }
-    ],
-    "dropped": [
-     {
-      "name": "Tyrone Tracy Jr.",
-      "pos": "RB"
-     }
-    ],
-    "faab": 0,
-    "type": "free_agent",
-    "created": 1796831790816
-   },
-   {
-    "team": "ak81",
-    "added": [],
-    "dropped": [
-     {
-      "name": "Buffalo Bills",
-      "pos": "DEF"
-     }
-    ],
-    "faab": 0,
-    "type": "free_agent",
-    "created": 1796830311311
-   },
-   {
-    "team": "Gujju8",
-    "added": [
-     {
-      "name": "Jacksonville Jaguars",
-      "pos": "DEF"
-     }
-    ],
-    "dropped": [
-     {
-      "name": "Cairo Santos",
-      "pos": "K"
-     }
-    ],
-    "faab": 0,
-    "type": "free_agent",
-    "created": 1796806054804
-   },
-   {
-    "team": "raymondfeltons",
-    "added": [
-     {
-      "name": "Keenan Allen",
-      "pos": "WR"
-     }
-    ],
-    "dropped": [
-     {
-      "name": "Cooper Kupp",
-      "pos": "WR"
-     }
-    ],
-    "faab": 1,
-    "type": "waiver",
-    "created": 1796791788225
-   },
-   {
-    "team": "raymondfeltons",
-    "added": [
-     {
-      "name": "Bryce Young",
-      "pos": "QB"
-     }
-    ],
-    "dropped": [
-     {
-      "name": "Joe Milton",
-      "pos": "QB"
-     }
-    ],
-    "faab": 0,
-    "type": "waiver",
-    "created": 1796791777966
-   },
-   {
-    "team": "Gujju8",
-    "added": [
-     {
-      "name": "Harrison Wallace III",
-      "pos": "WR"
-     }
-    ],
-    "dropped": [
-     {
-      "name": "Germie Bernard",
-      "pos": "WR"
-     }
-    ],
-    "faab": 2,
-    "type": "waiver",
-    "created": 1796786609336
-   },
-   {
-    "team": "joshsandorra",
-    "added": [
-     {
-      "name": "Audric Estime",
-      "pos": "RB"
-     }
-    ],
-    "dropped": [
-     {
-      "name": "Devin Singletary",
-      "pos": "RB"
-     }
-    ],
-    "faab": 5,
-    "type": "waiver",
-    "created": 1796778698683
-   },
-   {
-    "team": "Gujju8",
-    "added": [
-     {
-      "name": "Cairo Santos",
-      "pos": "K"
-     }
-    ],
-    "dropped": [
-     {
-      "name": "Trey Smack",
-      "pos": "K"
-     }
-    ],
-    "faab": 2,
-    "type": "waiver",
-    "created": 1796767607188
-   },
-   {
-    "team": "ryancrabbe",
-    "added": [
-     {
-      "name": "Eli Raridon",
-      "pos": "TE"
-     }
-    ],
-    "dropped": [
-     {
-      "name": "AJ Barner",
-      "pos": "TE"
-     }
-    ],
-    "faab": 0,
-    "type": "waiver",
-    "created": 1796762321278
-   },
-   {
-    "team": "kisiluv",
-    "added": [
-     {
-      "name": "Tyrone Tracy Jr.",
-      "pos": "RB"
-     }
-    ],
-    "dropped": [
-     {
-      "name": "Chris Rodriguez Jr.",
-      "pos": "RB"
-     }
-    ],
-    "faab": 0,
-    "type": "waiver",
-    "created": 1796751095519
-   },
-   {
-    "team": "kisiluv",
-    "added": [
-     {
-      "name": "New York Jets",
-      "pos": "DEF"
-     }
-    ],
-    "dropped": [
-     {
-      "name": "Philadelphia Eagles",
-      "pos": "DEF"
-     }
-    ],
-    "faab": 0,
-    "type": "waiver",
-    "created": 1796751047023
    }
   ],
   "faab_left": {
@@ -2444,13 +2245,13 @@
    "raymondfeltons": 8,
    "zachschumann": 2,
    "joshsandorra": 10,
-   "J2Money": 17,
-   "uaintgotjuicehoeido": 16,
+   "J2Money": 12,
+   "uaintgotjuicehoeido": 10,
    "arabdhab": 23,
    "Ulyssesbo": 10,
    "ak81": 41,
    "KamarasNuts": 0,
-   "ryancrabbe": 12
+   "ryancrabbe": 0
   }
  },
  "injury_predictions": [
@@ -2500,13 +2301,13 @@
      "regression_case": 100.0
     },
     "title_pct": {
-     "baseline": 19.7,
-     "high_chaos": 20.0,
-     "healthy_world": 19.7,
-     "regression_case": 19.4
+     "baseline": 16.0,
+     "high_chaos": 17.7,
+     "healthy_world": 16.0,
+     "regression_case": 17.5
     },
     "playoff_spread": 0.0,
-    "title_spread": 0.6
+    "title_spread": 1.7
    },
    {
     "team": "ak81",
@@ -2517,13 +2318,13 @@
      "regression_case": 100.0
     },
     "title_pct": {
-     "baseline": 11.5,
-     "high_chaos": 12.3,
-     "healthy_world": 11.5,
-     "regression_case": 12.4
+     "baseline": 0.0,
+     "high_chaos": 0.0,
+     "healthy_world": 0.0,
+     "regression_case": 0.0
     },
     "playoff_spread": 0.0,
-    "title_spread": 0.9
+    "title_spread": 0.0
    },
    {
     "team": "kisiluv",
@@ -2534,13 +2335,13 @@
      "regression_case": 100.0
     },
     "title_pct": {
-     "baseline": 23.4,
-     "high_chaos": 21.1,
-     "healthy_world": 23.4,
-     "regression_case": 22.8
+     "baseline": 40.1,
+     "high_chaos": 36.3,
+     "healthy_world": 40.1,
+     "regression_case": 41.5
     },
     "playoff_spread": 0.0,
-    "title_spread": 2.3
+    "title_spread": 5.2
    },
    {
     "team": "Gujju8",
@@ -2551,13 +2352,13 @@
      "regression_case": 100.0
     },
     "title_pct": {
-     "baseline": 14.2,
-     "high_chaos": 13.9,
-     "healthy_world": 14.2,
-     "regression_case": 16.6
+     "baseline": 0.0,
+     "high_chaos": 0.0,
+     "healthy_world": 0.0,
+     "regression_case": 0.0
     },
     "playoff_spread": 0.0,
-    "title_spread": 2.7
+    "title_spread": 0.0
    },
    {
     "team": "uaintgotjuicehoeido",
@@ -2568,13 +2369,13 @@
      "regression_case": 100.0
     },
     "title_pct": {
-     "baseline": 8.2,
-     "high_chaos": 9.5,
-     "healthy_world": 8.2,
-     "regression_case": 4.3
+     "baseline": 22.1,
+     "high_chaos": 23.7,
+     "healthy_world": 22.1,
+     "regression_case": 13.7
     },
     "playoff_spread": 0.0,
-    "title_spread": 5.2
+    "title_spread": 10.0
    },
    {
     "team": "ryancrabbe",
@@ -2585,13 +2386,13 @@
      "regression_case": 100.0
     },
     "title_pct": {
-     "baseline": 23.0,
-     "high_chaos": 23.2,
-     "healthy_world": 23.0,
-     "regression_case": 24.5
+     "baseline": 21.8,
+     "high_chaos": 22.2,
+     "healthy_world": 21.8,
+     "regression_case": 27.3
     },
     "playoff_spread": 0.0,
-    "title_spread": 1.5
+    "title_spread": 5.5
    },
    {
     "team": "J2Money",
@@ -2705,7 +2506,7 @@
      "pod_w": 4,
      "pod_l": 2,
      "playoff_pct": 100.0,
-     "title_pct": 23.0,
+     "title_pct": 21.8,
      "actual_w": 12,
      "actual_l": 2
     },
@@ -2714,7 +2515,7 @@
      "pod_w": 3,
      "pod_l": 3,
      "playoff_pct": 100.0,
-     "title_pct": 14.2,
+     "title_pct": 0.0,
      "actual_w": 8,
      "actual_l": 6
     },
@@ -2723,7 +2524,7 @@
      "pod_w": 3,
      "pod_l": 3,
      "playoff_pct": 100.0,
-     "title_pct": 8.2,
+     "title_pct": 22.1,
      "actual_w": 8,
      "actual_l": 6
     },
@@ -2759,7 +2560,7 @@
      "pod_w": 5,
      "pod_l": 1,
      "playoff_pct": 100.0,
-     "title_pct": 19.7,
+     "title_pct": 16.0,
      "actual_w": 9,
      "actual_l": 5
     },
@@ -2813,7 +2614,7 @@
      "pod_w": 4,
      "pod_l": 2,
      "playoff_pct": 100.0,
-     "title_pct": 11.5,
+     "title_pct": 0.0,
      "actual_w": 7,
      "actual_l": 7
     },
@@ -2822,7 +2623,7 @@
      "pod_w": 3,
      "pod_l": 3,
      "playoff_pct": 100.0,
-     "title_pct": 23.4,
+     "title_pct": 40.1,
      "actual_w": 8,
      "actual_l": 6
     },
