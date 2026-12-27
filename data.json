@@ -4,8 +4,8 @@
  "week": 16,
  "sims": 10000,
  "user_team": "uaintgotjuicehoeido",
- "generated_at": "2026-12-27T19:20:00Z",
- "live_fetched_at": "2026-12-27T19:19:36Z",
+ "generated_at": "2026-12-27T22:37:44Z",
+ "live_fetched_at": "2026-12-27T22:37:21Z",
  "live_games": {
   "final": [],
   "live": []
@@ -96,7 +96,7 @@
    "proj_l": 6.0,
    "playoff_pct": 100.0,
    "bye_pct": 0.0,
-   "title_pct": 22.2,
+   "title_pct": 22.0,
    "is_user": true,
    "actual_w": 8,
    "actual_l": 6,
@@ -124,7 +124,7 @@
    "proj_l": 5.0,
    "playoff_pct": 100.0,
    "bye_pct": 100.0,
-   "title_pct": 17.1,
+   "title_pct": 17.3,
    "is_user": false,
    "actual_w": 9,
    "actual_l": 5,
@@ -259,16 +259,40 @@
    "owner": "ak81"
   },
   {
+   "name": "Spencer Rattler",
+   "team": "NO",
+   "pts": 24.5,
+   "owner": null
+  },
+  {
    "name": "Jaxon Smith-Njigba",
    "team": "SEA",
    "pts": 22.7,
    "owner": "joshsandorra"
   },
   {
+   "name": "Audric Estime",
+   "team": "NO",
+   "pts": 22.2,
+   "owner": null
+  },
+  {
+   "name": "Garrett Wilson",
+   "team": "NYJ",
+   "pts": 22.1,
+   "owner": "kisiluv"
+  },
+  {
    "name": "Pat Bryant",
    "team": "DEN",
    "pts": 22.1,
    "owner": "Gujju8"
+  },
+  {
+   "name": "Caleb Douglas",
+   "team": "MIA",
+   "pts": 22.0,
+   "owner": "Ulyssesbo"
   },
   {
    "name": "Joe Burrow",
@@ -289,44 +313,36 @@
    "owner": "KamarasNuts"
   },
   {
-   "name": "Khalil Shakir",
-   "team": "BUF",
-   "pts": 19.8,
-   "owner": "joshsandorra"
-  },
-  {
-   "name": "Savion Williams",
-   "team": "GB",
-   "pts": 19.5,
-   "owner": null
-  },
-  {
-   "name": "Antonio Williams",
-   "team": "WSH",
-   "pts": 18.8,
-   "owner": "zachschumann"
-  },
-  {
-   "name": "Tyler Warren",
-   "team": "IND",
-   "pts": 17.8,
+   "name": "Sean Tucker",
+   "team": "TB",
+   "pts": 20.4,
    "owner": "ryancrabbe"
-  },
-  {
-   "name": "Bo Nix",
-   "team": "DEN",
-   "pts": 16.4,
-   "owner": null
   }
  ],
  "injuries": [
   {
-   "team": "NE",
-   "player": "Drake Maye",
+   "team": "TEN",
+   "player": "Carnell Tate",
    "status": "Out",
-   "type": "Lower Leg",
-   "game": "NE @ NYJ",
-   "owner": "arabdhab"
+   "type": "Ankle",
+   "game": "TEN @ LV",
+   "owner": "joshsandorra"
+  },
+  {
+   "team": "SF",
+   "player": "Deebo Samuel Sr.",
+   "status": "Out",
+   "type": "Shoulder",
+   "game": "SF @ KC",
+   "owner": "ak81"
+  },
+  {
+   "team": "CLE",
+   "player": "Denzel Boston",
+   "status": "Questionable",
+   "type": "",
+   "game": "CLE @ BAL",
+   "owner": "Gujju8"
   },
   {
    "team": "CHI",
@@ -369,6 +385,62 @@
    "owner": "Gujju8"
   },
   {
+   "team": "LV",
+   "player": "Taron Johnson",
+   "status": "Questionable",
+   "type": "Concussion",
+   "game": "TEN @ LV",
+   "owner": null
+  },
+  {
+   "team": "LV",
+   "player": "Maxx Crosby",
+   "status": "Out",
+   "type": "Shoulder",
+   "game": "TEN @ LV",
+   "owner": null
+  },
+  {
+   "team": "TEN",
+   "player": "Cor'Dale Flott",
+   "status": "Questionable",
+   "type": "Concussion",
+   "game": "TEN @ LV",
+   "owner": null
+  },
+  {
+   "team": "TEN",
+   "player": "Alontae Taylor",
+   "status": "Questionable",
+   "type": "Concussion",
+   "game": "TEN @ LV",
+   "owner": null
+  },
+  {
+   "team": "KC",
+   "player": "Omarr Norman-Lott",
+   "status": "Out",
+   "type": "Knee",
+   "game": "SF @ KC",
+   "owner": null
+  },
+  {
+   "team": "SF",
+   "player": "Dominick Puni",
+   "status": "Out",
+   "type": "Knee",
+   "game": "SF @ KC",
+   "owner": null
+  },
+  {
+   "team": "SF",
+   "player": "Deommodore Lenoir",
+   "status": "Out",
+   "type": "Knee - MCL",
+   "game": "SF @ KC",
+   "owner": null
+  },
+  {
    "team": "ATL",
    "player": "Jammie Robinson",
    "status": "Questionable",
@@ -386,147 +458,31 @@
   },
   {
    "team": "TB",
-   "player": "David Walker",
+   "player": "Jacob Parrish",
    "status": "Questionable",
-   "type": "Neck",
+   "type": "Concussion",
    "game": "TB @ ATL",
    "owner": null
   },
   {
    "team": "TB",
-   "player": "Antoine Winfield Jr.",
-   "status": "Out",
-   "type": "Ankle",
+   "player": "Josiah Trotter",
+   "status": "Questionable",
+   "type": "Knee",
    "game": "TB @ ATL",
    "owner": null
   },
   {
-   "team": "MIA",
-   "player": "Jason Marshall Jr.",
+   "team": "TB",
+   "player": "David Walker",
    "status": "Questionable",
-   "type": "Shoulder",
-   "game": "LAC @ MIA",
-   "owner": null
-  },
-  {
-   "team": "MIA",
-   "player": "Major Burns",
-   "status": "Questionable",
-   "type": "Head",
-   "game": "LAC @ MIA",
-   "owner": null
-  },
-  {
-   "team": "MIA",
-   "player": "Jacob Rodriguez",
-   "status": "Questionable",
-   "type": "Quadriceps",
-   "game": "LAC @ MIA",
-   "owner": null
-  },
-  {
-   "team": "MIA",
-   "player": "JuJu Brents",
-   "status": "Out",
-   "type": "Knee",
-   "game": "LAC @ MIA",
-   "owner": null
-  },
-  {
-   "team": "LAC",
-   "player": "RJ Mickens",
-   "status": "Out",
-   "type": "Shin",
-   "game": "LAC @ MIA",
-   "owner": null
-  },
-  {
-   "team": "NO",
-   "player": "Tyler Shough",
-   "status": "Out",
-   "type": "Shoulder - AC Joint",
-   "game": "ARI @ NO",
-   "owner": null
-  },
-  {
-   "team": "NO",
-   "player": "Anfernee Jennings",
-   "status": "Out",
-   "type": "Hamstring",
-   "game": "ARI @ NO",
-   "owner": null
-  },
-  {
-   "team": "ARI",
-   "player": "Jon Gaines II",
-   "status": "Questionable",
-   "type": "Ankle",
-   "game": "ARI @ NO",
-   "owner": null
-  },
-  {
-   "team": "ARI",
-   "player": "Wydett Williams Jr.",
-   "status": "Out",
-   "type": "Knee",
-   "game": "ARI @ NO",
-   "owner": null
-  },
-  {
-   "team": "ARI",
-   "player": "Karson Sharar",
-   "status": "Out",
-   "type": "Concussion",
-   "game": "ARI @ NO",
+   "type": "Neck",
+   "game": "TB @ ATL",
    "owner": null
   }
  ],
  "market": {
   "lines": {
-   "LV": {
-    "opp": "TEN",
-    "spread": -3.0,
-    "total": 52.5,
-    "implied": 27.8,
-    "mult": 1.15,
-    "rb_mult": 1.15,
-    "wr_mult": 1.15,
-    "home": true,
-    "kickoff": "2026-12-27T21:05Z"
-   },
-   "TEN": {
-    "opp": "LV",
-    "spread": 3.0,
-    "total": 52.5,
-    "implied": 24.8,
-    "mult": 1.125,
-    "rb_mult": 1.125,
-    "wr_mult": 1.125,
-    "home": false,
-    "kickoff": "2026-12-27T21:05Z"
-   },
-   "KC": {
-    "opp": "SF",
-    "spread": 2.5,
-    "total": 47.5,
-    "implied": 22.5,
-    "mult": 1.023,
-    "rb_mult": 1.023,
-    "wr_mult": 1.023,
-    "home": true,
-    "kickoff": "2026-12-27T21:25Z"
-   },
-   "SF": {
-    "opp": "KC",
-    "spread": -2.5,
-    "total": 47.5,
-    "implied": 25.0,
-    "mult": 1.136,
-    "rb_mult": 1.136,
-    "wr_mult": 1.136,
-    "home": false,
-    "kickoff": "2026-12-27T21:25Z"
-   },
    "DAL": {
     "opp": "JAX",
     "spread": 3.0,
@@ -675,16 +631,16 @@
    },
    {
     "team": "CAR",
-    "plays": 919,
-    "pass_rate": 0.594,
-    "early_down_pass_rate": 0.561,
-    "redzone_pass_rate": 0.518,
-    "redzone_plays": 168,
-    "xpass_residual": -0.009,
-    "epa_per_play_off": 0.084,
-    "epa_per_play_def": 0.038,
-    "shotgun_rate": 0.625,
-    "no_huddle_rate": 0.089
+    "plays": 995,
+    "pass_rate": 0.586,
+    "early_down_pass_rate": 0.551,
+    "redzone_pass_rate": 0.519,
+    "redzone_plays": 187,
+    "xpass_residual": -0.01,
+    "epa_per_play_off": 0.064,
+    "epa_per_play_def": 0.012,
+    "shotgun_rate": 0.628,
+    "no_huddle_rate": 0.084
    },
    {
     "team": "JAX",
@@ -752,17 +708,17 @@
     "no_huddle_rate": 0.034
    },
    {
-    "team": "NE",
-    "plays": 863,
-    "pass_rate": 0.541,
-    "early_down_pass_rate": 0.493,
-    "redzone_pass_rate": 0.61,
-    "redzone_plays": 105,
-    "xpass_residual": -0.069,
-    "epa_per_play_off": 0.004,
+    "team": "NYJ",
+    "plays": 927,
+    "pass_rate": 0.531,
+    "early_down_pass_rate": 0.48,
+    "redzone_pass_rate": 0.468,
+    "redzone_plays": 158,
+    "xpass_residual": -0.065,
+    "epa_per_play_off": 0.011,
     "epa_per_play_def": 0.004,
-    "shotgun_rate": 0.589,
-    "no_huddle_rate": 0.016
+    "shotgun_rate": 0.574,
+    "no_huddle_rate": 0.065
    },
    {
     "team": "DEN",
@@ -817,17 +773,17 @@
     "no_huddle_rate": 0.063
    },
    {
-    "team": "NYJ",
-    "plays": 851,
-    "pass_rate": 0.541,
-    "early_down_pass_rate": 0.489,
-    "redzone_pass_rate": 0.481,
-    "redzone_plays": 135,
-    "xpass_residual": -0.068,
-    "epa_per_play_off": -0.006,
-    "epa_per_play_def": 0.016,
-    "shotgun_rate": 0.585,
-    "no_huddle_rate": 0.067
+    "team": "NE",
+    "plays": 897,
+    "pass_rate": 0.54,
+    "early_down_pass_rate": 0.49,
+    "redzone_pass_rate": 0.61,
+    "redzone_plays": 105,
+    "xpass_residual": -0.072,
+    "epa_per_play_off": -0.009,
+    "epa_per_play_def": 0.02,
+    "shotgun_rate": 0.589,
+    "no_huddle_rate": 0.016
    },
    {
     "team": "TEN",
@@ -843,19 +799,6 @@
     "no_huddle_rate": 0.305
    },
    {
-    "team": "BAL",
-    "plays": 840,
-    "pass_rate": 0.545,
-    "early_down_pass_rate": 0.49,
-    "redzone_pass_rate": 0.424,
-    "redzone_plays": 125,
-    "xpass_residual": -0.067,
-    "epa_per_play_off": -0.014,
-    "epa_per_play_def": 0.014,
-    "shotgun_rate": 0.601,
-    "no_huddle_rate": 0.038
-   },
-   {
     "team": "LV",
     "plays": 882,
     "pass_rate": 0.591,
@@ -869,82 +812,56 @@
     "no_huddle_rate": 0.079
    },
    {
-    "team": "CLE",
-    "plays": 866,
-    "pass_rate": 0.568,
-    "early_down_pass_rate": 0.529,
-    "redzone_pass_rate": 0.458,
-    "redzone_plays": 107,
-    "xpass_residual": -0.055,
-    "epa_per_play_off": -0.025,
-    "epa_per_play_def": -0.02,
-    "shotgun_rate": 0.725,
+    "team": "NO",
+    "plays": 987,
+    "pass_rate": 0.602,
+    "early_down_pass_rate": 0.546,
+    "redzone_pass_rate": 0.506,
+    "redzone_plays": 160,
+    "xpass_residual": -0.038,
+    "epa_per_play_off": -0.015,
+    "epa_per_play_def": 0.008,
+    "shotgun_rate": 0.665,
+    "no_huddle_rate": 0.147
+   },
+   {
+    "team": "BAL",
+    "plays": 917,
+    "pass_rate": 0.543,
+    "early_down_pass_rate": 0.485,
+    "redzone_pass_rate": 0.425,
+    "redzone_plays": 127,
+    "xpass_residual": -0.067,
+    "epa_per_play_off": -0.027,
+    "epa_per_play_def": 0.005,
+    "shotgun_rate": 0.603,
     "no_huddle_rate": 0.039
    },
    {
-    "team": "NO",
-    "plays": 925,
-    "pass_rate": 0.61,
-    "early_down_pass_rate": 0.554,
-    "redzone_pass_rate": 0.514,
-    "redzone_plays": 148,
-    "xpass_residual": -0.039,
+    "team": "CLE",
+    "plays": 932,
+    "pass_rate": 0.575,
+    "early_down_pass_rate": 0.534,
+    "redzone_pass_rate": 0.46,
+    "redzone_plays": 113,
+    "xpass_residual": -0.056,
     "epa_per_play_off": -0.031,
-    "epa_per_play_def": 0.027,
-    "shotgun_rate": 0.677,
-    "no_huddle_rate": 0.148
+    "epa_per_play_def": -0.032,
+    "shotgun_rate": 0.725,
+    "no_huddle_rate": 0.048
    },
    {
     "team": "TB",
-    "plays": 903,
-    "pass_rate": 0.526,
-    "early_down_pass_rate": 0.468,
-    "redzone_pass_rate": 0.481,
-    "redzone_plays": 158,
-    "xpass_residual": -0.123,
-    "epa_per_play_off": -0.048,
-    "epa_per_play_def": -0.046,
-    "shotgun_rate": 0.657,
-    "no_huddle_rate": 0.083
-   },
-   {
-    "team": "PIT",
-    "plays": 872,
-    "pass_rate": 0.597,
-    "early_down_pass_rate": 0.551,
-    "redzone_pass_rate": 0.624,
-    "redzone_plays": 117,
-    "xpass_residual": -0.043,
-    "epa_per_play_off": -0.057,
-    "epa_per_play_def": -0.055,
-    "shotgun_rate": 0.62,
-    "no_huddle_rate": 0.076
-   },
-   {
-    "team": "ARI",
-    "plays": 893,
-    "pass_rate": 0.602,
-    "early_down_pass_rate": 0.553,
-    "redzone_pass_rate": 0.601,
-    "redzone_plays": 153,
-    "xpass_residual": -0.049,
-    "epa_per_play_off": -0.066,
-    "epa_per_play_def": 0.084,
-    "shotgun_rate": 0.598,
-    "no_huddle_rate": 0.099
-   },
-   {
-    "team": "ATL",
-    "plays": 849,
-    "pass_rate": 0.552,
-    "early_down_pass_rate": 0.488,
-    "redzone_pass_rate": 0.534,
-    "redzone_plays": 131,
-    "xpass_residual": -0.09,
-    "epa_per_play_off": -0.072,
-    "epa_per_play_def": 0.019,
-    "shotgun_rate": 0.556,
-    "no_huddle_rate": 0.075
+    "plays": 972,
+    "pass_rate": 0.521,
+    "early_down_pass_rate": 0.457,
+    "redzone_pass_rate": 0.479,
+    "redzone_plays": 165,
+    "xpass_residual": -0.122,
+    "epa_per_play_off": -0.034,
+    "epa_per_play_def": -0.057,
+    "shotgun_rate": 0.645,
+    "no_huddle_rate": 0.077
    },
    {
     "team": "MIN",
@@ -960,6 +877,45 @@
     "no_huddle_rate": 0.08
    },
    {
+    "team": "PIT",
+    "plays": 931,
+    "pass_rate": 0.597,
+    "early_down_pass_rate": 0.55,
+    "redzone_pass_rate": 0.612,
+    "redzone_plays": 129,
+    "xpass_residual": -0.045,
+    "epa_per_play_off": -0.078,
+    "epa_per_play_def": -0.065,
+    "shotgun_rate": 0.626,
+    "no_huddle_rate": 0.081
+   },
+   {
+    "team": "ARI",
+    "plays": 955,
+    "pass_rate": 0.599,
+    "early_down_pass_rate": 0.55,
+    "redzone_pass_rate": 0.597,
+    "redzone_plays": 159,
+    "xpass_residual": -0.055,
+    "epa_per_play_off": -0.079,
+    "epa_per_play_def": 0.093,
+    "shotgun_rate": 0.593,
+    "no_huddle_rate": 0.095
+   },
+   {
+    "team": "ATL",
+    "plays": 894,
+    "pass_rate": 0.564,
+    "early_down_pass_rate": 0.499,
+    "redzone_pass_rate": 0.537,
+    "redzone_plays": 134,
+    "xpass_residual": -0.084,
+    "epa_per_play_off": -0.081,
+    "epa_per_play_def": 0.028,
+    "shotgun_rate": 0.563,
+    "no_huddle_rate": 0.082
+   },
+   {
     "team": "IND",
     "plays": 943,
     "pass_rate": 0.542,
@@ -971,19 +927,6 @@
     "epa_per_play_def": 0.02,
     "shotgun_rate": 0.636,
     "no_huddle_rate": 0.038
-   },
-   {
-    "team": "MIA",
-    "plays": 798,
-    "pass_rate": 0.56,
-    "early_down_pass_rate": 0.513,
-    "redzone_pass_rate": 0.469,
-    "redzone_plays": 98,
-    "xpass_residual": -0.132,
-    "epa_per_play_off": -0.095,
-    "epa_per_play_def": 0.056,
-    "shotgun_rate": 0.574,
-    "no_huddle_rate": 0.049
    },
    {
     "team": "PHI",
@@ -999,17 +942,30 @@
     "no_huddle_rate": 0.141
    },
    {
+    "team": "MIA",
+    "plays": 858,
+    "pass_rate": 0.561,
+    "early_down_pass_rate": 0.512,
+    "redzone_pass_rate": 0.462,
+    "redzone_plays": 104,
+    "xpass_residual": -0.129,
+    "epa_per_play_off": -0.098,
+    "epa_per_play_def": 0.054,
+    "shotgun_rate": 0.576,
+    "no_huddle_rate": 0.049
+   },
+   {
     "team": "LAC",
-    "plays": 854,
-    "pass_rate": 0.549,
-    "early_down_pass_rate": 0.472,
-    "redzone_pass_rate": 0.5,
-    "redzone_plays": 118,
-    "xpass_residual": -0.132,
-    "epa_per_play_off": -0.117,
-    "epa_per_play_def": 0.032,
-    "shotgun_rate": 0.684,
-    "no_huddle_rate": 0.073
+    "plays": 919,
+    "pass_rate": 0.548,
+    "early_down_pass_rate": 0.471,
+    "redzone_pass_rate": 0.489,
+    "redzone_plays": 133,
+    "xpass_residual": -0.128,
+    "epa_per_play_off": -0.107,
+    "epa_per_play_def": 0.022,
+    "shotgun_rate": 0.677,
+    "no_huddle_rate": 0.069
    }
   ]
  },
@@ -1041,19 +997,75 @@
    ]
   },
   {
-   "game": "GB @ CHI",
-   "kind": "recap",
-   "headline": "Green Bay Packers vs. Chicago Bears Game Highlights",
-   "video_url": "https://www.espn.com/video/clip/_/id/50879793/green-bay-packers-vs-chicago-bears-game-highlights",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1225/f45708f8-a72c-40bf-8e9a-52ab00435947/f45708f8-a72c-40bf-8e9a-52ab00435947.jpg",
+   "game": "ARI @ NO",
+   "kind": "play",
+   "headline": "Live on FOX: Rattler, Johnson connect on 42-yard TD to extend Saints' lead",
+   "video_url": "https://www.espn.com/video/clip/_/id/50892973/rattler-johnson-connect-42-yard-td-extend-saints-lead",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/0a4ef99b-7057-48c1-8d09-1248576eb1ff/0a4ef99b-7057-48c1-8d09-1248576eb1ff.jpg",
+   "players": [],
+   "owners": []
+  },
+  {
+   "game": "ARI @ NO",
+   "kind": "play",
+   "headline": "Tyler Allgeier's 16-yard TD brings Cardinals within one",
+   "video_url": "https://www.espn.com/video/clip/_/id/50893213/tyler-allgeier-16-yard-td-brings-cardinals-one",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/6df6fd85-e242-4264-87f9-bfc62c546e8e/6df6fd85-e242-4264-87f9-bfc62c546e8e.jpg",
    "players": [
-    "Green Bay Packers",
-    "Chicago Bears"
+    "Tyler Allgeier"
    ],
    "owners": [
-    "Ulyssesbo",
-    "zachschumann"
+    "J2Money"
    ]
+  },
+  {
+   "game": "ARI @ NO",
+   "kind": "play",
+   "headline": "Alvin Kamara scores on his first play of the game",
+   "video_url": "https://www.espn.com/video/clip/_/id/50893216/alvin-kamara-scores-first-play-game",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/1f69158a-c40d-4295-aca3-0b0b74b436d2/1f69158a-c40d-4295-aca3-0b0b74b436d2.jpg",
+   "players": [],
+   "owners": []
+  },
+  {
+   "game": "ARI @ NO",
+   "kind": "play",
+   "headline": "Rattler, Johnson connect on 42-yard TD to extend Saints' lead",
+   "video_url": "https://www.espn.com/video/clip/_/id/50893249/rattler-johnson-connect-42-yard-td-extend-saints-lead",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/231057de-749b-4902-9d30-d2fe70989056/231057de-749b-4902-9d30-d2fe70989056.jpg",
+   "players": [],
+   "owners": []
+  },
+  {
+   "game": "ARI @ NO",
+   "kind": "play",
+   "headline": "Spencer Rattler finds Chris Olave for 6-yard TD to extend Saints' lead",
+   "video_url": "https://www.espn.com/video/clip/_/id/50893588/spencer-rattler-finds-chris-olave-6-yard-td-extend-saints-lead",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/8d238a29-69b1-42ad-9d0f-df554376b777/8d238a29-69b1-42ad-9d0f-df554376b777.jpg",
+   "players": [
+    "Chris Olave"
+   ],
+   "owners": [
+    "uaintgotjuicehoeido"
+   ]
+  },
+  {
+   "game": "ARI @ NO",
+   "kind": "play",
+   "headline": "Superdome crew repaints misaligned hashmarks before Saints game",
+   "video_url": "https://www.espn.com/video/clip/_/id/50893737/superdome-crew-repaints-misaligned-hashmarks-saints-game",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/6a90bd4c-dc1b-4adb-8fba-f509fd22acc7/6a90bd4c-dc1b-4adb-8fba-f509fd22acc7.jpg",
+   "players": [],
+   "owners": []
+  },
+  {
+   "game": "ARI @ NO",
+   "kind": "play",
+   "headline": "Audric Estim\u00e9 punches in second TD as Saints pull away from Cardinals",
+   "video_url": "https://www.espn.com/video/clip/_/id/50893998/audric-estime-punches-second-td-saints-pull-away-cardinals",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/2e699789-7c8d-4fe9-9552-325d18dc9451/2e699789-7c8d-4fe9-9552-325d18dc9451.jpg",
+   "players": [],
+   "owners": []
   },
   {
    "game": "BUF @ DEN",
@@ -1154,6 +1166,68 @@
    "headline": "Broncos hoping not to dwell on loss to Bills",
    "video_url": "https://www.espn.com/video/clip/_/id/50884187/broncos-hoping-not-dwell-loss-bills",
    "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/dm_261226_Broncos_lose_to_Bills_IA/dm_261226_Broncos_lose_to_Bills_IA.jpg",
+   "players": [],
+   "owners": []
+  },
+  {
+   "game": "CAR @ PIT",
+   "kind": "play",
+   "headline": "Watt punches the ball out of Hubbard's hands for a key fumble",
+   "video_url": "https://www.espn.com/video/clip/_/id/50892998/watt-punches-ball-hubbard-hands-key-fumble",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/92fcf9b9-9113-4b31-97f3-6f0036e50e59/92fcf9b9-9113-4b31-97f3-6f0036e50e59.jpg",
+   "players": [],
+   "owners": []
+  },
+  {
+   "game": "CAR @ PIT",
+   "kind": "play",
+   "headline": "Chuba Hubbard scores his 20th TD of the season for Panthers",
+   "video_url": "https://www.espn.com/video/clip/_/id/50893430/chuba-hubbard-scores-20th-td-season-panthers",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/6746db53-2fb6-4b22-aea0-d2dfe640889f/6746db53-2fb6-4b22-aea0-d2dfe640889f.jpg",
+   "players": [
+    "Chuba Hubbard"
+   ],
+   "owners": [
+    "arabdhab"
+   ]
+  },
+  {
+   "game": "CAR @ PIT",
+   "kind": "play",
+   "headline": "Panthers, Steelers turn ball over three times in four plays",
+   "video_url": "https://www.espn.com/video/clip/_/id/50894037/panthers-steelers-turn-ball-three-s-four-plays",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/8a43836f-3aca-49c7-8de9-c82a67a54a4e/8a43836f-3aca-49c7-8de9-c82a67a54a4e.jpg",
+   "players": [],
+   "owners": []
+  },
+  {
+   "game": "CAR @ PIT",
+   "kind": "play",
+   "headline": "Will Howard gets benched after throwing his 4th INT",
+   "video_url": "https://www.espn.com/video/clip/_/id/50894180/will-howard-gets-benched-throwing-4th-int",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/ac43d619-7318-4848-bd59-fd54a1dbb75f/ac43d619-7318-4848-bd59-fd54a1dbb75f.jpg",
+   "players": [],
+   "owners": []
+  },
+  {
+   "game": "CAR @ PIT",
+   "kind": "play",
+   "headline": "Bryce Young finds Jalen Coker for a 4th-down TD to extend Carolina's lead",
+   "video_url": "https://www.espn.com/video/clip/_/id/50894242/bryce-young-finds-jalen-coker-4th-td-extend-carolina-lead",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/b7df8eb2-f238-4efc-a4ce-256feea7b5d4/b7df8eb2-f238-4efc-a4ce-256feea7b5d4.jpg",
+   "players": [
+    "Bryce Young"
+   ],
+   "owners": [
+    "raymondfeltons"
+   ]
+  },
+  {
+   "game": "CAR @ PIT",
+   "kind": "play",
+   "headline": "Drew Allar gives Pittsburgh life with TD on his first drive",
+   "video_url": "https://www.espn.com/video/clip/_/id/50894315/drew-allar-gives-pittsburgh-life-td-first-drive",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/40c53dd2-1931-44ea-b63b-ed8c1b677b2c/40c53dd2-1931-44ea-b63b-ed8c1b677b2c.jpg",
    "players": [],
    "owners": []
   },
@@ -1269,39 +1343,66 @@
    ]
   },
   {
-   "game": "GB @ CHI",
+   "game": "CLE @ BAL",
    "kind": "play",
-   "headline": "Bears cash in on 4th down with D'Andre Swift's TD",
-   "video_url": "https://www.espn.com/video/clip/_/id/50879492/bears-cash-4th-dandre-swift-td",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/0a99fedb5860497293a15856cd2737ac922/0a99fedb5860497293a15856cd2737ac922.jpg",
-   "players": [
-    "D'Andre Swift"
-   ],
-   "owners": [
-    "J2Money"
-   ]
-  },
-  {
-   "game": "GB @ CHI",
-   "kind": "play",
-   "headline": "Packers' late rally falls short as Bears stop Green Bay's 2-point attempt",
-   "video_url": "https://www.espn.com/video/clip/_/id/50879764/packers-late-rally-falls-short-bears-stop-green-bay-2-point-attempt",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/e950af7c0b0e4e9e91df953138d9aa0b993/e950af7c0b0e4e9e91df953138d9aa0b993.jpg",
+   "headline": "Ravens pick up first win since October in wild one over the Browns",
+   "video_url": "https://www.espn.com/video/clip/_/id/50894607/ravens-pick-first-win-october-wild-one-browns",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/83230f99-b69a-4127-abc9-baa870422db7/83230f99-b69a-4127-abc9-baa870422db7.jpg",
    "players": [],
    "owners": []
   },
   {
-   "game": "GB @ CHI",
+   "game": "CLE @ BAL",
    "kind": "play",
-   "headline": "Kyle Monangai injures knee after late leg grab from Zaire Franklin",
-   "video_url": "https://www.espn.com/video/clip/_/id/50879925/kyle-monangai-injures-knee-late-leg-grab-zaire-franklin",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/35009e242131480193205babb0fda3f91009/35009e242131480193205babb0fda3f91009.jpg",
+   "headline": "Ja'Kobi Lane makes a sensational one-handed snag",
+   "video_url": "https://www.espn.com/video/clip/_/id/50892572/jakobi-lane-makes-sensational-one-handed-snag",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/748804c6-ea50-419e-a933-02228586dfb7/748804c6-ea50-419e-a933-02228586dfb7.jpg",
+   "players": [],
+   "owners": []
+  },
+  {
+   "game": "CLE @ BAL",
+   "kind": "play",
+   "headline": "Justice Hill uses his speed for a 24-yard rushing TD",
+   "video_url": "https://www.espn.com/video/clip/_/id/50892619/justice-hill-uses-speed-24-yard-rushing-td",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/ec233915-1dfe-4eb0-a84a-692d882c5e47/ec233915-1dfe-4eb0-a84a-692d882c5e47.jpg",
    "players": [
-    "Kyle Monangai"
+    "Justice Hill"
    ],
    "owners": [
     "arabdhab"
    ]
+  },
+  {
+   "game": "CLE @ BAL",
+   "kind": "play",
+   "headline": "Jacoby Brissett throws a 16-yard TD pass to Elijah Sarrat",
+   "video_url": "https://www.espn.com/video/clip/_/id/50893548/jacoby-brissett-throws-16-yard-td-pass-elijah-sarrat",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/ddde487f-fa87-4dc7-ae84-a4ec8c12a24b/ddde487f-fa87-4dc7-ae84-a4ec8c12a24b.jpg",
+   "players": [],
+   "owners": []
+  },
+  {
+   "game": "CLE @ BAL",
+   "kind": "play",
+   "headline": "Shedeur Sanders hits Denzel Boston for a 5-yard TD pass",
+   "video_url": "https://www.espn.com/video/clip/_/id/50894143/shedeur-sanders-hits-denzel-boston-5-yard-td-pass",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/f7ac8e38-83d0-4b15-8ca8-af9ef6182d31/f7ac8e38-83d0-4b15-8ca8-af9ef6182d31.jpg",
+   "players": [
+    "Denzel Boston"
+   ],
+   "owners": [
+    "Gujju8"
+   ]
+  },
+  {
+   "game": "CLE @ BAL",
+   "kind": "play",
+   "headline": "Ravens survive with FG in final seconds of OT to beat the Browns",
+   "video_url": "https://www.espn.com/video/clip/_/id/50894564/ravens-survive-fg-final-seconds-ot-beat-browns",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/d8a0be7c-205c-498a-80e9-e38aafecf90e/d8a0be7c-205c-498a-80e9-e38aafecf90e.jpg",
+   "players": [],
+   "owners": []
   },
   {
    "game": "GB @ CHI",
@@ -1315,6 +1416,63 @@
    "owners": [
     "arabdhab"
    ]
+  },
+  {
+   "game": "LAC @ MIA",
+   "kind": "play",
+   "headline": "Dolphins fake the reverse as Ollie Gordon II rumbles for a TD",
+   "video_url": "https://www.espn.com/video/clip/_/id/50893137/dolphins-fake-reverse-ollie-gordon-ii-rumbles-td",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/55a766f9-93de-40df-96c1-37dde383bb08/55a766f9-93de-40df-96c1-37dde383bb08.jpg",
+   "players": [
+    "Ollie Gordon II"
+   ],
+   "owners": [
+    "joshsandorra"
+   ]
+  },
+  {
+   "game": "LAC @ MIA",
+   "kind": "play",
+   "headline": "Justin Herbert slings it to Quentin Johnston for a Chargers TD",
+   "video_url": "https://www.espn.com/video/clip/_/id/50893215/justin-herbert-slings-quentin-johnston-chargers-td",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/26186d24-244e-431b-8824-a8c990b420a5/26186d24-244e-431b-8824-a8c990b420a5.jpg",
+   "players": [
+    "Justin Herbert"
+   ],
+   "owners": [
+    "uaintgotjuicehoeido"
+   ]
+  },
+  {
+   "game": "LAC @ MIA",
+   "kind": "play",
+   "headline": "Justin Herbert scampers into the end zone for a TD",
+   "video_url": "https://www.espn.com/video/clip/_/id/50893661/justin-herbert-scampers-end-zone-td",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/f7540cefa5544ef4a3e402126490c057982/f7540cefa5544ef4a3e402126490c057982.jpg",
+   "players": [
+    "Justin Herbert"
+   ],
+   "owners": [
+    "uaintgotjuicehoeido"
+   ]
+  },
+  {
+   "game": "LAC @ MIA",
+   "kind": "play",
+   "headline": "Kaytron Allen runs through a lane to put Miami ahead",
+   "video_url": "https://www.espn.com/video/clip/_/id/50894013/kaytron-allen-runs-lane-put-miami-ahead",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/4d05632a209848ca917bb36102802454987/4d05632a209848ca917bb36102802454987.jpg",
+   "players": [],
+   "owners": []
+  },
+  {
+   "game": "LAC @ MIA",
+   "kind": "play",
+   "headline": "Chargers hold on to win after Dolphins doink 58-yard FG attempt",
+   "video_url": "https://www.espn.com/video/clip/_/id/50894310/chargers-hold-win-dolphins-doink-58-yard-fg-attempt",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/2120458d0ea543a4b01b55f77d7b9462981/2120458d0ea543a4b01b55f77d7b9462981.jpg",
+   "players": [],
+   "owners": []
   },
   {
    "game": "LAR @ SEA",
@@ -1371,6 +1529,116 @@
    "headline": "Matthew Stafford picked off by Devon Witherspoon late",
    "video_url": "https://www.espn.com/video/clip/_/id/50882033/matthew-stafford-picked-devon-witherspoon-late",
    "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/b48a9f8034f244e88da5bf02c1b3070e1407/b48a9f8034f244e88da5bf02c1b3070e1407.jpg",
+   "players": [],
+   "owners": []
+  },
+  {
+   "game": "NE @ NYJ",
+   "kind": "play",
+   "headline": "Geno Smith finds Isaiah Williams in back of the end zone",
+   "video_url": "https://www.espn.com/video/clip/_/id/50892706/geno-smith-finds-isaiah-williams-back-end-zone",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/8cb38af5-600d-47f1-a6d9-e02e2748b2c9/8cb38af5-600d-47f1-a6d9-e02e2748b2c9.jpg",
+   "players": [],
+   "owners": []
+  },
+  {
+   "game": "NE @ NYJ",
+   "kind": "play",
+   "headline": "Geno Smith jaws at Patriots after sustaining a knee injury",
+   "video_url": "https://www.espn.com/video/clip/_/id/50892712/geno-smith-jaws-patriots-sustaining-knee-injury",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/e8860593093049a989fa1011b1b6ca1a887/e8860593093049a989fa1011b1b6ca1a887.jpg",
+   "players": [],
+   "owners": []
+  },
+  {
+   "game": "NE @ NYJ",
+   "kind": "play",
+   "headline": "Aaron Glenn has a blast throwing challenge flag on Garrett Wilson's grab",
+   "video_url": "https://www.espn.com/video/clip/_/id/50893010/aaron-glenn-blast-throwing-challenge-flag-garrett-wilson-grab",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/e8dd157a-7ca0-4938-97fa-d1ab6ffbd011/e8dd157a-7ca0-4938-97fa-d1ab6ffbd011.jpg",
+   "players": [
+    "Garrett Wilson"
+   ],
+   "owners": [
+    "kisiluv"
+   ]
+  },
+  {
+   "game": "NE @ NYJ",
+   "kind": "play",
+   "headline": "Garrett Wilson gets in the end zone for the Jets",
+   "video_url": "https://www.espn.com/video/clip/_/id/50893096/garrett-wilson-gets-end-zone-jets",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/e94c80a5-ac9c-4927-97c7-10c1991639c0/e94c80a5-ac9c-4927-97c7-10c1991639c0.jpg",
+   "players": [
+    "Garrett Wilson"
+   ],
+   "owners": [
+    "kisiluv"
+   ]
+  },
+  {
+   "game": "NE @ NYJ",
+   "kind": "play",
+   "headline": "Braelon Allen punches it in the end zone",
+   "video_url": "https://www.espn.com/video/clip/_/id/50893406/braelon-allen-punches-end-zone",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/85601d17-ef2e-43c1-b99c-1d1451b01af5/85601d17-ef2e-43c1-b99c-1d1451b01af5.jpg",
+   "players": [
+    "Braelon Allen"
+   ],
+   "owners": [
+    "kisiluv"
+   ]
+  },
+  {
+   "game": "NE @ NYJ",
+   "kind": "play",
+   "headline": "Cade Klubnik finds Omar Cooper Jr. for an 11-yard TD",
+   "video_url": "https://www.espn.com/video/clip/_/id/50893685/cade-klubnik-finds-omar-cooper-jr-11-yard-td",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/e2cb638a-856d-4774-b1e0-3620f1f4f3c7/e2cb638a-856d-4774-b1e0-3620f1f4f3c7.jpg",
+   "players": [],
+   "owners": []
+  },
+  {
+   "game": "TB @ ATL",
+   "kind": "play",
+   "headline": "Baker Mayfield fires dart to Emeka Egbuka for Bucs' first TD",
+   "video_url": "https://www.espn.com/video/clip/_/id/50892570/baker-mayfield-fires-dart-emeka-egbuka-bucs-first-td",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/320031b84abd4539b4e4ae8e240c94e8876/320031b84abd4539b4e4ae8e240c94e8876.jpg",
+   "players": [
+    "Emeka Egbuka"
+   ],
+   "owners": [
+    "KamarasNuts"
+   ]
+  },
+  {
+   "game": "TB @ ATL",
+   "kind": "play",
+   "headline": "Sean Tucker muscles his way in for the Bucs' second TD",
+   "video_url": "https://www.espn.com/video/clip/_/id/50893128/sean-tucker-muscles-way-bucs-second-td",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dc6eb32a995c41cc974c97b0cc9e8506875/dc6eb32a995c41cc974c97b0cc9e8506875.jpg",
+   "players": [
+    "Sean Tucker"
+   ],
+   "owners": [
+    "ryancrabbe"
+   ]
+  },
+  {
+   "game": "TB @ ATL",
+   "kind": "play",
+   "headline": "Jake Moody drills a 64-yard field goal for the Falcons",
+   "video_url": "https://www.espn.com/video/clip/_/id/50893765/jake-moody-drills-64-yard-field-goal-falcons",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/e4253f5bef1042a0acf81c35922527da940/e4253f5bef1042a0acf81c35922527da940.jpg",
+   "players": [],
+   "owners": []
+  },
+  {
+   "game": "TB @ ATL",
+   "kind": "play",
+   "headline": "Bucs wrap up win by picking off Daniel Jones",
+   "video_url": "https://www.espn.com/video/clip/_/id/50894239/bucs-wrap-win-picking-daniel-jones",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/e9660d847b0a402f8e02868c057afa3e976/e9660d847b0a402f8e02868c057afa3e976.jpg",
    "players": [],
    "owners": []
   },
@@ -1477,6 +1745,36 @@
   }
  ],
  "recaps": [
+  {
+   "game": "TB @ ATL",
+   "headline": "Mayfield completes first 14 passes as Buccaneers shut down Falcons 26-9 to complete season sweep",
+   "link": "https://www.espn.com/nfl/recap?gameId=401873146"
+  },
+  {
+   "game": "LAC @ MIA",
+   "headline": "Chargers find a way at the end, beat Dolphins 22-20 in matchup of teams with NFL's worst records",
+   "link": "https://www.espn.com/nfl/recap?gameId=401873150"
+  },
+  {
+   "game": "ARI @ NO",
+   "headline": "Spencer Rattler's 293 yards and 3 TDs lead the Saints to a 41-16 victory over the Cardinals",
+   "link": "https://www.espn.com/nfl/recap?gameId=401873148"
+  },
+  {
+   "game": "NE @ NYJ",
+   "headline": "Jets soar past Patriots 34-0 as Cade Klubnik steps in after Geno Smith injures knee",
+   "link": "https://www.espn.com/nfl/recap?gameId=401873151"
+  },
+  {
+   "game": "CAR @ PIT",
+   "headline": "Panthers make life miserable for new Steelers QB Will Howard during ugly 16-6 victory",
+   "link": "https://www.espn.com/nfl/recap?gameId=401873144"
+  },
+  {
+   "game": "CLE @ BAL",
+   "headline": "Ravens blow another late lead, but this time they prevail 23-20 in overtime against Browns",
+   "link": "https://www.espn.com/nfl/recap?gameId=401873149"
+  },
   {
    "game": "HOU @ PHI",
    "headline": "Stroud connects with Harrison to rally Texans past Eagles 17-13 in rainy Philly",
@@ -1772,6 +2070,24 @@
  "waivers": {
   "as_of_week": 16,
   "moves": [
+   {
+    "team": "kisiluv",
+    "added": [
+     {
+      "name": "Tyrone Tracy Jr.",
+      "pos": "RB"
+     }
+    ],
+    "dropped": [
+     {
+      "name": "Xavier Restrepo",
+      "pos": "WR"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1798401607986
+   },
    {
     "team": "joshsandorra",
     "added": [
@@ -2688,24 +3004,6 @@
     "faab": 0,
     "type": "free_agent",
     "created": 1797184462946
-   },
-   {
-    "team": "kisiluv",
-    "added": [
-     {
-      "name": "Raheim Sanders",
-      "pos": "RB"
-     }
-    ],
-    "dropped": [
-     {
-      "name": "Jaylen Wright",
-      "pos": "RB"
-     }
-    ],
-    "faab": 0,
-    "type": "free_agent",
-    "created": 1797181821232
    }
   ],
   "faab_left": {
@@ -2770,13 +3068,13 @@
      "regression_case": 100.0
     },
     "title_pct": {
-     "baseline": 17.1,
-     "high_chaos": 18.2,
-     "healthy_world": 17.1,
-     "regression_case": 19.0
+     "baseline": 17.3,
+     "high_chaos": 17.8,
+     "healthy_world": 17.3,
+     "regression_case": 18.6
     },
     "playoff_spread": 0.0,
-    "title_spread": 1.9
+    "title_spread": 1.3
    },
    {
     "team": "ak81",
@@ -2805,12 +3103,12 @@
     },
     "title_pct": {
      "baseline": 38.8,
-     "high_chaos": 36.1,
+     "high_chaos": 35.5,
      "healthy_world": 38.8,
-     "regression_case": 40.9
+     "regression_case": 41.8
     },
     "playoff_spread": 0.0,
-    "title_spread": 4.8
+    "title_spread": 6.3
    },
    {
     "team": "Gujju8",
@@ -2838,13 +3136,13 @@
      "regression_case": 100.0
     },
     "title_pct": {
-     "baseline": 22.2,
-     "high_chaos": 22.9,
-     "healthy_world": 22.2,
+     "baseline": 22.0,
+     "high_chaos": 23.6,
+     "healthy_world": 22.0,
      "regression_case": 13.8
     },
     "playoff_spread": 0.0,
-    "title_spread": 9.1
+    "title_spread": 9.8
    },
    {
     "team": "ryancrabbe",
@@ -2856,12 +3154,12 @@
     },
     "title_pct": {
      "baseline": 21.9,
-     "high_chaos": 22.8,
+     "high_chaos": 23.1,
      "healthy_world": 21.9,
-     "regression_case": 26.3
+     "regression_case": 25.9
     },
     "playoff_spread": 0.0,
-    "title_spread": 4.4
+    "title_spread": 4.0
    },
    {
     "team": "J2Money",
@@ -2993,7 +3291,7 @@
      "pod_w": 3,
      "pod_l": 3,
      "playoff_pct": 100.0,
-     "title_pct": 22.2,
+     "title_pct": 22.0,
      "actual_w": 8,
      "actual_l": 6
     },
@@ -3029,7 +3327,7 @@
      "pod_w": 5,
      "pod_l": 1,
      "playoff_pct": 100.0,
-     "title_pct": 17.1,
+     "title_pct": 17.3,
      "actual_w": 9,
      "actual_l": 5
     },
