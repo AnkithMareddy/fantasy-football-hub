@@ -4,8 +4,8 @@
  "week": 16,
  "sims": 10000,
  "user_team": "uaintgotjuicehoeido",
- "generated_at": "2026-12-27T18:47:02Z",
- "live_fetched_at": "2026-12-27T18:45:24Z",
+ "generated_at": "2026-12-27T19:20:00Z",
+ "live_fetched_at": "2026-12-27T19:19:36Z",
  "live_games": {
   "final": [],
   "live": []
@@ -321,14 +321,6 @@
  ],
  "injuries": [
   {
-   "team": "ATL",
-   "player": "Bijan Robinson",
-   "status": "Out",
-   "type": "Knee",
-   "game": "TB @ ATL",
-   "owner": "zachschumann"
-  },
-  {
    "team": "NE",
    "player": "Drake Maye",
    "status": "Out",
@@ -378,6 +370,14 @@
   },
   {
    "team": "ATL",
+   "player": "Jammie Robinson",
+   "status": "Questionable",
+   "type": "Wrist",
+   "game": "TB @ ATL",
+   "owner": null
+  },
+  {
+   "team": "ATL",
    "player": "C.J. Henderson",
    "status": "Out",
    "type": "Ankle",
@@ -402,25 +402,33 @@
   },
   {
    "team": "MIA",
+   "player": "Jason Marshall Jr.",
+   "status": "Questionable",
+   "type": "Shoulder",
+   "game": "LAC @ MIA",
+   "owner": null
+  },
+  {
+   "team": "MIA",
+   "player": "Major Burns",
+   "status": "Questionable",
+   "type": "Head",
+   "game": "LAC @ MIA",
+   "owner": null
+  },
+  {
+   "team": "MIA",
+   "player": "Jacob Rodriguez",
+   "status": "Questionable",
+   "type": "Quadriceps",
+   "game": "LAC @ MIA",
+   "owner": null
+  },
+  {
+   "team": "MIA",
    "player": "JuJu Brents",
    "status": "Out",
    "type": "Knee",
-   "game": "LAC @ MIA",
-   "owner": null
-  },
-  {
-   "team": "MIA",
-   "player": "Jalen Reagor",
-   "status": "Out",
-   "type": "Groin",
-   "game": "LAC @ MIA",
-   "owner": null
-  },
-  {
-   "team": "MIA",
-   "player": "Jonah Savaiinaea",
-   "status": "Out",
-   "type": "Ankle",
    "game": "LAC @ MIA",
    "owner": null
   },
@@ -470,14 +478,6 @@
    "status": "Out",
    "type": "Concussion",
    "game": "ARI @ NO",
-   "owner": null
-  },
-  {
-   "team": "NYJ",
-   "player": "Geno Smith",
-   "status": "Questionable",
-   "type": "Knee",
-   "game": "NE @ NYJ",
    "owner": null
   }
  ],
@@ -1267,15 +1267,6 @@
    "owners": [
     "uaintgotjuicehoeido"
    ]
-  },
-  {
-   "game": "GB @ CHI",
-   "kind": "play",
-   "headline": "Parsons' forced fumble sets up Golden's TD for Packers",
-   "video_url": "https://www.espn.com/video/clip/_/id/50879292/parsons-forced-fumble-sets-golden-td-packers",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/f0ba90f93ac74df0b6a740ad945a462c875/f0ba90f93ac74df0b6a740ad945a462c875.jpg",
-   "players": [],
-   "owners": []
   },
   {
    "game": "GB @ CHI",
