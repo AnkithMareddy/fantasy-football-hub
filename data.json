@@ -4,8 +4,8 @@
  "week": 17,
  "sims": 10000,
  "user_team": "uaintgotjuicehoeido",
- "generated_at": "2026-12-29T10:02:00Z",
- "live_fetched_at": "2026-12-29T10:00:13Z",
+ "generated_at": "2026-12-29T13:37:28Z",
+ "live_fetched_at": "2026-12-29T13:36:58Z",
  "live_games": {
   "final": [],
   "live": []
@@ -347,7 +347,7 @@
   {
    "team": "SEA",
    "player": "Zach Charbonnet",
-   "status": "Out",
+   "status": "Questionable",
    "type": "Concussion",
    "game": "LAR @ SEA",
    "owner": "uaintgotjuicehoeido"
@@ -371,7 +371,7 @@
   {
    "team": "WSH",
    "player": "Treylon Burks",
-   "status": "Out",
+   "status": "Questionable",
    "type": "Quadriceps",
    "game": "WSH @ MIN",
    "owner": "raymondfeltons"
@@ -379,7 +379,7 @@
   {
    "team": "ATL",
    "player": "Drake London",
-   "status": "Out",
+   "status": "Questionable",
    "type": "Concussion",
    "game": "TB @ ATL",
    "owner": "kisiluv"
@@ -387,7 +387,7 @@
   {
    "team": "ATL",
    "player": "Bijan Robinson",
-   "status": "Out",
+   "status": "Questionable",
    "type": "Knee",
    "game": "TB @ ATL",
    "owner": "zachschumann"
@@ -411,7 +411,7 @@
   {
    "team": "TEN",
    "player": "Carnell Tate",
-   "status": "Out",
+   "status": "Questionable",
    "type": "Ankle",
    "game": "TEN @ LV",
    "owner": "joshsandorra"
@@ -419,7 +419,7 @@
   {
    "team": "SF",
    "player": "Deebo Samuel Sr.",
-   "status": "Out",
+   "status": "Questionable",
    "type": "Shoulder",
    "game": "SF @ KC",
    "owner": "ak81"
@@ -442,16 +442,8 @@
   },
   {
    "team": "PHI",
-   "player": "Jeremiah Trotter Jr.",
-   "status": "Doubtful",
-   "type": "Knee",
-   "game": "HOU @ PHI",
-   "owner": null
-  },
-  {
-   "team": "PHI",
    "player": "Riq Woolen",
-   "status": "Out",
+   "status": "Questionable",
    "type": "Quadriceps",
    "game": "HOU @ PHI",
    "owner": null
@@ -459,7 +451,7 @@
   {
    "team": "PHI",
    "player": "Will Shipley",
-   "status": "Out",
+   "status": "Questionable",
    "type": "Oblique",
    "game": "HOU @ PHI",
    "owner": null
@@ -467,7 +459,7 @@
   {
    "team": "PHI",
    "player": "Jonathan Jones",
-   "status": "Out",
+   "status": "Questionable",
    "type": "Ankle",
    "game": "HOU @ PHI",
    "owner": null
@@ -475,7 +467,15 @@
   {
    "team": "PHI",
    "player": "Darius Cooper",
-   "status": "Out",
+   "status": "Questionable",
+   "type": "Knee",
+   "game": "HOU @ PHI",
+   "owner": null
+  },
+  {
+   "team": "PHI",
+   "player": "Jeremiah Trotter Jr.",
+   "status": "Doubtful",
    "type": "Knee",
    "game": "HOU @ PHI",
    "owner": null
@@ -750,8 +750,8 @@
    "CHI": {
     "opp": "DET",
     "spread": -4.5,
-    "total": 51.5,
-    "implied": 28.0,
+    "total": 50.5,
+    "implied": 27.5,
     "mult": 1.15,
     "rb_mult": 1.15,
     "wr_mult": 1.15,
@@ -761,11 +761,11 @@
    "DET": {
     "opp": "CHI",
     "spread": 4.5,
-    "total": 51.5,
-    "implied": 23.5,
-    "mult": 1.068,
-    "rb_mult": 1.068,
-    "wr_mult": 1.068,
+    "total": 50.5,
+    "implied": 23.0,
+    "mult": 1.045,
+    "rb_mult": 1.045,
+    "wr_mult": 1.045,
     "home": false,
     "kickoff": "2027-01-03T21:25Z"
    },
@@ -816,22 +816,22 @@
    "GB": {
     "opp": "HOU",
     "spread": -3.5,
-    "total": 43.5,
-    "implied": 23.5,
-    "mult": 1.068,
-    "rb_mult": 1.068,
-    "wr_mult": 1.068,
+    "total": 42.5,
+    "implied": 23.0,
+    "mult": 1.045,
+    "rb_mult": 1.045,
+    "wr_mult": 1.045,
     "home": true,
     "kickoff": "2027-01-05T01:15Z"
    },
    "HOU": {
     "opp": "GB",
     "spread": 3.5,
-    "total": 43.5,
-    "implied": 20.0,
-    "mult": 0.909,
-    "rb_mult": 0.909,
-    "wr_mult": 0.909,
+    "total": 42.5,
+    "implied": 19.5,
+    "mult": 0.886,
+    "rb_mult": 0.886,
+    "wr_mult": 0.886,
     "home": false,
     "kickoff": "2027-01-05T01:15Z"
    }
@@ -1524,19 +1524,6 @@
    ],
    "owners": [
     "raymondfeltons"
-   ]
-  },
-  {
-   "game": "GB @ CHI",
-   "kind": "play",
-   "headline": "Kyle Monangai injures knee after late leg grab from Zaire Franklin",
-   "video_url": "https://www.espn.com/video/clip/_/id/50879925/kyle-monangai-injures-knee-late-leg-grab-zaire-franklin",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/35009e242131480193205babb0fda3f91009/35009e242131480193205babb0fda3f91009.jpg",
-   "players": [
-    "Kyle Monangai"
-   ],
-   "owners": [
-    "arabdhab"
    ]
   },
   {
