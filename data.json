@@ -4,8 +4,8 @@
  "week": 17,
  "sims": 10000,
  "user_team": "uaintgotjuicehoeido",
- "generated_at": "2026-12-29T13:37:28Z",
- "live_fetched_at": "2026-12-29T13:36:58Z",
+ "generated_at": "2026-12-29T19:02:00Z",
+ "live_fetched_at": "2026-12-29T19:00:13Z",
  "live_games": {
   "final": [],
   "live": []
@@ -475,8 +475,8 @@
   {
    "team": "PHI",
    "player": "Jeremiah Trotter Jr.",
-   "status": "Doubtful",
-   "type": "Knee",
+   "status": "Out",
+   "type": "Knee - ACL",
    "game": "HOU @ PHI",
    "owner": null
   }
@@ -507,31 +507,31 @@
    },
    "JAX": {
     "opp": "WAS",
-    "spread": -7.0,
+    "spread": -6.5,
     "total": 45.5,
-    "implied": 26.2,
+    "implied": 26.0,
     "mult": 1.15,
     "rb_mult": 1.15,
-    "wr_mult": 1.1,
+    "wr_mult": 1.15,
     "home": true,
     "kickoff": "2027-01-02T21:30Z"
    },
    "WAS": {
     "opp": "JAX",
-    "spread": 7.0,
+    "spread": 6.5,
     "total": 45.5,
-    "implied": 19.2,
-    "mult": 0.875,
-    "rb_mult": 0.85,
-    "wr_mult": 0.925,
+    "implied": 19.5,
+    "mult": 0.886,
+    "rb_mult": 0.886,
+    "wr_mult": 0.886,
     "home": false,
     "kickoff": "2027-01-02T21:30Z"
    },
    "LAC": {
     "opp": "KC",
-    "spread": 7.0,
+    "spread": 7.5,
     "total": 43.5,
-    "implied": 18.2,
+    "implied": 18.0,
     "mult": 0.85,
     "rb_mult": 0.85,
     "wr_mult": 0.9,
@@ -540,12 +540,12 @@
    },
    "KC": {
     "opp": "LAC",
-    "spread": -7.0,
+    "spread": -7.5,
     "total": 43.5,
-    "implied": 25.2,
-    "mult": 1.148,
+    "implied": 25.5,
+    "mult": 1.15,
     "rb_mult": 1.15,
-    "wr_mult": 1.098,
+    "wr_mult": 1.1,
     "home": false,
     "kickoff": "2027-01-03T01:00Z"
    },
@@ -595,9 +595,9 @@
    },
    "DAL": {
     "opp": "NYG",
-    "spread": -3.0,
+    "spread": -3.5,
     "total": 53.5,
-    "implied": 28.2,
+    "implied": 28.5,
     "mult": 1.15,
     "rb_mult": 1.15,
     "wr_mult": 1.15,
@@ -606,12 +606,12 @@
    },
    "NYG": {
     "opp": "DAL",
-    "spread": 3.0,
+    "spread": 3.5,
     "total": 53.5,
-    "implied": 25.2,
-    "mult": 1.148,
-    "rb_mult": 1.148,
-    "wr_mult": 1.148,
+    "implied": 25.0,
+    "mult": 1.136,
+    "rb_mult": 1.136,
+    "wr_mult": 1.136,
     "home": false,
     "kickoff": "2027-01-03T18:00Z"
    },
@@ -639,9 +639,9 @@
    },
    "MIA": {
     "opp": "BUF",
-    "spread": 17.5,
+    "spread": 16.5,
     "total": 43.5,
-    "implied": 13.0,
+    "implied": 13.5,
     "mult": 0.85,
     "rb_mult": 0.85,
     "wr_mult": 0.9,
@@ -650,9 +650,9 @@
    },
    "BUF": {
     "opp": "MIA",
-    "spread": -17.5,
+    "spread": -16.5,
     "total": 43.5,
-    "implied": 30.5,
+    "implied": 30.0,
     "mult": 1.15,
     "rb_mult": 1.15,
     "wr_mult": 1.1,
@@ -750,8 +750,8 @@
    "CHI": {
     "opp": "DET",
     "spread": -4.5,
-    "total": 50.5,
-    "implied": 27.5,
+    "total": 49.5,
+    "implied": 27.0,
     "mult": 1.15,
     "rb_mult": 1.15,
     "wr_mult": 1.15,
@@ -761,19 +761,19 @@
    "DET": {
     "opp": "CHI",
     "spread": 4.5,
-    "total": 50.5,
-    "implied": 23.0,
-    "mult": 1.045,
-    "rb_mult": 1.045,
-    "wr_mult": 1.045,
+    "total": 49.5,
+    "implied": 22.5,
+    "mult": 1.023,
+    "rb_mult": 1.023,
+    "wr_mult": 1.023,
     "home": false,
     "kickoff": "2027-01-03T21:25Z"
    },
    "SF": {
     "opp": "PHI",
-    "spread": -17.5,
-    "total": 41.5,
-    "implied": 29.5,
+    "spread": -16.5,
+    "total": 40.5,
+    "implied": 28.5,
     "mult": 1.15,
     "rb_mult": 1.15,
     "wr_mult": 1.1,
@@ -782,8 +782,8 @@
    },
    "PHI": {
     "opp": "SF",
-    "spread": 17.5,
-    "total": 41.5,
+    "spread": 16.5,
+    "total": 40.5,
     "implied": 12.0,
     "mult": 0.85,
     "rb_mult": 0.85,
@@ -816,22 +816,22 @@
    "GB": {
     "opp": "HOU",
     "spread": -3.5,
-    "total": 42.5,
-    "implied": 23.0,
-    "mult": 1.045,
-    "rb_mult": 1.045,
-    "wr_mult": 1.045,
+    "total": 41.5,
+    "implied": 22.5,
+    "mult": 1.023,
+    "rb_mult": 1.023,
+    "wr_mult": 1.023,
     "home": true,
     "kickoff": "2027-01-05T01:15Z"
    },
    "HOU": {
     "opp": "GB",
     "spread": 3.5,
-    "total": 42.5,
-    "implied": 19.5,
-    "mult": 0.886,
-    "rb_mult": 0.886,
-    "wr_mult": 0.886,
+    "total": 41.5,
+    "implied": 19.0,
+    "mult": 0.864,
+    "rb_mult": 0.864,
+    "wr_mult": 0.864,
     "home": false,
     "kickoff": "2027-01-05T01:15Z"
    }
@@ -1303,15 +1303,6 @@
   {
    "game": "ARI @ NO",
    "kind": "play",
-   "headline": "Saints win big over the Cardinals at home",
-   "video_url": "https://www.espn.com/video/clip/_/id/50894395/saints-win-big-cardinals-home",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f.jpg",
-   "players": [],
-   "owners": []
-  },
-  {
-   "game": "ARI @ NO",
-   "kind": "play",
    "headline": "Live on FOX: Rattler, Johnson connect on 42-yard TD to extend Saints' lead",
    "video_url": "https://www.espn.com/video/clip/_/id/50892973/rattler-johnson-connect-42-yard-td-extend-saints-lead",
    "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/0a4ef99b-7057-48c1-8d09-1248576eb1ff/0a4ef99b-7057-48c1-8d09-1248576eb1ff.jpg",
@@ -1381,11 +1372,11 @@
    "owners": []
   },
   {
-   "game": "BUF @ DEN",
+   "game": "ARI @ NO",
    "kind": "play",
-   "headline": "How the Bills shined in their win over the Broncos",
-   "video_url": "https://www.espn.com/video/clip/_/id/50884325/how-bills-shined-their-win-broncos",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/dm_261226_Bills_beat_Broncos_IA/dm_261226_Bills_beat_Broncos_IA.jpg",
+   "headline": "Saints facing a QB battle down the stretch of the season",
+   "video_url": "https://www.espn.com/video/clip/_/id/50901089/saints-facing-qb-battle-stretch-season",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/dm_261228_Saints_beat_Cardinals_IA/dm_261228_Saints_beat_Cardinals_IA.jpg",
    "players": [],
    "owners": []
   },
@@ -1468,28 +1459,6 @@
    "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/83230f99-b69a-4127-abc9-baa870422db7/83230f99-b69a-4127-abc9-baa870422db7.jpg",
    "players": [],
    "owners": []
-  },
-  {
-   "game": "CLE @ BAL",
-   "kind": "play",
-   "headline": "Ja'Kobi Lane makes a sensational one-handed snag",
-   "video_url": "https://www.espn.com/video/clip/_/id/50892572/jakobi-lane-makes-sensational-one-handed-snag",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/748804c6-ea50-419e-a933-02228586dfb7/748804c6-ea50-419e-a933-02228586dfb7.jpg",
-   "players": [],
-   "owners": []
-  },
-  {
-   "game": "CLE @ BAL",
-   "kind": "play",
-   "headline": "Justice Hill uses his speed for a 24-yard rushing TD",
-   "video_url": "https://www.espn.com/video/clip/_/id/50892619/justice-hill-uses-speed-24-yard-rushing-td",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/ec233915-1dfe-4eb0-a84a-692d882c5e47/ec233915-1dfe-4eb0-a84a-692d882c5e47.jpg",
-   "players": [
-    "Justice Hill"
-   ],
-   "owners": [
-    "arabdhab"
-   ]
   },
   {
    "game": "CLE @ BAL",
@@ -1670,24 +1639,6 @@
   {
    "game": "NE @ NYJ",
    "kind": "play",
-   "headline": "Geno Smith finds Isaiah Williams in back of the end zone",
-   "video_url": "https://www.espn.com/video/clip/_/id/50892706/geno-smith-finds-isaiah-williams-back-end-zone",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/8cb38af5-600d-47f1-a6d9-e02e2748b2c9/8cb38af5-600d-47f1-a6d9-e02e2748b2c9.jpg",
-   "players": [],
-   "owners": []
-  },
-  {
-   "game": "NE @ NYJ",
-   "kind": "play",
-   "headline": "Geno Smith jaws at Patriots after sustaining a knee injury",
-   "video_url": "https://www.espn.com/video/clip/_/id/50892712/geno-smith-jaws-patriots-sustaining-knee-injury",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/e8860593093049a989fa1011b1b6ca1a887/e8860593093049a989fa1011b1b6ca1a887.jpg",
-   "players": [],
-   "owners": []
-  },
-  {
-   "game": "NE @ NYJ",
-   "kind": "play",
    "headline": "Garrett Wilson gets in the end zone for the Jets",
    "video_url": "https://www.espn.com/video/clip/_/id/50893096/garrett-wilson-gets-end-zone-jets",
    "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/e94c80a5-ac9c-4927-97c7-10c1991639c0/e94c80a5-ac9c-4927-97c7-10c1991639c0.jpg",
@@ -1813,8 +1764,8 @@
   {
    "game": "NYG @ DET",
    "kind": "play",
-   "headline": "Troy Aikman can\u2019t believe there\u2019s no flag for holding on Malik Nabers",
-   "video_url": "https://www.espn.com/video/clip/_/id/50906631/troy-aikman-cant-believe-theres-no-flag-holding-malik-nabers",
+   "headline": "Troy Aikman can't believe there's no flag for holding on Malik Nabers",
+   "video_url": "https://www.espn.com/video/clip/_/id/50906631/troy-aikman-believe-there-no-flag-holding-malik-nabers",
    "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/ss_20261228_232540435_38091621428/ss_20261228_232540435_38091621428.jpg",
    "players": [
     "Malik Nabers"
@@ -1879,19 +1830,6 @@
    "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/46fedd52-3d26-4462-b89a-c1e82cec1bd5/46fedd52-3d26-4462-b89a-c1e82cec1bd5.jpg",
    "players": [
     "Tampa Bay Buccaneers"
-   ],
-   "owners": [
-    "KamarasNuts"
-   ]
-  },
-  {
-   "game": "TB @ ATL",
-   "kind": "play",
-   "headline": "Baker Mayfield fires dart to Emeka Egbuka for Bucs' first TD",
-   "video_url": "https://www.espn.com/video/clip/_/id/50892570/baker-mayfield-fires-dart-emeka-egbuka-bucs-first-td",
-   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/320031b84abd4539b4e4ae8e240c94e8876/320031b84abd4539b4e4ae8e240c94e8876.jpg",
-   "players": [
-    "Emeka Egbuka"
    ],
    "owners": [
     "KamarasNuts"
