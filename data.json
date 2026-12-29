@@ -4,8 +4,8 @@
  "week": 17,
  "sims": 10000,
  "user_team": "uaintgotjuicehoeido",
- "generated_at": "2026-12-29T06:15:16Z",
- "live_fetched_at": "2026-12-29T06:12:58Z",
+ "generated_at": "2026-12-29T10:02:00Z",
+ "live_fetched_at": "2026-12-29T10:00:13Z",
  "live_games": {
   "final": [],
   "live": []
@@ -639,9 +639,9 @@
    },
    "MIA": {
     "opp": "BUF",
-    "spread": 16.5,
+    "spread": 17.5,
     "total": 43.5,
-    "implied": 13.5,
+    "implied": 13.0,
     "mult": 0.85,
     "rb_mult": 0.85,
     "wr_mult": 0.9,
@@ -650,9 +650,9 @@
    },
    "BUF": {
     "opp": "MIA",
-    "spread": -16.5,
+    "spread": -17.5,
     "total": 43.5,
-    "implied": 30.0,
+    "implied": 30.5,
     "mult": 1.15,
     "rb_mult": 1.15,
     "wr_mult": 1.1,
