@@ -4,8 +4,8 @@
  "week": 17,
  "sims": 10000,
  "user_team": "uaintgotjuicehoeido",
- "generated_at": "2026-12-30T19:01:21Z",
- "live_fetched_at": "2026-12-30T19:00:13Z",
+ "generated_at": "2026-12-30T22:38:16Z",
+ "live_fetched_at": "2026-12-30T22:37:55Z",
  "live_games": {
   "final": [],
   "live": []
@@ -82,7 +82,7 @@
    "proj_l": 6.0,
    "playoff_pct": 100.0,
    "bye_pct": 0.0,
-   "title_pct": 70.2,
+   "title_pct": 69.4,
    "is_user": false,
    "actual_w": 8,
    "actual_l": 6,
@@ -96,7 +96,7 @@
    "proj_l": 6.0,
    "playoff_pct": 100.0,
    "bye_pct": 0.0,
-   "title_pct": 29.8,
+   "title_pct": 30.6,
    "is_user": true,
    "actual_w": 8,
    "actual_l": 6,
@@ -251,9 +251,9 @@
   "lines": {
    "CIN": {
     "opp": "BAL",
-    "spread": -10.5,
-    "total": 51.5,
-    "implied": 31.0,
+    "spread": -11.5,
+    "total": 52.5,
+    "implied": 32.0,
     "mult": 1.15,
     "rb_mult": 1.15,
     "wr_mult": 1.1,
@@ -262,8 +262,8 @@
    },
    "BAL": {
     "opp": "CIN",
-    "spread": 10.5,
-    "total": 51.5,
+    "spread": 11.5,
+    "total": 52.5,
     "implied": 20.5,
     "mult": 0.932,
     "rb_mult": 0.882,
@@ -318,41 +318,41 @@
    "ATL": {
     "opp": "NO",
     "spread": 2.5,
-    "total": 44.5,
-    "implied": 21.0,
-    "mult": 0.955,
-    "rb_mult": 0.955,
-    "wr_mult": 0.955,
+    "total": 45.5,
+    "implied": 21.5,
+    "mult": 0.977,
+    "rb_mult": 0.977,
+    "wr_mult": 0.977,
     "home": true,
     "kickoff": "2027-01-03T18:00Z"
    },
    "NO": {
     "opp": "ATL",
     "spread": -2.5,
-    "total": 44.5,
-    "implied": 23.5,
-    "mult": 1.068,
-    "rb_mult": 1.068,
-    "wr_mult": 1.068,
+    "total": 45.5,
+    "implied": 24.0,
+    "mult": 1.091,
+    "rb_mult": 1.091,
+    "wr_mult": 1.091,
     "home": false,
     "kickoff": "2027-01-03T18:00Z"
    },
    "CLE": {
     "opp": "IND",
-    "spread": -5.5,
+    "spread": -6.0,
     "total": 40.5,
-    "implied": 23.0,
-    "mult": 1.045,
-    "rb_mult": 1.045,
-    "wr_mult": 1.045,
+    "implied": 23.2,
+    "mult": 1.057,
+    "rb_mult": 1.057,
+    "wr_mult": 1.057,
     "home": true,
     "kickoff": "2027-01-03T18:00Z"
    },
    "IND": {
     "opp": "CLE",
-    "spread": 5.5,
+    "spread": 6.0,
     "total": 40.5,
-    "implied": 17.5,
+    "implied": 17.2,
     "mult": 0.85,
     "rb_mult": 0.85,
     "wr_mult": 0.85,
@@ -2366,13 +2366,13 @@
      "regression_case": 100.0
     },
     "title_pct": {
-     "baseline": 70.2,
-     "high_chaos": 65.4,
-     "healthy_world": 70.2,
-     "regression_case": 75.1
+     "baseline": 69.4,
+     "high_chaos": 65.9,
+     "healthy_world": 69.4,
+     "regression_case": 74.5
     },
     "playoff_spread": 0.0,
-    "title_spread": 9.7
+    "title_spread": 8.6
    },
    {
     "team": "Gujju8",
@@ -2400,13 +2400,13 @@
      "regression_case": 100.0
     },
     "title_pct": {
-     "baseline": 29.8,
-     "high_chaos": 34.6,
-     "healthy_world": 29.8,
-     "regression_case": 24.9
+     "baseline": 30.6,
+     "high_chaos": 34.1,
+     "healthy_world": 30.6,
+     "regression_case": 25.5
     },
     "playoff_spread": 0.0,
-    "title_spread": 9.7
+    "title_spread": 8.6
    },
    {
     "team": "ryancrabbe",
@@ -2555,7 +2555,7 @@
      "pod_w": 3,
      "pod_l": 3,
      "playoff_pct": 100.0,
-     "title_pct": 29.8,
+     "title_pct": 30.6,
      "actual_w": 8,
      "actual_l": 6
     },
@@ -2654,7 +2654,7 @@
      "pod_w": 3,
      "pod_l": 3,
      "playoff_pct": 100.0,
-     "title_pct": 70.2,
+     "title_pct": 69.4,
      "actual_w": 8,
      "actual_l": 6
     },
