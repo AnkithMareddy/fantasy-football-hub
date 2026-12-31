@@ -4,8 +4,8 @@
  "week": 17,
  "sims": 10000,
  "user_team": "uaintgotjuicehoeido",
- "generated_at": "2026-12-31T10:01:24Z",
- "live_fetched_at": "2026-12-31T10:00:14Z",
+ "generated_at": "2026-12-31T13:37:28Z",
+ "live_fetched_at": "2026-12-31T13:37:05Z",
  "live_games": {
   "final": [],
   "live": []
@@ -361,9 +361,9 @@
    },
    "DAL": {
     "opp": "NYG",
-    "spread": -3.0,
+    "spread": -2.5,
     "total": 53.5,
-    "implied": 28.2,
+    "implied": 28.0,
     "mult": 1.15,
     "rb_mult": 1.15,
     "wr_mult": 1.15,
@@ -372,12 +372,12 @@
    },
    "NYG": {
     "opp": "DAL",
-    "spread": 3.0,
+    "spread": 2.5,
     "total": 53.5,
-    "implied": 25.2,
-    "mult": 1.148,
-    "rb_mult": 1.148,
-    "wr_mult": 1.148,
+    "implied": 25.5,
+    "mult": 1.15,
+    "rb_mult": 1.15,
+    "wr_mult": 1.15,
     "home": false,
     "kickoff": "2027-01-03T18:00Z"
    },
@@ -635,8 +635,8 @@
     "xpass_residual": -0.004,
     "epa_per_play_off": 0.15,
     "epa_per_play_def": -0.046,
-    "shotgun_rate": 0.507,
-    "no_huddle_rate": 0.024
+    "shotgun_rate": 0.506,
+    "no_huddle_rate": 0.025
    },
    {
     "team": "BUF",
@@ -674,8 +674,8 @@
     "xpass_residual": -0.026,
     "epa_per_play_off": 0.09,
     "epa_per_play_def": 0.016,
-    "shotgun_rate": 0.429,
-    "no_huddle_rate": 0.033
+    "shotgun_rate": 0.43,
+    "no_huddle_rate": 0.034
    },
    {
     "team": "CIN",
@@ -701,7 +701,7 @@
     "epa_per_play_off": 0.074,
     "epa_per_play_def": -0.085,
     "shotgun_rate": 0.593,
-    "no_huddle_rate": 0.017
+    "no_huddle_rate": 0.018
    },
    {
     "team": "CAR",
@@ -713,8 +713,8 @@
     "xpass_residual": -0.01,
     "epa_per_play_off": 0.064,
     "epa_per_play_def": 0.012,
-    "shotgun_rate": 0.628,
-    "no_huddle_rate": 0.084
+    "shotgun_rate": 0.629,
+    "no_huddle_rate": 0.087
    },
    {
     "team": "JAX",
@@ -727,7 +727,7 @@
     "epa_per_play_off": 0.062,
     "epa_per_play_def": -0.114,
     "shotgun_rate": 0.524,
-    "no_huddle_rate": 0.04
+    "no_huddle_rate": 0.041
    },
    {
     "team": "LA",
@@ -739,8 +739,8 @@
     "xpass_residual": -0.027,
     "epa_per_play_off": 0.038,
     "epa_per_play_def": -0.046,
-    "shotgun_rate": 0.479,
-    "no_huddle_rate": 0.1
+    "shotgun_rate": 0.48,
+    "no_huddle_rate": 0.101
    },
    {
     "team": "GB",
@@ -752,7 +752,7 @@
     "xpass_residual": 0.019,
     "epa_per_play_off": 0.035,
     "epa_per_play_def": -0.018,
-    "shotgun_rate": 0.684,
+    "shotgun_rate": 0.686,
     "no_huddle_rate": 0.103
    },
    {
@@ -766,7 +766,7 @@
     "epa_per_play_off": 0.028,
     "epa_per_play_def": -0.023,
     "shotgun_rate": 0.532,
-    "no_huddle_rate": 0.051
+    "no_huddle_rate": 0.052
    },
    {
     "team": "SEA",
@@ -778,7 +778,7 @@
     "xpass_residual": -0.088,
     "epa_per_play_off": 0.021,
     "epa_per_play_def": -0.078,
-    "shotgun_rate": 0.481,
+    "shotgun_rate": 0.482,
     "no_huddle_rate": 0.034
    },
    {
@@ -791,8 +791,8 @@
     "xpass_residual": -0.065,
     "epa_per_play_off": 0.011,
     "epa_per_play_def": 0.004,
-    "shotgun_rate": 0.574,
-    "no_huddle_rate": 0.065
+    "shotgun_rate": 0.573,
+    "no_huddle_rate": 0.069
    },
    {
     "team": "DEN",
@@ -804,8 +804,8 @@
     "xpass_residual": -0.012,
     "epa_per_play_off": 0.003,
     "epa_per_play_def": -0.007,
-    "shotgun_rate": 0.633,
-    "no_huddle_rate": 0.06
+    "shotgun_rate": 0.632,
+    "no_huddle_rate": 0.065
    },
    {
     "team": "HOU",
@@ -817,8 +817,8 @@
     "xpass_residual": -0.018,
     "epa_per_play_off": 0.002,
     "epa_per_play_def": -0.027,
-    "shotgun_rate": 0.721,
-    "no_huddle_rate": 0.048
+    "shotgun_rate": 0.72,
+    "no_huddle_rate": 0.05
    },
    {
     "team": "WAS",
@@ -856,8 +856,8 @@
     "xpass_residual": -0.074,
     "epa_per_play_off": -0.011,
     "epa_per_play_def": 0.01,
-    "shotgun_rate": 0.65,
-    "no_huddle_rate": 0.064
+    "shotgun_rate": 0.651,
+    "no_huddle_rate": 0.066
    },
    {
     "team": "LV",
@@ -869,8 +869,8 @@
     "xpass_residual": -0.066,
     "epa_per_play_off": -0.015,
     "epa_per_play_def": 0.082,
-    "shotgun_rate": 0.565,
-    "no_huddle_rate": 0.078
+    "shotgun_rate": 0.567,
+    "no_huddle_rate": 0.08
    },
    {
     "team": "NO",
@@ -882,7 +882,7 @@
     "xpass_residual": -0.038,
     "epa_per_play_off": -0.015,
     "epa_per_play_def": 0.008,
-    "shotgun_rate": 0.665,
+    "shotgun_rate": 0.662,
     "no_huddle_rate": 0.147
    },
    {
@@ -896,7 +896,7 @@
     "epa_per_play_off": -0.022,
     "epa_per_play_def": 0.088,
     "shotgun_rate": 0.737,
-    "no_huddle_rate": 0.316
+    "no_huddle_rate": 0.318
    },
    {
     "team": "BAL",
@@ -908,7 +908,7 @@
     "xpass_residual": -0.067,
     "epa_per_play_off": -0.027,
     "epa_per_play_def": 0.005,
-    "shotgun_rate": 0.603,
+    "shotgun_rate": 0.605,
     "no_huddle_rate": 0.039
    },
    {
@@ -921,8 +921,8 @@
     "xpass_residual": -0.056,
     "epa_per_play_off": -0.031,
     "epa_per_play_def": -0.032,
-    "shotgun_rate": 0.725,
-    "no_huddle_rate": 0.048
+    "shotgun_rate": 0.727,
+    "no_huddle_rate": 0.047
    },
    {
     "team": "TB",
@@ -934,8 +934,8 @@
     "xpass_residual": -0.122,
     "epa_per_play_off": -0.034,
     "epa_per_play_def": -0.057,
-    "shotgun_rate": 0.645,
-    "no_huddle_rate": 0.077
+    "shotgun_rate": 0.646,
+    "no_huddle_rate": 0.078
    },
    {
     "team": "MIN",
@@ -947,7 +947,7 @@
     "xpass_residual": -0.023,
     "epa_per_play_off": -0.074,
     "epa_per_play_def": -0.065,
-    "shotgun_rate": 0.569,
+    "shotgun_rate": 0.568,
     "no_huddle_rate": 0.08
    },
    {
@@ -961,7 +961,7 @@
     "epa_per_play_off": -0.078,
     "epa_per_play_def": -0.065,
     "shotgun_rate": 0.626,
-    "no_huddle_rate": 0.081
+    "no_huddle_rate": 0.082
    },
    {
     "team": "ARI",
@@ -973,8 +973,8 @@
     "xpass_residual": -0.055,
     "epa_per_play_off": -0.079,
     "epa_per_play_def": 0.093,
-    "shotgun_rate": 0.593,
-    "no_huddle_rate": 0.095
+    "shotgun_rate": 0.594,
+    "no_huddle_rate": 0.101
    },
    {
     "team": "ATL",
@@ -987,7 +987,7 @@
     "epa_per_play_off": -0.081,
     "epa_per_play_def": 0.028,
     "shotgun_rate": 0.563,
-    "no_huddle_rate": 0.082
+    "no_huddle_rate": 0.083
    },
    {
     "team": "IND",
@@ -1000,7 +1000,7 @@
     "epa_per_play_off": -0.085,
     "epa_per_play_def": 0.02,
     "shotgun_rate": 0.636,
-    "no_huddle_rate": 0.038
+    "no_huddle_rate": 0.039
    },
    {
     "team": "PHI",
@@ -1012,7 +1012,7 @@
     "xpass_residual": -0.071,
     "epa_per_play_off": -0.096,
     "epa_per_play_def": 0.058,
-    "shotgun_rate": 0.766,
+    "shotgun_rate": 0.765,
     "no_huddle_rate": 0.141
    },
    {
@@ -1025,8 +1025,8 @@
     "xpass_residual": -0.129,
     "epa_per_play_off": -0.098,
     "epa_per_play_def": 0.054,
-    "shotgun_rate": 0.576,
-    "no_huddle_rate": 0.049
+    "shotgun_rate": 0.577,
+    "no_huddle_rate": 0.05
    },
    {
     "team": "LAC",
@@ -1038,7 +1038,7 @@
     "xpass_residual": -0.128,
     "epa_per_play_off": -0.107,
     "epa_per_play_def": 0.022,
-    "shotgun_rate": 0.677,
+    "shotgun_rate": 0.679,
     "no_huddle_rate": 0.069
    }
   ]
