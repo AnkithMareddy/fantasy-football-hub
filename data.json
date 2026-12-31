@@ -4,8 +4,8 @@
  "week": 17,
  "sims": 10000,
  "user_team": "uaintgotjuicehoeido",
- "generated_at": "2026-12-30T22:38:16Z",
- "live_fetched_at": "2026-12-30T22:37:55Z",
+ "generated_at": "2026-12-31T10:01:24Z",
+ "live_fetched_at": "2026-12-31T10:00:14Z",
  "live_games": {
   "final": [],
   "live": []
@@ -82,7 +82,7 @@
    "proj_l": 6.0,
    "playoff_pct": 100.0,
    "bye_pct": 0.0,
-   "title_pct": 69.4,
+   "title_pct": 69.8,
    "is_user": false,
    "actual_w": 8,
    "actual_l": 6,
@@ -96,7 +96,7 @@
    "proj_l": 6.0,
    "playoff_pct": 100.0,
    "bye_pct": 0.0,
-   "title_pct": 30.6,
+   "title_pct": 30.2,
    "is_user": true,
    "actual_w": 8,
    "actual_l": 6,
@@ -252,8 +252,8 @@
    "CIN": {
     "opp": "BAL",
     "spread": -11.5,
-    "total": 52.5,
-    "implied": 32.0,
+    "total": 51.5,
+    "implied": 31.5,
     "mult": 1.15,
     "rb_mult": 1.15,
     "wr_mult": 1.1,
@@ -263,11 +263,11 @@
    "BAL": {
     "opp": "CIN",
     "spread": 11.5,
-    "total": 52.5,
-    "implied": 20.5,
-    "mult": 0.932,
-    "rb_mult": 0.882,
-    "wr_mult": 0.982,
+    "total": 51.5,
+    "implied": 20.0,
+    "mult": 0.909,
+    "rb_mult": 0.859,
+    "wr_mult": 0.959,
     "home": false,
     "kickoff": "2027-01-01T01:15Z"
    },
@@ -340,19 +340,19 @@
    "CLE": {
     "opp": "IND",
     "spread": -6.0,
-    "total": 40.5,
-    "implied": 23.2,
-    "mult": 1.057,
-    "rb_mult": 1.057,
-    "wr_mult": 1.057,
+    "total": 41.5,
+    "implied": 23.8,
+    "mult": 1.08,
+    "rb_mult": 1.08,
+    "wr_mult": 1.08,
     "home": true,
     "kickoff": "2027-01-03T18:00Z"
    },
    "IND": {
     "opp": "CLE",
     "spread": 6.0,
-    "total": 40.5,
-    "implied": 17.2,
+    "total": 41.5,
+    "implied": 17.8,
     "mult": 0.85,
     "rb_mult": 0.85,
     "wr_mult": 0.85,
@@ -493,20 +493,20 @@
    },
    "ARI": {
     "opp": "LV",
-    "spread": 5.5,
+    "spread": 6.0,
     "total": 46.5,
-    "implied": 20.5,
-    "mult": 0.932,
-    "rb_mult": 0.932,
-    "wr_mult": 0.932,
+    "implied": 20.2,
+    "mult": 0.92,
+    "rb_mult": 0.92,
+    "wr_mult": 0.92,
     "home": true,
     "kickoff": "2027-01-03T21:05Z"
    },
    "LV": {
     "opp": "ARI",
-    "spread": -5.5,
+    "spread": -6.0,
     "total": 46.5,
-    "implied": 26.0,
+    "implied": 26.2,
     "mult": 1.15,
     "rb_mult": 1.15,
     "wr_mult": 1.15,
@@ -516,8 +516,8 @@
    "CHI": {
     "opp": "DET",
     "spread": -5.5,
-    "total": 49.5,
-    "implied": 27.5,
+    "total": 50.5,
+    "implied": 28.0,
     "mult": 1.15,
     "rb_mult": 1.15,
     "wr_mult": 1.15,
@@ -527,11 +527,11 @@
    "DET": {
     "opp": "CHI",
     "spread": 5.5,
-    "total": 49.5,
-    "implied": 22.0,
-    "mult": 1.0,
-    "rb_mult": 1.0,
-    "wr_mult": 1.0,
+    "total": 50.5,
+    "implied": 22.5,
+    "mult": 1.023,
+    "rb_mult": 1.023,
+    "wr_mult": 1.023,
     "home": false,
     "kickoff": "2027-01-03T21:25Z"
    },
@@ -2366,13 +2366,13 @@
      "regression_case": 100.0
     },
     "title_pct": {
-     "baseline": 69.4,
-     "high_chaos": 65.9,
-     "healthy_world": 69.4,
-     "regression_case": 74.5
+     "baseline": 69.8,
+     "high_chaos": 65.8,
+     "healthy_world": 69.8,
+     "regression_case": 75.6
     },
     "playoff_spread": 0.0,
-    "title_spread": 8.6
+    "title_spread": 9.8
    },
    {
     "team": "Gujju8",
@@ -2400,13 +2400,13 @@
      "regression_case": 100.0
     },
     "title_pct": {
-     "baseline": 30.6,
-     "high_chaos": 34.1,
-     "healthy_world": 30.6,
-     "regression_case": 25.5
+     "baseline": 30.2,
+     "high_chaos": 34.2,
+     "healthy_world": 30.2,
+     "regression_case": 24.4
     },
     "playoff_spread": 0.0,
-    "title_spread": 8.6
+    "title_spread": 9.8
    },
    {
     "team": "ryancrabbe",
@@ -2555,7 +2555,7 @@
      "pod_w": 3,
      "pod_l": 3,
      "playoff_pct": 100.0,
-     "title_pct": 30.6,
+     "title_pct": 30.2,
      "actual_w": 8,
      "actual_l": 6
     },
@@ -2654,7 +2654,7 @@
      "pod_w": 3,
      "pod_l": 3,
      "playoff_pct": 100.0,
-     "title_pct": 69.4,
+     "title_pct": 69.8,
      "actual_w": 8,
      "actual_l": 6
     },
