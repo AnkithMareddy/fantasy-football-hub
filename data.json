@@ -4,8 +4,8 @@
  "week": 17,
  "sims": 10000,
  "user_team": "uaintgotjuicehoeido",
- "generated_at": "2027-01-01T06:02:41Z",
- "live_fetched_at": "2027-01-01T06:01:26Z",
+ "generated_at": "2027-01-01T10:01:26Z",
+ "live_fetched_at": "2027-01-01T10:00:13Z",
  "live_games": {
   "final": [],
   "live": []
@@ -404,8 +404,8 @@
    "LAC": {
     "opp": "KC",
     "spread": 7.5,
-    "total": 43.5,
-    "implied": 18.0,
+    "total": 44.5,
+    "implied": 18.5,
     "mult": 0.85,
     "rb_mult": 0.85,
     "wr_mult": 0.9,
@@ -415,8 +415,8 @@
    "KC": {
     "opp": "LAC",
     "spread": -7.5,
-    "total": 43.5,
-    "implied": 25.5,
+    "total": 44.5,
+    "implied": 26.0,
     "mult": 1.15,
     "rb_mult": 1.15,
     "wr_mult": 1.1,
@@ -1242,7 +1242,7 @@
  "recaps": [
   {
    "game": "BAL @ CIN",
-   "headline": "Bengals clinch AFC North title with 37-30 victory over Ravens",
+   "headline": "Bengals win AFC North title with 37-30 victory over Ravens",
    "link": "https://www.espn.com/nfl/recap?gameId=401873156"
   }
  ],
