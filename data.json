@@ -4,8 +4,8 @@
  "week": 17,
  "sims": 10000,
  "user_team": "uaintgotjuicehoeido",
- "generated_at": "2027-01-01T06:01:10Z",
- "live_fetched_at": "2027-01-01T05:36:22Z",
+ "generated_at": "2027-01-01T06:02:41Z",
+ "live_fetched_at": "2027-01-01T06:01:26Z",
  "live_games": {
   "final": [],
   "live": []
@@ -491,9 +491,9 @@
    },
    "TEN": {
     "opp": "PIT",
-    "spread": 3.0,
+    "spread": 2.5,
     "total": 38.5,
-    "implied": 17.8,
+    "implied": 18.0,
     "mult": 0.85,
     "rb_mult": 0.85,
     "wr_mult": 0.85,
@@ -502,12 +502,12 @@
    },
    "PIT": {
     "opp": "TEN",
-    "spread": -3.0,
+    "spread": -2.5,
     "total": 38.5,
-    "implied": 20.8,
-    "mult": 0.943,
-    "rb_mult": 0.943,
-    "wr_mult": 0.943,
+    "implied": 20.5,
+    "mult": 0.932,
+    "rb_mult": 0.932,
+    "wr_mult": 0.932,
     "home": false,
     "kickoff": "2027-01-03T18:00Z"
    },
