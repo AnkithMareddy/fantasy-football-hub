@@ -4,8 +4,8 @@
  "week": 17,
  "sims": 10000,
  "user_team": "uaintgotjuicehoeido",
- "generated_at": "2026-12-31T13:37:28Z",
- "live_fetched_at": "2026-12-31T13:37:05Z",
+ "generated_at": "2027-01-01T06:01:10Z",
+ "live_fetched_at": "2027-01-01T05:36:22Z",
  "live_games": {
   "final": [],
   "live": []
@@ -82,7 +82,7 @@
    "proj_l": 6.0,
    "playoff_pct": 100.0,
    "bye_pct": 0.0,
-   "title_pct": 69.8,
+   "title_pct": 70.0,
    "is_user": false,
    "actual_w": 8,
    "actual_l": 6,
@@ -96,7 +96,7 @@
    "proj_l": 6.0,
    "playoff_pct": 100.0,
    "bye_pct": 0.0,
-   "title_pct": 30.2,
+   "title_pct": 30.0,
    "is_user": true,
    "actual_w": 8,
    "actual_l": 6,
@@ -245,32 +245,140 @@
   }
  ],
  "matchups": [],
- "top_performers": [],
- "injuries": [],
+ "top_performers": [
+  {
+   "name": "Ja'Marr Chase",
+   "team": "CIN",
+   "pts": 42.5,
+   "owner": "arabdhab"
+  },
+  {
+   "name": "Joe Burrow",
+   "team": "CIN",
+   "pts": 32.6,
+   "owner": "arabdhab"
+  },
+  {
+   "name": "Derrick Henry",
+   "team": "BAL",
+   "pts": 24.2,
+   "owner": "raymondfeltons"
+  },
+  {
+   "name": "Zay Flowers",
+   "team": "BAL",
+   "pts": 19.4,
+   "owner": "Gujju8"
+  },
+  {
+   "name": "Jacoby Brissett",
+   "team": "BAL",
+   "pts": 15.1,
+   "owner": null
+  },
+  {
+   "name": "Tee Higgins",
+   "team": "CIN",
+   "pts": 14.1,
+   "owner": "zachschumann"
+  },
+  {
+   "name": "Justice Hill",
+   "team": "BAL",
+   "pts": 12.0,
+   "owner": "arabdhab"
+  },
+  {
+   "name": "Gage Larvadain",
+   "team": "BAL",
+   "pts": 8.7,
+   "owner": null
+  },
+  {
+   "name": "Andrei Iosivas",
+   "team": "CIN",
+   "pts": 8.5,
+   "owner": null
+  },
+  {
+   "name": "Matt Hibner",
+   "team": "BAL",
+   "pts": 8.1,
+   "owner": null
+  },
+  {
+   "name": "Chase Brown",
+   "team": "CIN",
+   "pts": 6.7,
+   "owner": null
+  },
+  {
+   "name": "Samaje Perine",
+   "team": "CIN",
+   "pts": 5.0,
+   "owner": null
+  }
+ ],
+ "injuries": [
+  {
+   "team": "CIN",
+   "player": "Bryan Cook",
+   "status": "Out",
+   "type": "Concussion",
+   "game": "BAL @ CIN",
+   "owner": null
+  },
+  {
+   "team": "CIN",
+   "player": "Dax Hill",
+   "status": "Out",
+   "type": "Concussion",
+   "game": "BAL @ CIN",
+   "owner": null
+  },
+  {
+   "team": "CIN",
+   "player": "Dalton Risner",
+   "status": "Out",
+   "type": "Knee",
+   "game": "BAL @ CIN",
+   "owner": null
+  },
+  {
+   "team": "BAL",
+   "player": "Nate Wiggins",
+   "status": "Questionable",
+   "type": "Knee",
+   "game": "BAL @ CIN",
+   "owner": null
+  },
+  {
+   "team": "BAL",
+   "player": "Kaimon Rucker",
+   "status": "Questionable",
+   "type": "Shoulder",
+   "game": "BAL @ CIN",
+   "owner": null
+  },
+  {
+   "team": "BAL",
+   "player": "Kyle Hamilton",
+   "status": "Out",
+   "type": "Groin",
+   "game": "BAL @ CIN",
+   "owner": null
+  },
+  {
+   "team": "BAL",
+   "player": "Marlon Humphrey",
+   "status": "Out",
+   "type": "Neck",
+   "game": "BAL @ CIN",
+   "owner": null
+  }
+ ],
  "market": {
   "lines": {
-   "CIN": {
-    "opp": "BAL",
-    "spread": -11.5,
-    "total": 51.5,
-    "implied": 31.5,
-    "mult": 1.15,
-    "rb_mult": 1.15,
-    "wr_mult": 1.1,
-    "home": true,
-    "kickoff": "2027-01-01T01:15Z"
-   },
-   "BAL": {
-    "opp": "CIN",
-    "spread": 11.5,
-    "total": 51.5,
-    "implied": 20.0,
-    "mult": 0.909,
-    "rb_mult": 0.859,
-    "wr_mult": 0.959,
-    "home": false,
-    "kickoff": "2027-01-01T01:15Z"
-   },
    "JAX": {
     "opp": "WAS",
     "spread": -6.5,
@@ -339,20 +447,20 @@
    },
    "CLE": {
     "opp": "IND",
-    "spread": -6.0,
+    "spread": -6.5,
     "total": 41.5,
-    "implied": 23.8,
-    "mult": 1.08,
-    "rb_mult": 1.08,
-    "wr_mult": 1.08,
+    "implied": 24.0,
+    "mult": 1.091,
+    "rb_mult": 1.091,
+    "wr_mult": 1.091,
     "home": true,
     "kickoff": "2027-01-03T18:00Z"
    },
    "IND": {
     "opp": "CLE",
-    "spread": 6.0,
+    "spread": 6.5,
     "total": 41.5,
-    "implied": 17.8,
+    "implied": 17.5,
     "mult": 0.85,
     "rb_mult": 0.85,
     "wr_mult": 0.85,
@@ -361,9 +469,9 @@
    },
    "DAL": {
     "opp": "NYG",
-    "spread": -2.5,
+    "spread": -3.0,
     "total": 53.5,
-    "implied": 28.0,
+    "implied": 28.2,
     "mult": 1.15,
     "rb_mult": 1.15,
     "wr_mult": 1.15,
@@ -372,20 +480,20 @@
    },
    "NYG": {
     "opp": "DAL",
-    "spread": 2.5,
+    "spread": 3.0,
     "total": 53.5,
-    "implied": 25.5,
-    "mult": 1.15,
-    "rb_mult": 1.15,
-    "wr_mult": 1.15,
+    "implied": 25.2,
+    "mult": 1.148,
+    "rb_mult": 1.148,
+    "wr_mult": 1.148,
     "home": false,
     "kickoff": "2027-01-03T18:00Z"
    },
    "TEN": {
     "opp": "PIT",
-    "spread": 2.5,
+    "spread": 3.0,
     "total": 38.5,
-    "implied": 18.0,
+    "implied": 17.8,
     "mult": 0.85,
     "rb_mult": 0.85,
     "wr_mult": 0.85,
@@ -394,19 +502,19 @@
    },
    "PIT": {
     "opp": "TEN",
-    "spread": -2.5,
+    "spread": -3.0,
     "total": 38.5,
-    "implied": 20.5,
-    "mult": 0.932,
-    "rb_mult": 0.932,
-    "wr_mult": 0.932,
+    "implied": 20.8,
+    "mult": 0.943,
+    "rb_mult": 0.943,
+    "wr_mult": 0.943,
     "home": false,
     "kickoff": "2027-01-03T18:00Z"
    },
    "MIA": {
     "opp": "BUF",
-    "spread": 15.5,
-    "total": 43.5,
+    "spread": 16.5,
+    "total": 44.5,
     "implied": 14.0,
     "mult": 0.85,
     "rb_mult": 0.85,
@@ -416,9 +524,9 @@
    },
    "BUF": {
     "opp": "MIA",
-    "spread": -15.5,
-    "total": 43.5,
-    "implied": 29.5,
+    "spread": -16.5,
+    "total": 44.5,
+    "implied": 30.5,
     "mult": 1.15,
     "rb_mult": 1.15,
     "wr_mult": 1.1,
@@ -427,9 +535,9 @@
    },
    "NYJ": {
     "opp": "MIN",
-    "spread": 4.5,
+    "spread": 3.5,
     "total": 38.5,
-    "implied": 17.0,
+    "implied": 17.5,
     "mult": 0.85,
     "rb_mult": 0.85,
     "wr_mult": 0.85,
@@ -438,12 +546,12 @@
    },
    "MIN": {
     "opp": "NYJ",
-    "spread": -4.5,
+    "spread": -3.5,
     "total": 38.5,
-    "implied": 21.5,
-    "mult": 0.977,
-    "rb_mult": 0.977,
-    "wr_mult": 0.977,
+    "implied": 21.0,
+    "mult": 0.955,
+    "rb_mult": 0.955,
+    "wr_mult": 0.955,
     "home": false,
     "kickoff": "2027-01-03T18:00Z"
    },
@@ -493,20 +601,20 @@
    },
    "ARI": {
     "opp": "LV",
-    "spread": 6.0,
+    "spread": 4.5,
     "total": 46.5,
-    "implied": 20.2,
-    "mult": 0.92,
-    "rb_mult": 0.92,
-    "wr_mult": 0.92,
+    "implied": 21.0,
+    "mult": 0.955,
+    "rb_mult": 0.955,
+    "wr_mult": 0.955,
     "home": true,
     "kickoff": "2027-01-03T21:05Z"
    },
    "LV": {
     "opp": "ARI",
-    "spread": -6.0,
+    "spread": -4.5,
     "total": 46.5,
-    "implied": 26.2,
+    "implied": 25.5,
     "mult": 1.15,
     "rb_mult": 1.15,
     "wr_mult": 1.15,
@@ -515,9 +623,9 @@
    },
    "CHI": {
     "opp": "DET",
-    "spread": -5.5,
-    "total": 50.5,
-    "implied": 28.0,
+    "spread": -6.0,
+    "total": 49.5,
+    "implied": 27.8,
     "mult": 1.15,
     "rb_mult": 1.15,
     "wr_mult": 1.15,
@@ -526,20 +634,20 @@
    },
    "DET": {
     "opp": "CHI",
-    "spread": 5.5,
-    "total": 50.5,
-    "implied": 22.5,
-    "mult": 1.023,
-    "rb_mult": 1.023,
-    "wr_mult": 1.023,
+    "spread": 6.0,
+    "total": 49.5,
+    "implied": 21.8,
+    "mult": 0.989,
+    "rb_mult": 0.989,
+    "wr_mult": 0.989,
     "home": false,
     "kickoff": "2027-01-03T21:25Z"
    },
    "SF": {
     "opp": "PHI",
-    "spread": -16.5,
-    "total": 41.5,
-    "implied": 29.0,
+    "spread": -15.5,
+    "total": 38.5,
+    "implied": 27.0,
     "mult": 1.15,
     "rb_mult": 1.15,
     "wr_mult": 1.1,
@@ -548,9 +656,9 @@
    },
    "PHI": {
     "opp": "SF",
-    "spread": 16.5,
-    "total": 41.5,
-    "implied": 12.5,
+    "spread": 15.5,
+    "total": 38.5,
+    "implied": 11.5,
     "mult": 0.85,
     "rb_mult": 0.85,
     "wr_mult": 0.9,
@@ -582,22 +690,22 @@
    "GB": {
     "opp": "HOU",
     "spread": -3.5,
-    "total": 41.5,
-    "implied": 22.5,
-    "mult": 1.023,
-    "rb_mult": 1.023,
-    "wr_mult": 1.023,
+    "total": 40.5,
+    "implied": 22.0,
+    "mult": 1.0,
+    "rb_mult": 1.0,
+    "wr_mult": 1.0,
     "home": true,
     "kickoff": "2027-01-05T01:15Z"
    },
    "HOU": {
     "opp": "GB",
     "spread": 3.5,
-    "total": 41.5,
-    "implied": 19.0,
-    "mult": 0.864,
-    "rb_mult": 0.864,
-    "wr_mult": 0.864,
+    "total": 40.5,
+    "implied": 18.5,
+    "mult": 0.85,
+    "rb_mult": 0.85,
+    "wr_mult": 0.85,
     "home": false,
     "kickoff": "2027-01-05T01:15Z"
    }
@@ -622,7 +730,8 @@
    13,
    14,
    15,
-   16
+   16,
+   17
   ],
   "teams": [
    {
@@ -665,6 +774,19 @@
     "no_huddle_rate": 0.077
    },
    {
+    "team": "CIN",
+    "plays": 994,
+    "pass_rate": 0.637,
+    "early_down_pass_rate": 0.597,
+    "redzone_pass_rate": 0.586,
+    "redzone_plays": 169,
+    "xpass_residual": 0.062,
+    "epa_per_play_off": 0.092,
+    "epa_per_play_def": 0.031,
+    "shotgun_rate": 0.773,
+    "no_huddle_rate": 0.041
+   },
+   {
     "team": "DET",
     "plays": 968,
     "pass_rate": 0.538,
@@ -676,19 +798,6 @@
     "epa_per_play_def": 0.016,
     "shotgun_rate": 0.43,
     "no_huddle_rate": 0.034
-   },
-   {
-    "team": "CIN",
-    "plays": 919,
-    "pass_rate": 0.622,
-    "early_down_pass_rate": 0.584,
-    "redzone_pass_rate": 0.57,
-    "redzone_plays": 158,
-    "xpass_residual": 0.053,
-    "epa_per_play_off": 0.087,
-    "epa_per_play_def": 0.022,
-    "shotgun_rate": 0.763,
-    "no_huddle_rate": 0.039
    },
    {
     "team": "KC",
@@ -860,6 +969,19 @@
     "no_huddle_rate": 0.066
    },
    {
+    "team": "BAL",
+    "plays": 980,
+    "pass_rate": 0.544,
+    "early_down_pass_rate": 0.489,
+    "redzone_pass_rate": 0.415,
+    "redzone_plays": 130,
+    "xpass_residual": -0.064,
+    "epa_per_play_off": -0.015,
+    "epa_per_play_def": 0.015,
+    "shotgun_rate": 0.602,
+    "no_huddle_rate": 0.037
+   },
+   {
     "team": "LV",
     "plays": 952,
     "pass_rate": 0.586,
@@ -897,19 +1019,6 @@
     "epa_per_play_def": 0.088,
     "shotgun_rate": 0.737,
     "no_huddle_rate": 0.318
-   },
-   {
-    "team": "BAL",
-    "plays": 917,
-    "pass_rate": 0.543,
-    "early_down_pass_rate": 0.485,
-    "redzone_pass_rate": 0.425,
-    "redzone_plays": 127,
-    "xpass_residual": -0.067,
-    "epa_per_play_off": -0.027,
-    "epa_per_play_def": 0.005,
-    "shotgun_rate": 0.605,
-    "no_huddle_rate": 0.039
    },
    {
     "team": "CLE",
@@ -1043,8 +1152,100 @@
    }
   ]
  },
- "highlights": [],
- "recaps": [],
+ "highlights": [
+  {
+   "game": "BAL @ CIN",
+   "kind": "play",
+   "headline": "Bengals beat Ravens in OT to clinch AFC North title",
+   "video_url": "https://www.espn.com/video/clip/_/id/50935551/bengals-beat-ravens-ot-clinch-afc-north-title",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2027/0101/43aab8e7-994a-4366-bfac-b8842e258cc3/43aab8e7-994a-4366-bfac-b8842e258cc3.jpg",
+   "players": [],
+   "owners": []
+  },
+  {
+   "game": "BAL @ CIN",
+   "kind": "play",
+   "headline": "Joe Burrow connects with Ja'Marr Chase for a Bengals TD",
+   "video_url": "https://www.espn.com/video/clip/_/id/50934110/joe-burrow-connects-jamarr-chase-bengals-td",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/80d7e6c4af3f4c0798e0b9b0394b352f1249/80d7e6c4af3f4c0798e0b9b0394b352f1249.jpg",
+   "players": [
+    "Ja'Marr Chase",
+    "Joe Burrow"
+   ],
+   "owners": [
+    "arabdhab"
+   ]
+  },
+  {
+   "game": "BAL @ CIN",
+   "kind": "play",
+   "headline": "Derrick Henry runs in untouched for his second TD",
+   "video_url": "https://www.espn.com/video/clip/_/id/50934720/derrick-henry-runs-untouched-second-td",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/805d9081cdfa4ee6af639ffd8de4c05e1430/805d9081cdfa4ee6af639ffd8de4c05e1430.jpg",
+   "players": [
+    "Derrick Henry"
+   ],
+   "owners": [
+    "raymondfeltons"
+   ]
+  },
+  {
+   "game": "BAL @ CIN",
+   "kind": "play",
+   "headline": "Ja'Marr Chase ties it up with his second TD for the Bengals",
+   "video_url": "https://www.espn.com/video/clip/_/id/50934776/jamarr-chase-ties-his-second-td-bengals",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/490be1237f304f62935a1037bc086d921432/490be1237f304f62935a1037bc086d921432.jpg",
+   "players": [
+    "Ja'Marr Chase"
+   ],
+   "owners": [
+    "arabdhab"
+   ]
+  },
+  {
+   "game": "BAL @ CIN",
+   "kind": "play",
+   "headline": "Gage Larvadain scores wild TD for Ravens",
+   "video_url": "https://www.espn.com/video/clip/_/id/50935035/gage-larvadain-scores-wild-td-ravens",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/a92236382e22474db134ce445d2d24ff1433/a92236382e22474db134ce445d2d24ff1433.jpg",
+   "players": [],
+   "owners": []
+  },
+  {
+   "game": "BAL @ CIN",
+   "kind": "play",
+   "headline": "Ja'Marr Chase and Joe Burrow team up for third TD to tie game",
+   "video_url": "https://www.espn.com/video/clip/_/id/50935291/jamarr-chase-joe-burrow-team-third-td-tie-game",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/46e588e1078848ab8b2a57845c2957b31435/46e588e1078848ab8b2a57845c2957b31435.jpg",
+   "players": [
+    "Ja'Marr Chase",
+    "Joe Burrow"
+   ],
+   "owners": [
+    "arabdhab"
+   ]
+  },
+  {
+   "game": "BAL @ CIN",
+   "kind": "play",
+   "headline": "Joe Burrow finds Andrei Iosivas for go-ahead TD in OT",
+   "video_url": "https://www.espn.com/video/clip/_/id/50935487/joe-burrow-finds-andrei-iosivas-go-ahead-td-ot",
+   "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/3ac6b02397db43ce82562df75dd82a971438/3ac6b02397db43ce82562df75dd82a971438.jpg",
+   "players": [
+    "Joe Burrow"
+   ],
+   "owners": [
+    "arabdhab"
+   ]
+  }
+ ],
+ "recaps": [
+  {
+   "game": "BAL @ CIN",
+   "headline": "Bengals clinch AFC North title with 37-30 victory over Ravens",
+   "link": "https://www.espn.com/nfl/recap?gameId=401873156"
+  }
+ ],
  "weekly_awards": {
   "week": 14,
   "best_team": {
@@ -1309,6 +1510,211 @@
  "waivers": {
   "as_of_week": 17,
   "moves": [
+   {
+    "team": "ryancrabbe",
+    "added": [],
+    "dropped": [
+     {
+      "name": "Saquon Barkley",
+      "pos": "RB"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1798763360919
+   },
+   {
+    "team": "raymondfeltons",
+    "added": [
+     {
+      "name": "Justin Tucker",
+      "pos": "K"
+     }
+    ],
+    "dropped": [],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1798762627831
+   },
+   {
+    "team": "uaintgotjuicehoeido",
+    "added": [
+     {
+      "name": "Emari Demercado",
+      "pos": "RB"
+     }
+    ],
+    "dropped": [
+     {
+      "name": "Emanuel Wilson",
+      "pos": "RB"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1798761057078
+   },
+   {
+    "team": "raymondfeltons",
+    "added": [],
+    "dropped": [
+     {
+      "name": "Lamar Jackson",
+      "pos": "QB"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1798759949028
+   },
+   {
+    "team": "joshsandorra",
+    "added": [],
+    "dropped": [
+     {
+      "name": "Konata Mumpfield",
+      "pos": "WR"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1798759798000
+   },
+   {
+    "team": "raymondfeltons",
+    "added": [],
+    "dropped": [
+     {
+      "name": "Keenan Allen",
+      "pos": "WR"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1798759795244
+   },
+   {
+    "team": "joshsandorra",
+    "added": [],
+    "dropped": [
+     {
+      "name": "Tank Bigsby",
+      "pos": "RB"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1798759773284
+   },
+   {
+    "team": "raymondfeltons",
+    "added": [],
+    "dropped": [
+     {
+      "name": "Spencer Shrader",
+      "pos": "K"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1798759758210
+   },
+   {
+    "team": "joshsandorra",
+    "added": [],
+    "dropped": [
+     {
+      "name": "New York Jets",
+      "pos": "DEF"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1798759743229
+   },
+   {
+    "team": "joshsandorra",
+    "added": [],
+    "dropped": [
+     {
+      "name": "Rodrigo Blankenship",
+      "pos": "K"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1798759737908
+   },
+   {
+    "team": "raymondfeltons",
+    "added": [],
+    "dropped": [
+     {
+      "name": "Treylon Burks",
+      "pos": "WR"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1798759687545
+   },
+   {
+    "team": "raymondfeltons",
+    "added": [],
+    "dropped": [
+     {
+      "name": "Jake Elliott",
+      "pos": "K"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1798759669073
+   },
+   {
+    "team": "raymondfeltons",
+    "added": [],
+    "dropped": [
+     {
+      "name": "Kaleb Johnson",
+      "pos": "RB"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1798759403276
+   },
+   {
+    "team": "Gujju8",
+    "added": [],
+    "dropped": [
+     {
+      "name": "Chase Brown",
+      "pos": "RB"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1798759375154
+   },
+   {
+    "team": "kisiluv",
+    "added": [
+     {
+      "name": "Brevyn Spann-Ford",
+      "pos": "TE"
+     }
+    ],
+    "dropped": [
+     {
+      "name": "Ryan Flournoy",
+      "pos": "WR"
+     }
+    ],
+    "faab": 0,
+    "type": "free_agent",
+    "created": 1798754455948
+   },
    {
     "team": "uaintgotjuicehoeido",
     "added": [],
@@ -2043,231 +2449,6 @@
     "faab": 0,
     "type": "free_agent",
     "created": 1797555055272
-   },
-   {
-    "team": "Gujju8",
-    "added": [
-     {
-      "name": "Baker Mayfield",
-      "pos": "QB"
-     }
-    ],
-    "dropped": [
-     {
-      "name": "Brenton Strange",
-      "pos": "TE"
-     }
-    ],
-    "faab": 0,
-    "type": "free_agent",
-    "created": 1797531127438
-   },
-   {
-    "team": "uaintgotjuicehoeido",
-    "added": [
-     {
-      "name": "Baltimore Ravens",
-      "pos": "DEF"
-     }
-    ],
-    "dropped": [
-     {
-      "name": "Philadelphia Eagles",
-      "pos": "DEF"
-     }
-    ],
-    "faab": 0,
-    "type": "waiver",
-    "created": 1797458448641
-   },
-   {
-    "team": "uaintgotjuicehoeido",
-    "added": [
-     {
-      "name": "Isiah Pacheco",
-      "pos": "RB"
-     }
-    ],
-    "dropped": [
-     {
-      "name": "Sione Vaki",
-      "pos": "RB"
-     }
-    ],
-    "faab": 0,
-    "type": "waiver",
-    "created": 1797458139455
-   },
-   {
-    "team": "joshsandorra",
-    "added": [
-     {
-      "name": "Tyrone Tracy Jr.",
-      "pos": "RB"
-     }
-    ],
-    "dropped": [
-     {
-      "name": "Isiah Pacheco",
-      "pos": "RB"
-     }
-    ],
-    "faab": 0,
-    "type": "free_agent",
-    "created": 1797448293484
-   },
-   {
-    "team": "joshsandorra",
-    "added": [],
-    "dropped": [
-     {
-      "name": "Tyler Bass",
-      "pos": "K"
-     }
-    ],
-    "faab": 0,
-    "type": "free_agent",
-    "created": 1797439452598
-   },
-   {
-    "team": "Gujju8",
-    "added": [],
-    "dropped": [
-     {
-      "name": "Konata Mumpfield",
-      "pos": "WR"
-     }
-    ],
-    "faab": 0,
-    "type": "free_agent",
-    "created": 1797427536947
-   },
-   {
-    "team": "ryancrabbe",
-    "added": [],
-    "dropped": [
-     {
-      "name": "Chase McLaughlin",
-      "pos": "K"
-     }
-    ],
-    "faab": 0,
-    "type": "free_agent",
-    "created": 1797408873541
-   },
-   {
-    "team": "ak81",
-    "added": [
-     {
-      "name": "Josh Williams",
-      "pos": "RB"
-     }
-    ],
-    "dropped": [
-     {
-      "name": "Rico Dowdle",
-      "pos": "RB"
-     }
-    ],
-    "faab": 24,
-    "type": "waiver",
-    "created": 1797393271419
-   },
-   {
-    "team": "joshsandorra",
-    "added": [
-     {
-      "name": "Harrison Wallace III",
-      "pos": "WR"
-     }
-    ],
-    "dropped": [
-     {
-      "name": "Samaje Perine",
-      "pos": "RB"
-     }
-    ],
-    "faab": 0,
-    "type": "waiver",
-    "created": 1797391458560
-   },
-   {
-    "team": "zachschumann",
-    "added": [
-     {
-      "name": "Ted Hurst III",
-      "pos": "WR"
-     }
-    ],
-    "dropped": [],
-    "faab": 0,
-    "type": "waiver",
-    "created": 1797390477230
-   },
-   {
-    "team": "zachschumann",
-    "added": [
-     {
-      "name": "Raheim Sanders",
-      "pos": "RB"
-     }
-    ],
-    "dropped": [],
-    "faab": 5,
-    "type": "waiver",
-    "created": 1797390472895
-   },
-   {
-    "team": "zachschumann",
-    "added": [],
-    "dropped": [
-     {
-      "name": "Fernando Mendoza",
-      "pos": "QB"
-     }
-    ],
-    "faab": 0,
-    "type": "free_agent",
-    "created": 1797390426108
-   },
-   {
-    "team": "zachschumann",
-    "added": [],
-    "dropped": [
-     {
-      "name": "Baltimore Ravens",
-      "pos": "DEF"
-     }
-    ],
-    "faab": 0,
-    "type": "free_agent",
-    "created": 1797390416904
-   },
-   {
-    "team": "joshsandorra",
-    "added": [
-     {
-      "name": "Jonathon Brooks",
-      "pos": "RB"
-     }
-    ],
-    "dropped": [],
-    "faab": 0,
-    "type": "waiver",
-    "created": 1797384151801
-   },
-   {
-    "team": "joshsandorra",
-    "added": [
-     {
-      "name": "Jason Sanders",
-      "pos": "K"
-     }
-    ],
-    "dropped": [],
-    "faab": 7,
-    "type": "waiver",
-    "created": 1797383557002
    }
   ],
   "faab_left": {
@@ -2287,16 +2468,16 @@
  },
  "injury_predictions": [
   {
-   "name": "Lamar Jackson",
-   "team": "raymondfeltons",
-   "pos": "QB",
-   "nfl_team": "BAL",
-   "pid": "4881",
-   "current_status": "IR",
+   "name": "Christian McCaffrey",
+   "team": "uaintgotjuicehoeido",
+   "pos": "RB",
+   "nfl_team": "SF",
+   "pid": "4034",
+   "current_status": "Doubtful",
    "expected_games_missed": 0,
    "return_week": 18,
-   "note": "Broken/dislocated right thumb (Week 8 vs BUF), surgery, IR. Still IR on Sleeper 12/25. Not officially shut down, but ESPN's Jeremy Fowler reports the odds he plays again this season are very low (a Ravens source would be 'shocked'); BAL is eliminated. 18 = treated as out through the fantasy playoffs. Was 16.",
-   "source": "Jeremy Fowler (ESPN) via Heavy/Yahoo Sports, 2026-12-23"
+   "note": "Kidney issue: added to the 49ers report Thu 12/31 as a non-participant; Doubtful (abdomen) on Sleeper. NFL Network's Ian Rapoport reports he is expected to miss Week 17 vs PHI, tests ongoing. 18 = out for the fantasy final. REMOVE this entry if he is cleared before Sunday.",
+   "source": "Ian Rapoport (NFL Network) via ESPN, 2026-12-31"
   }
  ],
  "sensitivity": {
@@ -2366,13 +2547,13 @@
      "regression_case": 100.0
     },
     "title_pct": {
-     "baseline": 69.8,
-     "high_chaos": 65.8,
-     "healthy_world": 69.8,
-     "regression_case": 75.6
+     "baseline": 70.0,
+     "high_chaos": 66.4,
+     "healthy_world": 70.0,
+     "regression_case": 74.5
     },
     "playoff_spread": 0.0,
-    "title_spread": 9.8
+    "title_spread": 8.1
    },
    {
     "team": "Gujju8",
@@ -2400,13 +2581,13 @@
      "regression_case": 100.0
     },
     "title_pct": {
-     "baseline": 30.2,
-     "high_chaos": 34.2,
-     "healthy_world": 30.2,
-     "regression_case": 24.4
+     "baseline": 30.0,
+     "high_chaos": 33.6,
+     "healthy_world": 30.0,
+     "regression_case": 25.5
     },
     "playoff_spread": 0.0,
-    "title_spread": 9.8
+    "title_spread": 8.1
    },
    {
     "team": "ryancrabbe",
@@ -2555,7 +2736,7 @@
      "pod_w": 3,
      "pod_l": 3,
      "playoff_pct": 100.0,
-     "title_pct": 30.2,
+     "title_pct": 30.0,
      "actual_w": 8,
      "actual_l": 6
     },
@@ -2654,7 +2835,7 @@
      "pod_w": 3,
      "pod_l": 3,
      "playoff_pct": 100.0,
-     "title_pct": 69.8,
+     "title_pct": 70.0,
      "actual_w": 8,
      "actual_l": 6
     },
